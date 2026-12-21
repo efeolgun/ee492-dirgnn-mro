@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_load70_speeds",
+ "mean_crossing_sinr_db": -1.7711735356624991,
+ "pairs": 258,
+ "mean_abs_db": 1.2805199345862546,
+ "quantiles_abs_db": {
+  "0.5": 0.8133390577391079,
+  "0.9": 3.078803086195667
+ },
+ "share_above_1db": 0.4069767441860465,
+ "share_above_3db": 0.11627906976744186,
+ "into_busier_minus_reverse_db": [
+  -0.6319471366701338,
+  -0.853168447453178,
+  -0.41072582588708967
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_fading",
+ "mean_crossing_sinr_db": -2.473269273850372,
+ "pairs": 288,
+ "mean_abs_db": 0.6368960622551608,
+ "quantiles_abs_db": {
+  "0.5": 0.4764485289005772,
+  "0.9": 1.4399763664363658
+ },
+ "share_above_1db": 0.21875,
+ "share_above_3db": 0.003472222222222222,
+ "into_busier_minus_reverse_db": [
+  0.01772417037613985,
+  -0.08103664223521083,
+  0.11648498298749053
+ ]
+}

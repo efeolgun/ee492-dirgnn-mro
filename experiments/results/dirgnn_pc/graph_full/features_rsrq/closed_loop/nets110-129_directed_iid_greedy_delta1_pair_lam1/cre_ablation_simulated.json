@@ -1,0 +1,411 @@
+{
+ "identity_check": "passed (fresh cache)",
+ "cache": "experiments/results/dirgnn_pc/cache/r100_full_rsrq_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+ "rows": 400,
+ "offsets_beyond_loop_range": {
+  "full": 0,
+  "cre": 69
+ },
+ "cre_biases_dB": {
+  "110": {
+   "rounded_dB": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.26291618828932256,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "111": {
+   "rounded_dB": [
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "residual_share": 0.30982905982905984,
+   "beyond_loop_range": 4,
+   "beyond_common_sweep": 0
+  },
+  "112": {
+   "rounded_dB": [
+    -1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.14415505754088434,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "113": {
+   "rounded_dB": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.1520404478150957,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "114": {
+   "rounded_dB": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0
+   ],
+   "residual_share": 0.11117788461538462,
+   "beyond_loop_range": 3,
+   "beyond_common_sweep": 0
+  },
+  "115": {
+   "rounded_dB": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "residual_share": 0.18658777120315584,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "116": {
+   "rounded_dB": [
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    -1.0
+   ],
+   "residual_share": 0.24031443009545198,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "117": {
+   "rounded_dB": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    -1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.17546969159872386,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "118": {
+   "rounded_dB": [
+    1.0,
+    1.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "residual_share": 0.1417004048582996,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "119": {
+   "rounded_dB": [
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -1.0
+   ],
+   "residual_share": 0.151089952392884,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "120": {
+   "rounded_dB": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.0,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "121": {
+   "rounded_dB": [
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "residual_share": 0.25,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "122": {
+   "rounded_dB": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.171059709521248,
+   "beyond_loop_range": 6,
+   "beyond_common_sweep": 0
+  },
+  "123": {
+   "rounded_dB": [
+    -1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "residual_share": 0.3545966228893058,
+   "beyond_loop_range": 3,
+   "beyond_common_sweep": 0
+  },
+  "124": {
+   "rounded_dB": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "residual_share": 0.08089330024813897,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "125": {
+   "rounded_dB": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.2879684418145957,
+   "beyond_loop_range": 3,
+   "beyond_common_sweep": 0
+  },
+  "126": {
+   "rounded_dB": [
+    1.0,
+    1.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    -1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.18857730897864675,
+   "beyond_loop_range": 9,
+   "beyond_common_sweep": 0
+  },
+  "127": {
+   "rounded_dB": [
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.19215686274509805,
+   "beyond_loop_range": 0,
+   "beyond_common_sweep": 0
+  },
+  "128": {
+   "rounded_dB": [
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "residual_share": 0.267121064589419,
+   "beyond_loop_range": 2,
+   "beyond_common_sweep": 0
+  },
+  "129": {
+   "rounded_dB": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "residual_share": 0.17418944691671964,
+   "beyond_loop_range": 3,
+   "beyond_common_sweep": 0
+  }
+ }
+}

@@ -1,0 +1,5148 @@
+[
+ {
+  "result": "dirgnn_pc3/asymmetry.json",
+  "quantity": "share > 3 dB",
+  "old": 0.0,
+  "new": 0.0
+ },
+ {
+  "result": "dirgnn_pc3/asymmetry.json",
+  "quantity": "mean abs gap dB",
+  "old": 1.1674595453389676,
+  "new": 1.1674595453389676
+ },
+ {
+  "result": "dirgnn_pc3/asymmetry.json",
+  "quantity": "signed gap dB",
+  "old": [
+   -0.3955262858924462,
+   -0.7751488704941012,
+   -0.015903701290791272
+  ],
+  "new": [
+   -0.3955262858924462,
+   -0.7751488704941012,
+   -0.015903701290791272
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 3.42,
+  "new": 4.51
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 1.68,
+  "new": 1.5
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.04
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 58.21,
+  "new": 65.22
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.07075000000000001,
+   0.045827334367086664,
+   0.09567266563291335
+  ],
+  "new": [
+   0.08975,
+   0.06031199658179924,
+   0.11918800341820075
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.07075000000000001,
+   0.045827334367086664,
+   0.09567266563291335
+  ],
+  "new": [
+   0.08975,
+   0.06031199658179924,
+   0.11918800341820075
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.07075000000000001,
+   0.045827334367086664,
+   0.09567266563291335
+  ],
+  "new": [
+   0.08750000000000001,
+   0.05673347370924044,
+   0.11826652629075958
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   2.2123452827585064,
+   1.2277227665136339,
+   3.196967799003379
+  ],
+  "new": [
+   3.0385757481108984,
+   2.266462369339517,
+   3.81068912688228
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.07075000000000001,
+   0.04582560275087552,
+   0.0956743972491245
+  ],
+  "new": [
+   0.0875,
+   0.05673133606407557,
+   0.11826866393592442
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.07075000000000001,
+   0.04582560275087552,
+   0.0956743972491245
+  ],
+  "new": [
+   0.0875,
+   0.05673133606407557,
+   0.11826866393592442
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.031599999999999996,
+   0.016655488254066257,
+   0.046544511745933735
+  ],
+  "new": [
+   0.03282499999999999,
+   0.019952426279396793,
+   0.04569757372060319
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.11425,
+   0.05960038159576324,
+   0.16889961840423678
+  ],
+  "new": [
+   0.14825000000000002,
+   0.08606324656324796,
+   0.21043675343675208
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.56,
+  "new": 0.86
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.42,
+  "new": 0.64
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.04
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 58.08,
+  "new": 58.83
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.00075,
+   -0.0035522539588695385,
+   0.002052253958869538
+  ],
+  "new": [
+   -0.0015,
+   -0.0052888031091625765,
+   0.002288803109162576
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.00075,
+   -0.0035522539588695385,
+   0.002052253958869538
+  ],
+  "new": [
+   -0.0015,
+   -0.0052888031091625765,
+   0.002288803109162576
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.00075,
+   -0.0035522539588695385,
+   0.002052253958869538
+  ],
+  "new": [
+   -0.00375,
+   -0.010238891758228057,
+   0.002738891758228057
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.052175049211334534,
+   -0.15036275550539413,
+   0.04601265708272506
+  ],
+  "new": [
+   -0.08011731117191134,
+   -0.18828203967079007,
+   0.02804741732696739
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.0007499999999999987,
+   -0.00355244865828309,
+   0.0020524486582830922
+  ],
+  "new": [
+   -0.003750000000000001,
+   -0.010239342603668362,
+   0.00273934260366836
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.0007499999999999987,
+   -0.00355244865828309,
+   0.0020524486582830922
+  ],
+  "new": [
+   -0.003750000000000001,
+   -0.010239342603668362,
+   0.00273934260366836
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.0038999999999999994,
+   -0.007427966074244337,
+   -0.00037203392575566215
+  ],
+  "new": [
+   0.003449999999999999,
+   -0.002042043648279309,
+   0.008942043648279307
+  ],
+  "old_class": "below",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.0027500000000000016,
+   -0.0036400100681051725,
+   0.009140010068105175
+  ],
+  "new": [
+   -0.01175,
+   -0.021868430598254218,
+   -0.0016315694017457819
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.59,
+  "new": 0.92
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.59,
+  "new": 0.85
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.05
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 56.93,
+  "new": 56.46
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.0,
+   -0.0008429976275174206,
+   0.0008429976275174206
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.0,
+   -0.0008429976275174206,
+   0.0008429976275174206
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.00225,
+   -0.0099045855701011,
+   0.005404585570101102
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.023571603382875724,
+   -0.04096719627428877,
+   -0.006176010491462682
+  ],
+  "new": [
+   -0.03890770475547569,
+   -0.06525077981002184,
+   -0.012564629700929537
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.002250000000000001,
+   -0.009905117407451806,
+   0.005405117407451805
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.002250000000000001,
+   -0.009905117407451806,
+   0.005405117407451805
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.00855,
+   0.001972648646921242,
+   0.015127351353078758
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.014250000000000002,
+   -0.025625012106621877,
+   -0.0028749878933781274
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.88,
+  "new": 1.32
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.86,
+  "new": 1.14
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.08
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 51.65,
+  "new": 53.96
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.007250000000000001,
+   -0.0013241603233202955,
+   0.015824160323320298
+  ],
+  "new": [
+   0.01,
+   0.0026509170640140415,
+   0.017349082935985957
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.007250000000000001,
+   -0.0013241603233202955,
+   0.015824160323320298
+  ],
+  "new": [
+   0.01,
+   0.0026509170640140415,
+   0.017349082935985957
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.007250000000000001,
+   -0.0013241603233202955,
+   0.015824160323320298
+  ],
+  "new": [
+   0.00775,
+   -0.0018782729629980895,
+   0.01737827296299809
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.013744781633407876,
+   -0.21950400635044345,
+   0.19201444308362772
+  ],
+  "new": [
+   0.17387937574310808,
+   -0.08369682240184323,
+   0.4314555738880594
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.007250000000000001,
+   -0.0013247560523338524,
+   0.015824756052333855
+  ],
+  "new": [
+   0.00775,
+   -0.001878941931309646,
+   0.017378941931309646
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.007250000000000001,
+   -0.0013247560523338524,
+   0.015824756052333855
+  ],
+  "new": [
+   0.00775,
+   -0.001878941931309646,
+   0.017378941931309646
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.0068000000000000005,
+   -0.0021906321057653076,
+   0.01579063210576531
+  ],
+  "new": [
+   0.016975,
+   0.01035797547256255,
+   0.02359202452743745
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.007750000000000002,
+   -0.00048653393877500124,
+   0.015986533938775006
+  ],
+  "new": [
+   -0.0024999999999999996,
+   -0.01611998971396351,
+   0.011119989713963514
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.64,
+  "new": 0.78
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.53,
+  "new": 0.64
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.03
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 57.0,
+  "new": 56.1
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.00125,
+   -0.0002697355855542762,
+   0.0027697355855542762
+  ],
+  "new": [
+   -0.0034999999999999996,
+   -0.010563092736188589,
+   0.0035630927361885887
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.00125,
+   -0.0002697355855542762,
+   0.0027697355855542762
+  ],
+  "new": [
+   -0.0034999999999999996,
+   -0.010563092736188589,
+   0.0035630927361885887
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.00125,
+   -0.0002697355855542762,
+   0.0027697355855542762
+  ],
+  "new": [
+   -0.005750000000000001,
+   -0.011408140794465971,
+   -9.185920553403046e-05
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   0.013731564061724016,
+   -0.05476521065809248,
+   0.08222833878154051
+  ],
+  "new": [
+   -0.2583921703236721,
+   -0.5337384273167065,
+   0.01695408666936221
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.0012500000000000007,
+   -0.00026984117613657326,
+   0.0027698411761365744
+  ],
+  "new": [
+   -0.005750000000000001,
+   -0.011408533919682547,
+   -9.146608031745506e-05
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.0012500000000000007,
+   -0.00026984117613657326,
+   0.0027698411761365744
+  ],
+  "new": [
+   -0.005750000000000001,
+   -0.011408533919682547,
+   -9.146608031745506e-05
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.0012250000000000004,
+   -0.002980197653244027,
+   0.0005301976532440262
+  ],
+  "new": [
+   0.0027999999999999995,
+   -9.206370913998185e-05,
+   0.005692063709139981
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.004,
+   0.0006067642558026938,
+   0.007393235744197306
+  ],
+  "new": [
+   -0.01525,
+   -0.025312079693840556,
+   -0.005187920306159442
+  ],
+  "old_class": "above",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.69,
+  "new": 0.98
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.59,
+  "new": 0.9
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.04
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 57.25,
+  "new": 55.16
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.0024999999999999996,
+   -0.0008719905100696827,
+   0.0058719905100696815
+  ],
+  "new": [
+   0.0015,
+   -0.0054617518628575085,
+   0.00846175186285751
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.0024999999999999996,
+   -0.0008719905100696827,
+   0.0058719905100696815
+  ],
+  "new": [
+   0.0015,
+   -0.0054617518628575085,
+   0.00846175186285751
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.0024999999999999996,
+   -0.0008719905100696827,
+   0.0058719905100696815
+  ],
+  "new": [
+   -0.0007500000000000004,
+   -0.009431238520510768,
+   0.007931238520510767
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   0.06453693182059898,
+   -0.07465294500517312,
+   0.2037268086463711
+  ],
+  "new": [
+   -0.1171333007884627,
+   -0.3393547877722216,
+   0.10508818619529624
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.0025,
+   -0.0008722247945365628,
+   0.005872224794536563
+  ],
+  "new": [
+   -0.0007500000000000001,
+   -0.00943184168927194,
+   0.007931841689271938
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.0025,
+   -0.0008722247945365628,
+   0.005872224794536563
+  ],
+  "new": [
+   -0.0007500000000000001,
+   -0.00943184168927194,
+   0.007931841689271938
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.0002499999999999998,
+   -0.0020510956016022205,
+   0.00255109560160222
+  ],
+  "new": [
+   0.009375000000000003,
+   0.00087088606411421,
+   0.017879113935885795
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.005000000000000001,
+   -0.0038821482030055483,
+   0.01388214820300555
+  ],
+  "new": [
+   -0.012,
+   -0.023826849571974444,
+   -0.00017315042802555462
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.77,
+  "new": 1.27
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.71,
+  "new": 1.16
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.04
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 51.92,
+  "new": 51.59
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.0045000000000000005,
+   -0.0002537891202702711,
+   0.009253789120270271
+  ],
+  "new": [
+   0.008749999999999999,
+   0.004598718119664722,
+   0.012901281880335277
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.0045000000000000005,
+   -0.0002537891202702711,
+   0.009253789120270271
+  ],
+  "new": [
+   0.008749999999999999,
+   0.004598718119664722,
+   0.012901281880335277
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.0045000000000000005,
+   -0.0002537891202702711,
+   0.009253789120270271
+  ],
+  "new": [
+   0.0065000000000000014,
+   -0.0022281810247038293,
+   0.015228181024703833
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.04094819362162825,
+   -0.21591878032006334,
+   0.13402239307680686
+  ],
+  "new": [
+   0.04157960730440442,
+   -0.18181443534603237,
+   0.26497364995484124
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.0045,
+   -0.00025411941151705104,
+   0.009254119411517051
+  ],
+  "new": [
+   0.006500000000000001,
+   -0.002228787455010232,
+   0.015228787455010233
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.0045,
+   -0.00025411941151705104,
+   0.009254119411517051
+  ],
+  "new": [
+   0.006500000000000001,
+   -0.002228787455010232,
+   0.015228787455010233
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.00315,
+   -0.0017485845531561494,
+   0.00804858455315615
+  ],
+  "new": [
+   0.01595,
+   0.010326872033252419,
+   0.02157312796674758
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.006,
+   0.00033205348619923594,
+   0.011667946513800764
+  ],
+  "new": [
+   -0.003999999999999999,
+   -0.017546735300326664,
+   0.009546735300326663
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.56,
+  "new": 0.83
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.55,
+  "new": 0.67
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.05
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 57.89,
+  "new": 59.25
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.0007500000000000001,
+   -0.0024465000000000008,
+   0.0009465000000000004
+  ],
+  "new": [
+   -0.0022500000000000007,
+   -0.007408842433143312,
+   0.0029088424331433107
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.0007500000000000001,
+   -0.0024465000000000008,
+   0.0009465000000000004
+  ],
+  "new": [
+   -0.0022500000000000007,
+   -0.007408842433143312,
+   0.0029088424331433107
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.0007500000000000001,
+   -0.0024465000000000008,
+   0.0009465000000000004
+  ],
+  "new": [
+   -0.0045000000000000005,
+   -0.011839406719892281,
+   0.0028394067198922813
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.028999999999999998,
+   -0.09714842040722586,
+   0.03914842040722587
+  ],
+  "new": [
+   -0.07851918664237194,
+   -0.2608066668721156,
+   0.10376829358737173
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.00075,
+   -0.0024466178720986536,
+   0.0009466178720986538
+  ],
+  "new": [
+   -0.004500000000000001,
+   -0.011839916658750489,
+   0.002839916658750486
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.00075,
+   -0.0024466178720986536,
+   0.0009466178720986538
+  ],
+  "new": [
+   -0.004500000000000001,
+   -0.011839916658750489,
+   0.002839916658750486
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.0009749999999999998,
+   -0.0026912976107548487,
+   0.0007412976107548491
+  ],
+  "new": [
+   0.0045,
+   -0.00013067371554646018,
+   0.00913067371554646
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.0004999999999999998,
+   -0.0023470435889459,
+   0.0013470435889459
+  ],
+  "new": [
+   -0.014500000000000002,
+   -0.02688460746754477,
+   -0.0021153925324552333
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.59,
+  "new": 0.92
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.59,
+  "new": 0.85
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.05
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 57.43,
+  "new": 56.97
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.0022500000000000007,
+   -0.009620807978098467,
+   0.005120807978098465
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.0034004895499906373,
+   -0.008723691461966738,
+   0.0019227123619854638
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.002250000000000001,
+   -0.00962132009870274,
+   0.005121320098702738
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.002250000000000001,
+   -0.00962132009870274,
+   0.005121320098702738
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   0.008549999999999999,
+   0.0024085222022533926,
+   0.014691477797746605
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "new": [
+   -0.014250000000000002,
+   -0.025499352221775816,
+   -0.003000647778224187
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 0.96,
+  "new": 1.5
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 0.93,
+  "new": 1.41
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.04
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 53.82,
+  "new": 54.18
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.00925,
+   0.004477561184258095,
+   0.014022438815741904
+  ],
+  "new": [
+   0.014499999999999999,
+   0.007307298421316229,
+   0.02169270157868377
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.00925,
+   0.004477561184258095,
+   0.014022438815741904
+  ],
+  "new": [
+   0.014499999999999999,
+   0.007307298421316229,
+   0.02169270157868377
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.00925,
+   0.004477561184258095,
+   0.014022438815741904
+  ],
+  "new": [
+   0.01225,
+   0.0011797366675403778,
+   0.023320263332459623
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   0.20929665765993852,
+   0.07026143413293931,
+   0.3483318811869377
+  ],
+  "new": [
+   0.31617182693951607,
+   0.10211854659580502,
+   0.5302251072832271
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.00925,
+   0.004477229597238401,
+   0.014022770402761599
+  ],
+  "new": [
+   0.01225,
+   0.0011789675103510804,
+   0.02332103248964892
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.00925,
+   0.004477229597238401,
+   0.014022770402761599
+  ],
+  "new": [
+   0.01225,
+   0.0011789675103510804,
+   0.02332103248964892
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.008575000000000001,
+   0.0033575445711342515,
+   0.01379245542886575
+  ],
+  "new": [
+   0.02215,
+   0.01194233347762395,
+   0.03235766652237605
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.01,
+   0.005460003428678829,
+   0.01453999657132117
+  ],
+  "new": [
+   0.0012500000000000007,
+   -0.012938663373842004,
+   0.015438663373842006
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "calibration ratio, hotspot Set 2",
+  "old": 3.3030668510491306,
+  "new": 4.414379083446117
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "calibration ratio, macro-only Set 3",
+  "old": 5.002181758523702,
+  "new": 6.685158830318295
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "best flat Hys_eff",
+  "old": 1.0,
+  "new": 1.0
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "best flat problems/run",
+  "old": 0.59,
+  "new": 0.92
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "best flat HO/run",
+  "old": 57.43,
+  "new": 57.03
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "best flat too-late/run",
+  "old": 0.59,
+  "new": 0.85
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "best flat too-early/run",
+  "old": 0.0,
+  "new": 0.05
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "gate (directed - common)",
+  "old": [
+   0.12000000000000002,
+   -0.06095999999999996,
+   0.30096
+  ],
+  "new": [
+   1.1102230246251566e-17,
+   -0.30904803510134143,
+   0.30904803510134143
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc3/screen.json",
+  "quantity": "per-edge headroom",
+  "old": [
+   0.27999999999999997,
+   0.05430322642979585,
+   0.505696773570204
+  ],
+  "new": [
+   0.2800000000000001,
+   0.017071215725626587,
+   0.5429287842743735
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/asymmetry.json",
+  "quantity": "share > 3 dB",
+  "old": 0.4067796610169492,
+  "new": 0.4067796610169492
+ },
+ {
+  "result": "dirgnn_pc_load70/asymmetry.json",
+  "quantity": "mean abs gap dB",
+  "old": 2.7508210903275243,
+  "new": 2.751224266521654
+ },
+ {
+  "result": "dirgnn_pc_load70/asymmetry.json",
+  "quantity": "signed gap dB",
+  "old": [
+   -1.9910131795808854,
+   -2.7868824448619725,
+   -1.1951439142997982
+  ],
+  "new": [
+   -1.9914163557750157,
+   -2.7873068761697555,
+   -1.1955258353802762
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 9.43,
+  "new": 10.44
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 6.81,
+  "new": 8.3
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.03,
+  "new": 0.16
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 54.36,
+  "new": 51.41
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.017250000000000005,
+   -0.015327795739583119,
+   0.049827795739583125
+  ],
+  "new": [
+   -0.030500000000000006,
+   -0.08346011410486198,
+   0.02246011410486197
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.017250000000000005,
+   -0.015327795739583119,
+   0.049827795739583125
+  ],
+  "new": [
+   -0.030500000000000006,
+   -0.08346011410486198,
+   0.02246011410486197
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.052500000000000005,
+   0.0213318798289021,
+   0.08366812017109791
+  ],
+  "new": [
+   0.024,
+   -0.024625693249556865,
+   0.07262569324955687
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   0.21944845015949443,
+   -1.6481381221371707,
+   2.08703502245616
+  ],
+  "new": [
+   -1.155024162036058,
+   -2.971123214517479,
+   0.6610748904453632
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.05250000000000001,
+   0.02132971428116521,
+   0.08367028571883481
+  ],
+  "new": [
+   0.023999999999999987,
+   -0.02462907174204839,
+   0.07262907174204836
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.05250000000000001,
+   0.02132971428116521,
+   0.08367028571883481
+  ],
+  "new": [
+   0.023999999999999987,
+   -0.02462907174204839,
+   0.07262907174204836
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.015149999999999988,
+   -0.009412496964223227,
+   0.0397124969642232
+  ],
+  "new": [
+   -0.0034500000000000112,
+   -0.053713743034773,
+   0.04681374303477298
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_eq8_eta100_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.094,
+   0.04385976858006209,
+   0.14414023141993793
+  ],
+  "new": [
+   0.054500000000000014,
+   -0.001844921693218017,
+   0.11084492169321805
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 5.66,
+  "new": 7.2
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 4.77,
+  "new": 6.03
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.04,
+  "new": 0.31
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 57.46,
+  "new": 56.68
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.07699999999999999,
+   -0.10568422529893388,
+   -0.048315774701066086
+  ],
+  "new": [
+   -0.1115,
+   -0.1366659854565642,
+   -0.08633401454343582
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.07699999999999999,
+   -0.10568422529893388,
+   -0.048315774701066086
+  ],
+  "new": [
+   -0.1115,
+   -0.1366659854565642,
+   -0.08633401454343582
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.04175,
+   -0.07237820484863583,
+   -0.011121795151364168
+  ],
+  "new": [
+   -0.05700000000000001,
+   -0.08079583862779373,
+   -0.03320416137220629
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.6304863442586663,
+   -3.6555916223240477,
+   -1.6053810661932848
+  ],
+  "new": [
+   -3.534426162260462,
+   -4.46704035158043,
+   -2.6018119729404936
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.04175,
+   -0.0723803328832857,
+   -0.011119667116714301
+  ],
+  "new": [
+   -0.057000000000000016,
+   -0.0807974919525437,
+   -0.033202508047456336
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.04175,
+   -0.0723803328832857,
+   -0.011119667116714301
+  ],
+  "new": [
+   -0.057000000000000016,
+   -0.0807974919525437,
+   -0.033202508047456336
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.04445,
+   -0.08131641475760973,
+   -0.007583585242390285
+  ],
+  "new": [
+   -0.063075,
+   -0.09787086671438625,
+   -0.028279133285613774
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.03874999999999999,
+   -0.06505078627407294,
+   -0.012449213725927045
+  ],
+  "new": [
+   -0.050249999999999996,
+   -0.06784242358810871,
+   -0.03265757641189128
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 6.8,
+  "new": 7.96
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 5.92,
+  "new": 6.62
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.04,
+  "new": 0.28
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 54.29,
+  "new": 55.08
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.04849999999999999,
+   -0.10781732903629426,
+   0.010817329036294288
+  ],
+  "new": [
+   -0.0925,
+   -0.1500218490662461,
+   -0.03497815093375389
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.04849999999999999,
+   -0.10781732903629426,
+   0.010817329036294288
+  ],
+  "new": [
+   -0.0925,
+   -0.1500218490662461,
+   -0.03497815093375389
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.013249999999999998,
+   -0.07592759641410957,
+   0.04942759641410957
+  ],
+  "new": [
+   -0.03800000000000001,
+   -0.09067082637475893,
+   0.014670826374758902
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.186015776105798,
+   -3.39471414109509,
+   -0.9773174111165066
+  ],
+  "new": [
+   -3.1400120290076114,
+   -4.3902418607232425,
+   -1.8897821972919802
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.013249999999999994,
+   -0.0759319512268581,
+   0.049431951226858103
+  ],
+  "new": [
+   -0.03800000000000001,
+   -0.09067448592138,
+   0.01467448592137998
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.013249999999999994,
+   -0.0759319512268581,
+   0.049431951226858103
+  ],
+  "new": [
+   -0.03800000000000001,
+   -0.09067448592138,
+   0.01467448592137998
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.015950000000000002,
+   -0.08425908305644335,
+   0.05235908305644334
+  ],
+  "new": [
+   -0.04857499999999999,
+   -0.10864794833752683,
+   0.011497948337526855
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.010249999999999999,
+   -0.06802518934398838,
+   0.047525189343988375
+  ],
+  "new": [
+   -0.026249999999999996,
+   -0.07351568845298653,
+   0.021015688452986542
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 6.15,
+  "new": 7.5
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 5.84,
+  "new": 7.06
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.16
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 48.73,
+  "new": 47.2
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.06475,
+   -0.09360281763103909,
+   -0.03589718236896092
+  ],
+  "new": [
+   -0.10400000000000001,
+   -0.13864709993635832,
+   -0.0693529000636417
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.06475,
+   -0.09360281763103909,
+   -0.03589718236896092
+  ],
+  "new": [
+   -0.10400000000000001,
+   -0.13864709993635832,
+   -0.0693529000636417
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.0295,
+   -0.0589301567444008,
+   -6.984325559919458e-05
+  ],
+  "new": [
+   -0.0495,
+   -0.08067723898936531,
+   -0.018322761010634698
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -3.2960116272780375,
+   -4.170464318687243,
+   -2.4215589358688328
+  ],
+  "new": [
+   -4.530908551023424,
+   -5.397099722597292,
+   -3.664717379449557
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.029499999999999988,
+   -0.058932201539177775,
+   -6.77984608222007e-05
+  ],
+  "new": [
+   -0.049500000000000016,
+   -0.08067940517067385,
+   -0.018320594829326187
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.029499999999999988,
+   -0.058932201539177775,
+   -6.77984608222007e-05
+  ],
+  "new": [
+   -0.049500000000000016,
+   -0.08067940517067385,
+   -0.018320594829326187
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.024999999999999988,
+   -0.05648710505658729,
+   0.006487105056587318
+  ],
+  "new": [
+   -0.044550000000000006,
+   -0.07669231777532465,
+   -0.012407682224675365
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.03449999999999999,
+   -0.06299978880859583,
+   -0.006000211191404148
+  ],
+  "new": [
+   -0.05500000000000001,
+   -0.08597586266716159,
+   -0.02402413733283842
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 5.93,
+  "new": 7.34
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 5.04,
+  "new": 6.45
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.03,
+  "new": 0.23
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 54.05,
+  "new": 50.46
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.07025,
+   -0.09507839111279666,
+   -0.045421608887203355
+  ],
+  "new": [
+   -0.10799999999999998,
+   -0.13892549176650226,
+   -0.07707450823349771
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.07025,
+   -0.09507839111279666,
+   -0.045421608887203355
+  ],
+  "new": [
+   -0.10799999999999998,
+   -0.13892549176650226,
+   -0.07707450823349771
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.034999999999999996,
+   -0.05664058813895777,
+   -0.013359411861042222
+  ],
+  "new": [
+   -0.05349999999999999,
+   -0.08211477186699204,
+   -0.02488522813300794
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -3.062058071939661,
+   -3.804965914692197,
+   -2.319150229187125
+  ],
+  "new": [
+   -4.193514969027106,
+   -4.989457805765738,
+   -3.397572132288474
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.034999999999999996,
+   -0.056642091717820156,
+   -0.013357908282179837
+  ],
+  "new": [
+   -0.053500000000000006,
+   -0.08211676000917448,
+   -0.024883239990825534
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.034999999999999996,
+   -0.056642091717820156,
+   -0.013357908282179837
+  ],
+  "new": [
+   -0.053500000000000006,
+   -0.08211676000917448,
+   -0.024883239990825534
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.037474999999999994,
+   -0.06983479273839474,
+   -0.005115207261605241
+  ],
+  "new": [
+   -0.05597500000000001,
+   -0.09644507400928723,
+   -0.015504925990712785
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.032249999999999994,
+   -0.05124123266129496,
+   -0.013258767338705024
+  ],
+  "new": [
+   -0.050749999999999997,
+   -0.07091385291821527,
+   -0.03058614708178473
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 6.02,
+  "new": 8.77
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 5.81,
+  "new": 8.39
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.16
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 45.47,
+  "new": 41.63
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.068,
+   -0.10700447174363473,
+   -0.028995528256365276
+  ],
+  "new": [
+   -0.07225000000000001,
+   -0.1306329873357813,
+   -0.013867012664218713
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.068,
+   -0.10700447174363473,
+   -0.028995528256365276
+  ],
+  "new": [
+   -0.07225000000000001,
+   -0.1306329873357813,
+   -0.013867012664218713
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.032749999999999994,
+   -0.07245554621523294,
+   0.0069555462152329495
+  ],
+  "new": [
+   -0.017750000000000002,
+   -0.07265141378188728,
+   0.03715141378188727
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -4.449297145457224,
+   -5.4571081702396045,
+   -3.441486120674843
+  ],
+  "new": [
+   -4.513223499811742,
+   -6.004589635722714,
+   -3.0218573639007706
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.03274999999999999,
+   -0.0724583049397013,
+   0.006958304939701329
+  ],
+  "new": [
+   -0.01775000000000001,
+   -0.07265522830877294,
+   0.037155228308772915
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.03274999999999999,
+   -0.0724583049397013,
+   0.006958304939701329
+  ],
+  "new": [
+   -0.01775000000000001,
+   -0.07265522830877294,
+   0.037155228308772915
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.02622499999999999,
+   -0.06509322352069272,
+   0.012643223520692741
+  ],
+  "new": [
+   -0.011449999999999991,
+   -0.06693826568309943,
+   0.044038265683099445
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.03999999999999998,
+   -0.08104220628951869,
+   0.0010422062895187392
+  ],
+  "new": [
+   -0.024749999999999994,
+   -0.07949317767345163,
+   0.02999317767345163
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 6.085,
+  "new": 8.06
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 5.08,
+  "new": 6.955
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.005,
+  "new": 0.22
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 54.93,
+  "new": 51.105
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.10450000000000001,
+   -0.1291527363315227,
+   -0.07984726366847732
+  ],
+  "new": [
+   -0.13625,
+   -0.16316855008540873,
+   -0.10933144991459129
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.10450000000000001,
+   -0.1291527363315227,
+   -0.07984726366847732
+  ],
+  "new": [
+   -0.13625,
+   -0.16316855008540873,
+   -0.10933144991459129
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.05437500000000001,
+   -0.07249246289828927,
+   -0.03625753710171074
+  ],
+  "new": [
+   -0.07237500000000001,
+   -0.09040316172656851,
+   -0.05434683827343151
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -4.086350745377641,
+   -5.159478870403939,
+   -3.0132226203513426
+  ],
+  "new": [
+   -5.211970073790047,
+   -6.295258819043445,
+   -4.128681328536649
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.05437500000000001,
+   -0.07249267111847565,
+   -0.036257328881524366
+  ],
+  "new": [
+   -0.07237500000000001,
+   -0.09040336892043532,
+   -0.0543466310795647
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.05437500000000001,
+   -0.07249267111847565,
+   -0.036257328881524366
+  ],
+  "new": [
+   -0.07237500000000001,
+   -0.09040336892043532,
+   -0.0543466310795647
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.060675,
+   -0.07791656250652702,
+   -0.043433437493472976
+  ],
+  "new": [
+   -0.0781125,
+   -0.09579247696267852,
+   -0.06043252303732148
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.047375000000000014,
+   -0.07023833826280516,
+   -0.024511661737194865
+  ],
+  "new": [
+   -0.066,
+   -0.08793343306347676,
+   -0.04406656693652325
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.78,
+  "new": 9.81
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.285,
+  "new": 9.325
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.005,
+  "new": 0.175
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 45.41,
+  "new": 42.0
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.06212500000000002,
+   -0.08928543157011384,
+   -0.0349645684298862
+  ],
+  "new": [
+   -0.0925,
+   -0.12920413693027058,
+   -0.055795863069729425
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.06212500000000002,
+   -0.08928543157011384,
+   -0.0349645684298862
+  ],
+  "new": [
+   -0.0925,
+   -0.12920413693027058,
+   -0.055795863069729425
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.012,
+   -0.03294582921160779,
+   0.00894582921160779
+  ],
+  "new": [
+   -0.028625000000000005,
+   -0.05748119445167242,
+   0.00023119445167241529
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -4.264801222235249,
+   -5.3826062137669695,
+   -3.146996230703529
+  ],
+  "new": [
+   -4.973103069790796,
+   -6.205733078551438,
+   -3.7404730610301544
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.012000000000000005,
+   -0.03294606993761267,
+   0.00894606993761266
+  ],
+  "new": [
+   -0.028625000000000005,
+   -0.057481526089839446,
+   0.00023152608983943723
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.012000000000000005,
+   -0.03294606993761267,
+   0.00894606993761266
+  ],
+  "new": [
+   -0.028625000000000005,
+   -0.057481526089839446,
+   0.00023152608983943723
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.011549999999999998,
+   -0.033494651828542846,
+   0.010394651828542854
+  ],
+  "new": [
+   -0.0231125,
+   -0.05276322124660954,
+   0.006538221246609535
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.012500000000000002,
+   -0.03527342500093248,
+   0.010273425000932474
+  ],
+  "new": [
+   -0.03475,
+   -0.06353008217760679,
+   -0.005969917822393211
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.28,
+  "new": 8.495
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 6.36,
+  "new": 7.29
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.005,
+  "new": 0.28
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 54.535,
+  "new": 50.5
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.07462499999999998,
+   -0.10555358536659544,
+   -0.043696414633404526
+  ],
+  "new": [
+   -0.12537499999999996,
+   -0.15102092323870644,
+   -0.09972907676129349
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.07462499999999998,
+   -0.10555358536659544,
+   -0.043696414633404526
+  ],
+  "new": [
+   -0.12537499999999996,
+   -0.15102092323870644,
+   -0.09972907676129349
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   -0.0245,
+   -0.05099798299014574,
+   0.001997982990145735
+  ],
+  "new": [
+   -0.0615,
+   -0.08098378351145004,
+   -0.04201621648854996
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.923963268677438,
+   -3.8071465016903927,
+   -2.0407800356644836
+  ],
+  "new": [
+   -4.827419754491268,
+   -5.756331778789289,
+   -3.8985077301932463
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   -0.024500000000000004,
+   -0.050998287525884964,
+   0.001998287525884955
+  ],
+  "new": [
+   -0.0615,
+   -0.08098400743447154,
+   -0.04201599256552846
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   -0.024500000000000004,
+   -0.050998287525884964,
+   0.001998287525884955
+  ],
+  "new": [
+   -0.0615,
+   -0.08098400743447154,
+   -0.04201599256552846
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   -0.029112500000000003,
+   -0.05627883987068521,
+   -0.0019461601293147973
+  ],
+  "new": [
+   -0.0638625,
+   -0.08511758094170904,
+   -0.04260741905829096
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.019375000000000003,
+   -0.04785048052193756,
+   0.00910048052193756
+  ],
+  "new": [
+   -0.058875,
+   -0.0785176527901422,
+   -0.0392323472098578
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 9.075,
+  "new": 10.24
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 8.86,
+  "new": 9.715
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.17
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 42.295,
+  "new": 41.105
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.02975,
+   -0.0499794446478362,
+   -0.009520555352163802
+  ],
+  "new": [
+   -0.08175000000000002,
+   -0.10697049001914756,
+   -0.056529509980852474
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.02975,
+   -0.0499794446478362,
+   -0.009520555352163802
+  ],
+  "new": [
+   -0.08175000000000002,
+   -0.10697049001914756,
+   -0.056529509980852474
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.020374999999999997,
+   0.0013860935463597922,
+   0.0393639064536402
+  ],
+  "new": [
+   -0.017875000000000002,
+   -0.03720610693276223,
+   0.0014561069327622307
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -4.066843465229565,
+   -4.814694678712115,
+   -3.318992251747014
+  ],
+  "new": [
+   -5.038601291205768,
+   -6.145348792807322,
+   -3.931853789604213
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.020374999999999997,
+   0.0013858753108561273,
+   0.03936412468914387
+  ],
+  "new": [
+   -0.01787500000000001,
+   -0.03720632910110397,
+   0.0014563291011039474
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.020374999999999997,
+   0.0013858753108561273,
+   0.03936412468914387
+  ],
+  "new": [
+   -0.01787500000000001,
+   -0.03720632910110397,
+   0.0014563291011039474
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.026900000000000007,
+   0.006590754509818261,
+   0.04720924549018175
+  ],
+  "new": [
+   -0.012362499999999998,
+   -0.0318098063020137,
+   0.007084806302013701
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_nets110-129_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.013124999999999994,
+   -0.005139222958132128,
+   0.03138922295813212
+  ],
+  "new": [
+   -0.024000000000000004,
+   -0.04384310205890149,
+   -0.004156897941098522
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.99,
+  "new": 8.73
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.33,
+  "new": 7.92
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.01,
+  "new": 0.22
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 48.4,
+  "new": 47.8
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.018750000000000006,
+   -0.09499469661064959,
+   0.057494696610649584
+  ],
+  "new": [
+   -0.07325,
+   -0.13161837895855938,
+   -0.014881621041440606
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.018750000000000006,
+   -0.09499469661064959,
+   0.057494696610649584
+  ],
+  "new": [
+   -0.07325,
+   -0.13161837895855938,
+   -0.014881621041440606
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.0165,
+   -0.05807647014306859,
+   0.09107647014306859
+  ],
+  "new": [
+   -0.018749999999999996,
+   -0.07696110737007156,
+   0.03946110737007156
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.165227612334794,
+   -3.2618710386620844,
+   -1.068584186007504
+  ],
+  "new": [
+   -3.2359733757788356,
+   -4.398590073572545,
+   -2.0733566779851262
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.016500000000000008,
+   -0.05808165168450443,
+   0.09108165168450444
+  ],
+  "new": [
+   -0.018750000000000013,
+   -0.07696515185306048,
+   0.03946515185306046
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.016500000000000008,
+   -0.05808165168450443,
+   0.09108165168450444
+  ],
+  "new": [
+   -0.018750000000000013,
+   -0.07696515185306048,
+   0.03946515185306046
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.01672500000000001,
+   -0.06142992230307528,
+   0.09487992230307529
+  ],
+  "new": [
+   -0.016275000000000005,
+   -0.07739072796268767,
+   0.04484072796268767
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.016250000000000004,
+   -0.05544572173615041,
+   0.08794572173615041
+  ],
+  "new": [
+   -0.021500000000000002,
+   -0.07714937272935246,
+   0.03414937272935245
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 8.02,
+  "new": 9.24
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.62,
+  "new": 8.85
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.03,
+  "new": 0.06
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 43.21,
+  "new": 41.59
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.018,
+   -0.05021971781378601,
+   0.014219717813786014
+  ],
+  "new": [
+   -0.0605,
+   -0.1026313313461609,
+   -0.018368668653839106
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.018,
+   -0.05021971781378601,
+   0.014219717813786014
+  ],
+  "new": [
+   -0.0605,
+   -0.1026313313461609,
+   -0.018368668653839106
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.01725,
+   -0.015534371737918051,
+   0.050034371737918054
+  ],
+  "new": [
+   -0.006000000000000002,
+   -0.04777051117714505,
+   0.03577051117714505
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.9732808755090834,
+   -3.968497620825606,
+   -1.9780641301925606
+  ],
+  "new": [
+   -4.355418857827795,
+   -5.364445666682356,
+   -3.3463920489732333
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.017250000000000005,
+   -0.015536649582126586,
+   0.0500366495821266
+  ],
+  "new": [
+   -0.00600000000000001,
+   -0.047773413374500986,
+   0.03577341337450096
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.017250000000000005,
+   -0.015536649582126586,
+   0.0500366495821266
+  ],
+  "new": [
+   -0.00600000000000001,
+   -0.047773413374500986,
+   0.03577341337450096
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.021300000000000006,
+   -0.013934686368283523,
+   0.056534686368283536
+  ],
+  "new": [
+   -0.0005999999999999964,
+   -0.0451469810424682,
+   0.043946981042468206
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.012750000000000006,
+   -0.018686501917776988,
+   0.044186501917776996
+  ],
+  "new": [
+   -0.011999999999999997,
+   -0.0512433378586397,
+   0.027243337858639707
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.78,
+  "new": 8.25
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 6.71,
+  "new": 7.41
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.02,
+  "new": 0.24
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 55.77,
+  "new": 49.81
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.024,
+   -0.08307723524336594,
+   0.035077235243365944
+  ],
+  "new": [
+   -0.08525,
+   -0.12234620614362068,
+   -0.048153793856379336
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.024,
+   -0.08307723524336594,
+   0.035077235243365944
+  ],
+  "new": [
+   -0.08525,
+   -0.12234620614362068,
+   -0.048153793856379336
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.011250000000000001,
+   -0.048342539182770185,
+   0.07084253918277018
+  ],
+  "new": [
+   -0.03075000000000001,
+   -0.06330160867376605,
+   0.0018016086737660288
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -1.0588952842982624,
+   -2.1238187835988978,
+   0.006028215002372939
+  ],
+  "new": [
+   -3.4750154023291664,
+   -4.198532643735343,
+   -2.7514981609229894
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.011250000000000003,
+   -0.04834667964705404,
+   0.07084667964705404
+  ],
+  "new": [
+   -0.03075,
+   -0.06330387034569585,
+   0.001803870345695846
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.011250000000000003,
+   -0.04834667964705404,
+   0.07084667964705404
+  ],
+  "new": [
+   -0.03075,
+   -0.06330387034569585,
+   0.001803870345695846
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.0031499999999999957,
+   -0.06179587815581438,
+   0.06809587815581437
+  ],
+  "new": [
+   -0.030750000000000006,
+   -0.06991393048459027,
+   0.008413930484590257
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.020250000000000004,
+   -0.03449317767345162,
+   0.07499317767345162
+  ],
+  "new": [
+   -0.03075,
+   -0.05784674953065366,
+   -0.003653250469346333
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 8.92,
+  "new": 10.16
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 8.51,
+  "new": 9.96
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.09
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 41.79,
+  "new": 38.54
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.004500000000000004,
+   -0.03923687472831134,
+   0.04823687472831135
+  ],
+  "new": [
+   -0.037500000000000006,
+   -0.08815005873639241,
+   0.013150058736392398
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.004500000000000004,
+   -0.03923687472831134,
+   0.04823687472831135
+  ],
+  "new": [
+   -0.037500000000000006,
+   -0.08815005873639241,
+   0.013150058736392398
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.03975,
+   -0.007302937902430702,
+   0.08680293790243071
+  ],
+  "new": [
+   0.016999999999999994,
+   -0.03240570256559459,
+   0.06640570256559458
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.5841603906794397,
+   -3.888163194224034,
+   -1.2801575871348456
+  ],
+  "new": [
+   -4.138057063062364,
+   -5.5154446509228485,
+   -2.76066947520188
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.039749999999999994,
+   -0.007306207120549427,
+   0.08680620712054941
+  ],
+  "new": [
+   0.01699999999999999,
+   -0.032409135252801716,
+   0.0664091352528017
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.039749999999999994,
+   -0.007306207120549427,
+   0.08680620712054941
+  ],
+  "new": [
+   0.01699999999999999,
+   -0.032409135252801716,
+   0.0664091352528017
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.042675000000000005,
+   -0.0076659780393358995,
+   0.09301597803933591
+  ],
+  "new": [
+   0.024875,
+   -0.024683601683370075,
+   0.07443360168337007
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/from_dirgnn_pc_undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.036500000000000005,
+   -0.008334422994163947,
+   0.08133442299416396
+  ],
+  "new": [
+   0.008249999999999999,
+   -0.04128304933261335,
+   0.05778304933261335
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 8.04,
+  "new": 8.9
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.35,
+  "new": 8.08
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.29
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 48.72,
+  "new": 47.19
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.01750000000000001,
+   -0.09261198742544363,
+   0.05761198742544361
+  ],
+  "new": [
+   -0.069,
+   -0.12937416942699914,
+   -0.008625830573000856
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.01750000000000001,
+   -0.09261198742544363,
+   0.05761198742544361
+  ],
+  "new": [
+   -0.069,
+   -0.12937416942699914,
+   -0.008625830573000856
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.017749999999999995,
+   -0.0567895358199258,
+   0.0922895358199258
+  ],
+  "new": [
+   -0.014499999999999999,
+   -0.07327936594588275,
+   0.04427936594588275
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.066349696915265,
+   -3.228251117478786,
+   -0.9044482763517439
+  ],
+  "new": [
+   -3.287394379453803,
+   -4.390806838848865,
+   -2.1839819200587414
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.01775000000000001,
+   -0.05679471479518058,
+   0.09229471479518059
+  ],
+  "new": [
+   -0.014500000000000002,
+   -0.07328344991123587,
+   0.04428344991123587
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.01775000000000001,
+   -0.05679471479518058,
+   0.09229471479518059
+  ],
+  "new": [
+   -0.014500000000000002,
+   -0.07328344991123587,
+   0.04428344991123587
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.017975,
+   -0.0595343072693615,
+   0.09548430726936151
+  ],
+  "new": [
+   -0.008875000000000001,
+   -0.06977244834110277,
+   0.05202244834110276
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.01750000000000002,
+   -0.05479667742935189,
+   0.08979667742935192
+  ],
+  "new": [
+   -0.02075,
+   -0.07765504442195194,
+   0.03615504442195193
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 9.28,
+  "new": 10.93
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 8.77,
+  "new": 10.15
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.18
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 45.74,
+  "new": 41.68
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.013500000000000003,
+   -0.046997635317423764,
+   0.07399763531742377
+  ],
+  "new": [
+   -0.018250000000000002,
+   -0.0814582409362102,
+   0.04495824093621019
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.013500000000000003,
+   -0.046997635317423764,
+   0.07399763531742377
+  ],
+  "new": [
+   -0.018250000000000002,
+   -0.0814582409362102,
+   0.04495824093621019
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.04875,
+   -0.01227423667076876,
+   0.10977423667076877
+  ],
+  "new": [
+   0.036250000000000004,
+   -0.02613894394241658,
+   0.0986389439424166
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -1.1325563809752075,
+   -1.6984619851287095,
+   -0.5666507768217055
+  ],
+  "new": [
+   -2.610399432669241,
+   -3.779078051356767,
+   -1.441720813981715
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.04875000000000001,
+   -0.012278476608785324,
+   0.10977847660878534
+  ],
+  "new": [
+   0.036250000000000004,
+   -0.02614327869971414,
+   0.09864327869971415
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.04875000000000001,
+   -0.012278476608785324,
+   0.10977847660878534
+  ],
+  "new": [
+   0.036250000000000004,
+   -0.02614327869971414,
+   0.09864327869971415
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.05032500000000001,
+   -0.01477171689821373,
+   0.11542171689821375
+  ],
+  "new": [
+   0.03850000000000001,
+   -0.02945906294354652,
+   0.10645906294354654
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.04700000000000002,
+   -0.010986089294636084,
+   0.10498608929463613
+  ],
+  "new": [
+   0.033749999999999995,
+   -0.02357937122183449,
+   0.09107937122183449
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.52,
+  "new": 9.72
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.23,
+  "new": 9.41
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.02,
+  "new": 0.13
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 44.39,
+  "new": 39.7
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.0305,
+   -0.07539941799177358,
+   0.01439941799177357
+  ],
+  "new": [
+   -0.048499999999999995,
+   -0.08797893886618534,
+   -0.00902106113381465
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.0305,
+   -0.07539941799177358,
+   0.01439941799177357
+  ],
+  "new": [
+   -0.048499999999999995,
+   -0.08797893886618534,
+   -0.00902106113381465
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.004749999999999999,
+   -0.03636245067190716,
+   0.045862450671907154
+  ],
+  "new": [
+   0.006,
+   -0.031170364660573345,
+   0.04317036466057334
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -3.317537367470064,
+   -4.399951894064839,
+   -2.235122840875289
+  ],
+  "new": [
+   -4.449512344604889,
+   -5.5869850971755595,
+   -3.3120395920342185
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.004750000000000002,
+   -0.036365307147498964,
+   0.04586530714749897
+  ],
+  "new": [
+   0.006000000000000003,
+   -0.031172947241705256,
+   0.04317294724170526
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.004750000000000002,
+   -0.036365307147498964,
+   0.04586530714749897
+  ],
+  "new": [
+   0.006000000000000003,
+   -0.031172947241705256,
+   0.04317294724170526
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.010600000000000002,
+   -0.032637705160307895,
+   0.05383770516030789
+  ],
+  "new": [
+   0.014100000000000019,
+   -0.02368549291241402,
+   0.05188549291241405
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/no_mp_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   -0.0017499999999999933,
+   -0.041221329418671016,
+   0.037721329418671026
+  ],
+  "new": [
+   -0.0029999999999999875,
+   -0.03985226133155397,
+   0.033852261331553994
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 8.13,
+  "new": 8.53
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 6.58,
+  "new": 7.36
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.02,
+  "new": 0.27
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 56.59,
+  "new": 55.41
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.01525,
+   -0.07057049493858492,
+   0.040070494938584916
+  ],
+  "new": [
+   -0.07825000000000001,
+   -0.11254508721741352,
+   -0.0439549127825865
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.01525,
+   -0.07057049493858492,
+   0.040070494938584916
+  ],
+  "new": [
+   -0.07825000000000001,
+   -0.11254508721741352,
+   -0.0439549127825865
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.019999999999999997,
+   -0.034853176115882296,
+   0.0748531761158823
+  ],
+  "new": [
+   -0.02375,
+   -0.05565331175990982,
+   0.008153311759909819
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.7930077956189939,
+   -1.937448262777139,
+   0.35143267153915125
+  ],
+  "new": [
+   -2.363597198974533,
+   -3.503354126680509,
+   -1.2238402712685565
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.019999999999999997,
+   -0.03485698729123543,
+   0.07485698729123542
+  ],
+  "new": [
+   -0.02375000000000002,
+   -0.05565552838844575,
+   0.008155528388445708
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.019999999999999997,
+   -0.03485698729123543,
+   0.07485698729123542
+  ],
+  "new": [
+   -0.02375000000000002,
+   -0.05565552838844575,
+   0.008155528388445708
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.005599999999999994,
+   -0.05719383425334308,
+   0.06839383425334307
+  ],
+  "new": [
+   -0.028025,
+   -0.06718624903807965,
+   0.011136249038079644
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_backoff3_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.03600000000000002,
+   -0.013224664613644958,
+   0.085224664613645
+  ],
+  "new": [
+   -0.018999999999999993,
+   -0.044932715632715045,
+   0.00693271563271506
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 9.77,
+  "new": 10.25
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 9.27,
+  "new": 8.96
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.0,
+  "new": 0.32
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 47.23,
+  "new": 48.34
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   0.025750000000000002,
+   -0.028850286695675867,
+   0.08035028669567587
+  ],
+  "new": [
+   -0.035250000000000004,
+   -0.10355075819674332,
+   0.033050758196743316
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   0.025750000000000002,
+   -0.028850286695675867,
+   0.08035028669567587
+  ],
+  "new": [
+   -0.035250000000000004,
+   -0.10355075819674332,
+   0.033050758196743316
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.060999999999999985,
+   0.0058870354725859275,
+   0.11611296452741404
+  ],
+  "new": [
+   0.019249999999999996,
+   -0.046450024826859844,
+   0.08495002482685984
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -0.5816851135635576,
+   -1.1103436631996864,
+   -0.05302656392742877
+  ],
+  "new": [
+   -2.046642908398156,
+   -3.3892204757779787,
+   -0.7040653410183333
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.061,
+   0.005883206247244428,
+   0.11611679375275558
+  ],
+  "new": [
+   0.019249999999999982,
+   -0.04645458963664941,
+   0.08495458963664937
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.061,
+   0.005883206247244428,
+   0.11611679375275558
+  ],
+  "new": [
+   0.019249999999999982,
+   -0.04645458963664941,
+   0.08495458963664937
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.06505000000000002,
+   0.008517955251044637,
+   0.12158204474895541
+  ],
+  "new": [
+   0.015424999999999994,
+   -0.057269084483105734,
+   0.08811908448310572
+  ],
+  "old_class": "above",
+  "new_class": "n.s.",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.056500000000000015,
+   -1.7471453312468965e-05,
+   0.1130174714533125
+  ],
+  "new": [
+   0.0235,
+   -0.03527377640972448,
+   0.08227377640972448
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN problems/run",
+  "old": 7.89,
+  "new": 9.49
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_late/run",
+  "old": 7.29,
+  "new": 8.99
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN too_early/run",
+  "old": 0.02,
+  "new": 0.22
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "Dir-GNN handovers/run",
+  "old": 46.17,
+  "new": 42.15
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common (problem rate)",
+  "old": [
+   -0.021249999999999998,
+   -0.06951667557694438,
+   0.027016675576944385
+  ],
+  "new": [
+   -0.05425000000000001,
+   -0.10411564335542056,
+   -0.004384356644579444
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_graph (problem rate)",
+  "old": [
+   -0.021249999999999998,
+   -0.06951667557694438,
+   0.027016675576944385
+  ],
+  "new": [
+   -0.05425000000000001,
+   -0.10411564335542056,
+   -0.004384356644579444
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (problem rate)",
+  "old": [
+   0.014000000000000004,
+   -0.03442799426984354,
+   0.06242799426984355
+  ],
+  "new": [
+   0.0002499999999999973,
+   -0.04528318850300295,
+   0.04578318850300295
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus flat front at equal HO",
+  "old": [
+   -2.3012775537372225,
+   -3.1730654404945318,
+   -1.4294896669799133
+  ],
+  "new": [
+   -3.6887233242043727,
+   -4.865631477446646,
+   -2.511815170962099
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 2 s)",
+  "old": [
+   0.014000000000000002,
+   -0.034431359026293976,
+   0.06243135902629399
+  ],
+  "new": [
+   0.00024999999999999746,
+   -0.04528635212957957,
+   0.04578635212957957
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (window 5 s)",
+  "old": [
+   0.014000000000000002,
+   -0.034431359026293976,
+   0.06243135902629399
+  ],
+  "new": [
+   0.00024999999999999746,
+   -0.04528635212957957,
+   0.04578635212957957
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 0.1)",
+  "old": [
+   0.014675000000000004,
+   -0.03682531866290335,
+   0.06617531866290337
+  ],
+  "new": [
+   0.004974999999999996,
+   -0.04053328370858826,
+   0.05048328370858825
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/graph_full/features_rsrq/closed_loop/undirected_iid_greedy_delta1_pair_lam1",
+  "quantity": "minus common_fine (ping-pong weight 2)",
+  "old": [
+   0.013249999999999998,
+   -0.03298031479054014,
+   0.05948031479054013
+  ],
+  "new": [
+   -0.005000000000000002,
+   -0.051498198888093205,
+   0.041498198888093196
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_column.json",
+  "quantity": "minus common (problems)",
+  "old": [
+   -1.6400000000000001,
+   -3.103405692287532,
+   -0.1765943077124681
+  ],
+  "new": [
+   -2.1999999999999997,
+   -3.647994132584797,
+   -0.7520058674152026
+  ],
+  "old_class": "below",
+  "new_class": "below",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_column.json",
+  "quantity": "minus own front",
+  "old": [
+   -1.4202327677091133,
+   -2.876968242145933,
+   0.03650270672770617
+  ],
+  "new": [
+   -1.403820078992161,
+   -2.707403990387083,
+   -0.10023616759723963
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_column.json",
+  "quantity": "minus common (ping_pong)",
+  "old": [
+   0.44000000000000006,
+   -0.21320264117237486,
+   1.093202641172375
+  ],
+  "new": [
+   0.82,
+   0.04679147340448975,
+   1.59320852659551
+  ],
+  "old_class": "n.s.",
+  "new_class": "above",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_column.json",
+  "quantity": "minus common (handovers)",
+  "old": [
+   5.220000000000001,
+   0.8395072501499001,
+   9.600492749850101
+  ],
+  "new": [
+   8.16,
+   2.9067028374172494,
+   13.41329716258275
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_row.json",
+  "quantity": "minus common (problems)",
+  "old": [
+   0.72,
+   -1.2267991302714294,
+   2.6667991302714293
+  ],
+  "new": [
+   0.36000000000000043,
+   -1.413808036513534,
+   2.133808036513535
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_row.json",
+  "quantity": "minus own front",
+  "old": [
+   0.994826063321329,
+   -0.8721647173471644,
+   2.861816843989822
+  ],
+  "new": [
+   1.026752714830644,
+   -0.9419263532141915,
+   2.995431782875479
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_row.json",
+  "quantity": "minus common (ping_pong)",
+  "old": [
+   0.3,
+   0.1184001371471532,
+   0.4815998628528468
+  ],
+  "new": [
+   0.86,
+   0.06475337259438829,
+   1.6552466274056117
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/per_cell_row.json",
+  "quantity": "minus common (handovers)",
+  "old": [
+   3.56,
+   1.1500504567233856,
+   5.9699495432766145
+  ],
+  "new": [
+   5.940000000000001,
+   0.4152634076908255,
+   11.464736592309176
+  ],
+  "old_class": "above",
+  "new_class": "above",
+  "held": true
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "calibration ratio, hotspot Set 2",
+  "old": 3.454566135983519,
+  "new": 3.9400218245389422
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "calibration ratio, macro-only Set 3",
+  "old": 5.2316130699994225,
+  "new": 5.966789710185257
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "best flat Hys_eff",
+  "old": 1.0,
+  "new": 1.0
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "best flat problems/run",
+  "old": 8.74,
+  "new": 11.66
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "best flat HO/run",
+  "old": 51.34,
+  "new": 48.07
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "best flat too-late/run",
+  "old": 8.5,
+  "new": 10.8
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "best flat too-early/run",
+  "old": 0.0,
+  "new": 0.49
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "gate (directed - common)",
+  "old": [
+   -1.7,
+   -3.414417603736032,
+   0.014417603736032403
+  ],
+  "new": [
+   -3.56,
+   -5.510864810897977,
+   -1.609135189102023
+  ],
+  "old_class": "n.s.",
+  "new_class": "below",
+  "held": false
+ },
+ {
+  "result": "dirgnn_pc_load70/screen.json",
+  "quantity": "per-edge headroom",
+  "old": [
+   -0.5200000000000002,
+   -1.4402507449603077,
+   0.4002507449603072
+  ],
+  "new": [
+   -1.0199999999999996,
+   -2.135206528675294,
+   0.09520652867529455
+  ],
+  "old_class": "n.s.",
+  "new_class": "n.s.",
+  "held": true
+ }
+]

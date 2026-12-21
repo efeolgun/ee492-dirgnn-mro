@@ -1,0 +1,103 @@
+{
+ "equivalence_check": true,
+ "network_tuned": {
+  "100": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "101": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "102": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "103": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "104": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "105": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "106": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "107": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "108": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "109": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  }
+ },
+ "layout_wide": {
+  "hys_eff_db": 2.0,
+  "ttt_steps": 0,
+  "chosen_on": [
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209
+  ]
+ },
+ "training_networks_best": {
+  "200": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "201": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "202": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "203": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "204": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "205": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "206": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "207": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "208": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  },
+  "209": {
+   "hys_eff_db": 2.0,
+   "ttt_steps": 0
+  }
+ }
+}

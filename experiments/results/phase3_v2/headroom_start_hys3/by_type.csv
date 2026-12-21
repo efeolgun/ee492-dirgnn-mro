@@ -1,0 +1,5 @@
+method,too_late,too_early,wrong_cell,ping_pong,hof_on_target,problems,handovers,useful_handovers,hof_state2,hof_state3,coverage_rlf
+common,18.29,0.85,1.83,5.1,0.06,26.13,120.64,110.44,50.78,0.06,0.18
+layout_wide,18.29,0.85,1.83,5.1,0.06,26.13,120.64,110.44,50.78,0.06,0.18
+per_edge,19.45,0.78,1.84,4.26,0.06,26.39,113.99,105.47,51.98,0.06,0.18
+start_common,30.53,0.42,1.03,0.36,0.01,32.35,73.16,72.44,63.73,0.01,0.21

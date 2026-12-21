@@ -1,0 +1,1942 @@
+{
+ "model": "dirgnn_pc_fading",
+ "calibration": {
+  "hof_state2_pct": 40.14423076923077,
+  "hof_state3_pct": 0.0,
+  "tr36839_set2_pct": [
+   3.705,
+   0.113
+  ]
+ },
+ "sweep": {
+  "-2": {
+   "too_late": 15.75,
+   "too_early": 160.37,
+   "wrong_cell": 5.93,
+   "ping_pong": 1229.8,
+   "problems": 1416.69,
+   "handovers": 1524.9,
+   "hof_state2": 150.53,
+   "hof_state3": 112.33,
+   "hof_on_target": 4.84,
+   "problem_rate": 35.41725,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "0": {
+   "too_late": 21.13,
+   "too_early": 12.0,
+   "wrong_cell": 1.58,
+   "ping_pong": 117.85,
+   "problems": 153.64,
+   "handovers": 222.35,
+   "hof_state2": 79.21,
+   "hof_state3": 1.38,
+   "hof_on_target": 1.08,
+   "problem_rate": 3.841,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "1": {
+   "too_late": 27.58,
+   "too_early": 3.54,
+   "wrong_cell": 0.85,
+   "ping_pong": 3.83,
+   "problems": 35.81,
+   "handovers": 59.61,
+   "hof_state2": 46.02,
+   "hof_state3": 0.03,
+   "hof_on_target": 0.01,
+   "problem_rate": 0.89525,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "2": {
+   "too_late": 29.71,
+   "too_early": 0.95,
+   "wrong_cell": 0.27,
+   "ping_pong": 0.04,
+   "problems": 30.97,
+   "handovers": 34.29,
+   "hof_state2": 24.74,
+   "hof_state3": 0.0,
+   "hof_on_target": 0.0,
+   "problem_rate": 0.77425,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "3": {
+   "too_late": 31.21,
+   "too_early": 0.17,
+   "wrong_cell": 0.04,
+   "ping_pong": 0.0,
+   "problems": 31.42,
+   "handovers": 23.81,
+   "hof_state2": 16.13,
+   "hof_state3": 0.0,
+   "hof_on_target": 0.0,
+   "problem_rate": 0.7855,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "4": {
+   "too_late": 33.52,
+   "too_early": 0.03,
+   "wrong_cell": 0.02,
+   "ping_pong": 0.0,
+   "problems": 33.57,
+   "handovers": 16.51,
+   "hof_state2": 14.05,
+   "hof_state3": 0.0,
+   "hof_on_target": 0.0,
+   "problem_rate": 0.83925,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "5": {
+   "too_late": 36.68,
+   "too_early": 0.01,
+   "wrong_cell": 0.0,
+   "ping_pong": 0.0,
+   "problems": 36.69,
+   "handovers": 10.25,
+   "hof_state2": 14.31,
+   "hof_state3": 0.0,
+   "hof_on_target": 0.0,
+   "problem_rate": 0.91725,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  },
+  "6": {
+   "too_late": 40.86,
+   "too_early": 0.0,
+   "wrong_cell": 0.0,
+   "ping_pong": 0.0,
+   "problems": 40.86,
+   "handovers": 4.38,
+   "hof_state2": 15.04,
+   "hof_state3": 0.0,
+   "hof_on_target": 0.0,
+   "problem_rate": 1.0215,
+   "rejections": 0.0,
+   "rejection_rlf": 0.0
+  }
+ },
+ "headroom": {
+  "per_network": [
+   {
+    "net": 100,
+    "common_h_eff": 2,
+    "common": 27.8,
+    "per_edge": 28.8,
+    "edges_moved": 19,
+    "active_edges": 85,
+    "active_edges_with_problems_at_common": 58
+   },
+   {
+    "net": 101,
+    "common_h_eff": 3,
+    "common": 18.8,
+    "per_edge": 17.0,
+    "edges_moved": 23,
+    "active_edges": 73,
+    "active_edges_with_problems_at_common": 52
+   },
+   {
+    "net": 102,
+    "common_h_eff": 2,
+    "common": 21.2,
+    "per_edge": 17.8,
+    "edges_moved": 22,
+    "active_edges": 77,
+    "active_edges_with_problems_at_common": 53
+   },
+   {
+    "net": 103,
+    "common_h_eff": 3,
+    "common": 31.4,
+    "per_edge": 31.8,
+    "edges_moved": 24,
+    "active_edges": 72,
+    "active_edges_with_problems_at_common": 52
+   },
+   {
+    "net": 104,
+    "common_h_eff": 2,
+    "common": 27.4,
+    "per_edge": 25.6,
+    "edges_moved": 13,
+    "active_edges": 86,
+    "active_edges_with_problems_at_common": 47
+   },
+   {
+    "net": 105,
+    "common_h_eff": 3,
+    "common": 65.0,
+    "per_edge": 61.2,
+    "edges_moved": 29,
+    "active_edges": 98,
+    "active_edges_with_problems_at_common": 76
+   },
+   {
+    "net": 106,
+    "common_h_eff": 3,
+    "common": 32.6,
+    "per_edge": 30.0,
+    "edges_moved": 25,
+    "active_edges": 104,
+    "active_edges_with_problems_at_common": 73
+   },
+   {
+    "net": 107,
+    "common_h_eff": 2,
+    "common": 29.0,
+    "per_edge": 28.2,
+    "edges_moved": 20,
+    "active_edges": 83,
+    "active_edges_with_problems_at_common": 56
+   },
+   {
+    "net": 108,
+    "common_h_eff": 2,
+    "common": 25.8,
+    "per_edge": 24.0,
+    "edges_moved": 13,
+    "active_edges": 74,
+    "active_edges_with_problems_at_common": 48
+   },
+   {
+    "net": 109,
+    "common_h_eff": 2,
+    "common": 28.6,
+    "per_edge": 24.2,
+    "edges_moved": 22,
+    "active_edges": 94,
+    "active_edges_with_problems_at_common": 64
+   }
+  ],
+  "per_edge_minus_common_per_run": [
+   -1.8999999999999997,
+   -3.1512765737437904,
+   -0.6487234262562089
+  ]
+ },
+ "directed": {
+  "sign": "load",
+  "per_network": [
+   {
+    "net": 100,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 2,
+    "directed": 26.6,
+    "common": 27.8
+   },
+   {
+    "net": 101,
+    "chosen_h": 2,
+    "chosen_d": 1,
+    "common_h": 3,
+    "directed": 18.0,
+    "common": 18.8
+   },
+   {
+    "net": 102,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 2,
+    "directed": 14.8,
+    "common": 21.2
+   },
+   {
+    "net": 103,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 3,
+    "directed": 27.6,
+    "common": 31.4
+   },
+   {
+    "net": 104,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 2,
+    "directed": 23.6,
+    "common": 27.4
+   },
+   {
+    "net": 105,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 3,
+    "directed": 59.2,
+    "common": 65.0
+   },
+   {
+    "net": 106,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 3,
+    "directed": 28.2,
+    "common": 32.6
+   },
+   {
+    "net": 107,
+    "chosen_h": 2,
+    "chosen_d": 0,
+    "common_h": 2,
+    "directed": 29.0,
+    "common": 29.0
+   },
+   {
+    "net": 108,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 2,
+    "directed": 22.6,
+    "common": 25.8
+   },
+   {
+    "net": 109,
+    "chosen_h": 2,
+    "chosen_d": 2,
+    "common_h": 2,
+    "directed": 24.0,
+    "common": 28.6
+   }
+  ],
+  "directed_minus_common_per_run": [
+   -3.3999999999999995,
+   -4.921511469559134,
+   -1.8784885304408643
+  ],
+  "floor_networks": 0,
+  "fixed_h": [
+   {
+    "h_eff": 1,
+    "common_problems_per_run": 35.56,
+    "chosen_d": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     2,
+     1
+    ],
+    "directed_minus_common_per_run": [
+     -5.4,
+     -8.012803116960786,
+     -2.787196883039214
+    ]
+   },
+   {
+    "h_eff": 2,
+    "common_problems_per_run": 30.22,
+    "chosen_d": [
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2
+    ],
+    "directed_minus_common_per_run": [
+     -2.8599999999999994,
+     -4.328346034965872,
+     -1.391653965034127
+    ]
+   },
+   {
+    "h_eff": 3,
+    "common_problems_per_run": 30.8,
+    "chosen_d": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     1,
+     0,
+     1,
+     1
+    ],
+    "directed_minus_common_per_run": [
+     -0.4,
+     -1.1448970506049818,
+     0.34489705060498177
+    ]
+   },
+   {
+    "h_eff": 4,
+    "common_problems_per_run": 32.959999999999994,
+    "chosen_d": [
+     0,
+     0,
+     2,
+     -1,
+     0,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    "directed_minus_common_per_run": [
+     -0.22000000000000028,
+     -1.0192400000000021,
+     0.5792400000000016
+    ]
+   }
+  ],
+  "pareto": [
+   {
+    "h_eff": 1,
+    "d": -2,
+    "problems_per_run": 73.05,
+    "handovers_per_run": 95.79999999999998,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 1,
+    "d": -1,
+    "problems_per_run": 45.65,
+    "handovers_per_run": 69.06,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 1,
+    "d": 0,
+    "problems_per_run": 35.81,
+    "handovers_per_run": 59.60999999999999,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 1,
+    "d": 1,
+    "problems_per_run": 31.089999999999996,
+    "handovers_per_run": 65.47,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 1,
+    "d": 2,
+    "problems_per_run": 34.290000000000006,
+    "handovers_per_run": 81.66999999999999,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 2,
+    "d": -2,
+    "problems_per_run": 45.91,
+    "handovers_per_run": 50.96,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 2,
+    "d": -1,
+    "problems_per_run": 34.89,
+    "handovers_per_run": 39.35,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 2,
+    "d": 0,
+    "problems_per_run": 30.970000000000006,
+    "handovers_per_run": 34.290000000000006,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 2,
+    "d": 1,
+    "problems_per_run": 29.380000000000003,
+    "handovers_per_run": 32.89,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 2,
+    "d": 2,
+    "problems_per_run": 28.509999999999998,
+    "handovers_per_run": 37.730000000000004,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 3,
+    "d": -2,
+    "problems_per_run": 38.19,
+    "handovers_per_run": 32.05,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 3,
+    "d": -1,
+    "problems_per_run": 33.57,
+    "handovers_per_run": 26.880000000000003,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 3,
+    "d": 0,
+    "problems_per_run": 31.420000000000005,
+    "handovers_per_run": 23.809999999999995,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 3,
+    "d": 1,
+    "problems_per_run": 31.52,
+    "handovers_per_run": 21.73,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 3,
+    "d": 2,
+    "problems_per_run": 32.63,
+    "handovers_per_run": 20.659999999999997,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 4,
+    "d": -2,
+    "problems_per_run": 37.12,
+    "handovers_per_run": 21.63,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 4,
+    "d": -1,
+    "problems_per_run": 34.220000000000006,
+    "handovers_per_run": 18.900000000000002,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 4,
+    "d": 0,
+    "problems_per_run": 33.57,
+    "handovers_per_run": 16.51,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 4,
+    "d": 1,
+    "problems_per_run": 34.050000000000004,
+    "handovers_per_run": 14.51,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   },
+   {
+    "h_eff": 4,
+    "d": 2,
+    "problems_per_run": 36.129999999999995,
+    "handovers_per_run": 12.69,
+    "rejections_per_run": 0.0,
+    "rejection_rlf_per_run": 0.0
+   }
+  ]
+ },
+ "asymmetry_w0": {
+  "pairs": 416,
+  "too_late_each_way": [
+   [
+    9,
+    0
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    3,
+    13
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    9,
+    13
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    16,
+    11
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    1,
+    27
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    2,
+    16
+   ],
+   [
+    5,
+    11
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    7,
+    9
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0,
+    15
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    12,
+    5
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    0,
+    9
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    27,
+    4
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    26
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    28,
+    12
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    21,
+    31
+   ],
+   [
+    3,
+    17
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    16,
+    14
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    19,
+    10
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    14
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    6,
+    12
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    1,
+    13
+   ],
+   [
+    8,
+    12
+   ],
+   [
+    14,
+    17
+   ],
+   [
+    25,
+    24
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    14,
+    11
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    11,
+    13
+   ],
+   [
+    13,
+    6
+   ],
+   [
+    19,
+    11
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    18,
+    15
+   ],
+   [
+    11,
+    14
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    32,
+    26
+   ],
+   [
+    5,
+    21
+   ],
+   [
+    2,
+    17
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    60,
+    7
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    10
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    12,
+    16
+   ],
+   [
+    8,
+    13
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    9,
+    11
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    5,
+    14
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    35,
+    22
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    16
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    11
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    8,
+    25
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    6,
+    12
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    11,
+    6
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    2,
+    21
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    31
+   ],
+   [
+    0,
+    15
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    11,
+    15
+   ],
+   [
+    6,
+    26
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    0,
+    19
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    26,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    15
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "one_way_crossings": 17,
+  "one_way_crossings_5plus": 0,
+  "significant_crossings": 0,
+  "one_way_attempts": 85,
+  "one_way_attempts_5plus": 20,
+  "significant_attempts": 68
+ }
+}

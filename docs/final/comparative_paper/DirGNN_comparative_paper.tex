@@ -1,0 +1,215 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{textcomp}
+\hyphenation{Dir-GNN GINE-Conv}
+\begin{document}
+\title{Is a Learned Dir-GNN Handover Controller Viable? A Comparison with Flat, Cell-Level and Undirected Rivals}
+\author{\IEEEauthorblockN{Efe Olgun}\IEEEauthorblockA{EE492 Senior Design Project\\Department of Electrical and Electronics Engineering\\Bo\u{g}azi\c{c}i University}}
+\maketitle
+\begin{abstract}
+
+A cell individual offset (CIO) moves the handover border between two cells and can differ by direction. We test whether a directed graph neural network (Dir-GNN) can learn these offsets in a closed loop. Each controller is compared with flat settings at the same number of handovers (the flat front); problems are handover failures and ping-pongs. On a probe where 3 of 13 cells send 6~dB more interference at unchanged reference signals, the loop had about 15~\% fewer problems than a flat setting tuned on training networks. Offsets equal in both directions lost this gain. On unseen networks of the same layout, it was not shown to differ from a per-network search over all 156 offsets, at about 1/34 of that search's runs after 800 training runs. On the one-way probe, used without retraining, it stayed below the flat front under weaker pressure (+4 and +5~dB, secondary test) and at 70~\% load. The probe is outside the TS 36.331 p-a list, and in our in-standard models no directed setting was shown to beat the flat front. On the probe, a per-cell bias search (CRE) beat the loop at about 9 times its decision runs; flat A3 on the noise-free SINR also beat it. Where pressure differs from pair to pair, on a cyclic probe, the loop beat two per-cell rivals in front distance (the gap to the flat front), and a per-edge count loop without a learned model was not shown to do worse.
+
+\end{abstract}
+\begin{IEEEkeywords}mobility robustness optimisation, handover, cell individual offset, cell range expansion, directed graph neural network\end{IEEEkeywords}
+\section{Introduction}
+
+A handover that starts too late fails before the user equipment (UE) reaches the target cell. A handover that starts too early fails soon after it. A quick return to the source cell is a ping-pong. Mobility robustness optimisation (MRO) tunes handover parameters to lower these problems~\cite{ts36300}. One of these parameters is the CIO. The CIO of the pair $(i,j)$ moves the border that a UE served by cell $i$ sees towards cell $j$, and the CIO of $(j,i)$ can have another value.
+
+A controller can set the CIOs at three levels of freedom. A flat setting uses one hysteresis for every pair. A cell-level setting gives each cell one bias, so the border between two cells moves by the difference of their biases. This is the form of cell range expansion (CRE). A per-edge directed setting gives each ordered pair its own offset. With 13 cells these are 1, 13 and 156 values. A graph neural network (GNN) works on a graph, here cells as nodes and cell pairs as edges, and each layer mixes the features of a cell with messages from its neighbours. A plain GNN treats a link the same way in both directions. Dir-GNN~\cite{rossi} aggregates in-neighbours and out-neighbours separately, so its output for $(i,j)$ can differ from that for $(j,i)$.
+
+The premise of this project was that load makes a border harder to cross in one direction, and that a directed per-edge CIO learned by a Dir-GNN can correct this. Prof. Aravanis, who guided this research, suggested a direction~\cite{draft}: a Dir-GNN predicts per-edge failure counts, and a closed loop updates the offsets. We worked out, implemented and tested this direction. We ask four questions: does the loop do no harm where no directed room is shown (V1), does it beat the best flat setting under one-way pressure (V2), how close does it come to a per-network search and at what cost in simulator runs (V3), and how often does such pressure occur in real networks (V4).
+
+\section{Background and related work}
+
+\textbf{Failure model.} TR 36.839~\cite{tr36839} defines handover failure (HOF), radio link failure (RLF) and ping-pong for simulations, including the HOF counted between the A3 trigger and the handover command (state 2).
+
+\textbf{Load, power and direction.} RSRP is measured on the reference signals, so load does not change it, and A3 compares RSRP. A whole-power change of a cell moves RSRP, and with it the A3 border, in the same way for both directions (Fig.~\ref{fig:1}a). A data-power ($P_{\mathrm{A}}$) change raises interference and leaves RSRP unchanged, so it can make one crossing harder than the other (Fig.~\ref{fig:1}b). In heterogeneous networks (HetNets), low-power pico cells sit inside macro cells. CRE adds a bias to the pico cell so that it serves more users.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{fig_mechanism.pdf}
+\caption{Two ways in which cell B can change its border with cell A. (a) A whole-power change moves RSRP and the border for both directions. (b) A data-power change leaves RSRP and the border unchanged, but B sends more interference, so a UE served by A fails more often before it reaches B (too late).}\label{fig:1}
+\end{figure}
+
+\textbf{Learning.} Our layers use GINEConv~\cite{hu}, which adds the edge attributes to each message. Alizadeh et al.~\cite{alizadeh} tune the CIO of a cell pair with offline reinforcement learning. In the multi-agent method of Salvatori et al.~\cite{salvatori}, each agent controls the CIO of a neighbour pair with $\mathrm{CIO}_{ji}=-\mathrm{CIO}_{ij}$. In our terms this keeps only the antisymmetric part.
+
+\section{System model}
+
+Table~\ref{tab:I} lists the setup. A ``network'' is the same 13 sites with a different shadowing map; ``fresh traffic'' means other user paths on the same network. The score of a run is its problems: too-late + too-early + wrong-cell + ping-pong + HOFs that re-establish on the target cell.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Setup.}\label{tab:I}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}p{0.3\columnwidth}X@{}}
+\toprule
+\textbf{Item} & \textbf{Value} \\
+\midrule
+Sites, users & 13 sites of one cell type, 27-70~m apart; 30 pedestrians at 3~km/h over the whole map \\
+Radio & 30~dBm per cell, 2.5 GHz, 9 MHz, noise \textminus{}90~dBm; cell height 50~m (Hata), 10~m (UMi); user 1.5~m \\
+Run & 80~s = 400 steps of 200~ms \\
+Networks & train 200-231, validate 232-239, explore 100-109, confirm 110-129 \\
+Hata base (PC) & Hata path loss; shadowing 6~dB, 50~m decorrelation; no RSRP error \\
+UMi base (umi\_meas) & TR 38.901~\cite{tr38901} UMi path loss; shadowing 7.82~dB, 13~m decorrelation; RSRP error 1.216~dB \\
+Fast fading & none in the main results; window fading as a side check \\
+A3 event & on RSRP; hysteresis 3~dB; TTT 0 (our choice) \\
+L3 filter, timing & $k=4$; preparation 50~ms, execution 40~ms \\
+CIO & \textminus{}3..+3~dB per directed pair, 1~dB grid \\
+RLF & Qout \textminus{}8~dB, Qin \textminus{}6~dB, T310 1~s \\
+Ping-pong, too-early & return within 1~s; RLF within 3~s after a handover \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We audited every failure definition against TR 36.839 and fixed two defects before the final runs. The too-early window was 1~s, equal to T310, so an RLF-type too-early failure was impossible; it is now 3~s, our choice. The state-2 check missed a T310 that started in the decision step. All results here use the fixed definitions. At zero offsets the HOF rate of both main models is 4.7 to 9.4 times the TR 36.839 reference rates, so they are stress tests, while TR 36.839 reports no significant problems in terms of HOF and loss of connectivity for UEs below 30~km/h (some issues with short time of stay).
+
+\textbf{Scenarios.} The positive control (PC) raises the interference that the 3 of 13 cells with the largest best-server area send by 6~dB and leaves RSRP unchanged, case (b) of Fig.~\ref{fig:1}. The +6~dB step is outside the TS 36.331~\cite{ts36331} p-a list, which allows at most +3~dB, so the PC is a probe outside the standard. The planted probe is a stress test of the one-way mechanism, with data power raised and RSRP unchanged, and it is outside the standard. For HetNets, TR 36.839 reports more handover failures than for macro-only networks, 4.63~\% against 2.45~\%, with no split by direction, and handovers out of pico cells were found to be particularly challenging~\cite{jensen}. Weaver and Monogioudis~\cite{weaver} use separate macro and pico biases. No source that we found measures how often one-way pressure arises in macro-only networks. The in-standard family uses UMi with RSRP error and covers load from 50 to 90~\%, crowds, a power plan, speed spread, an SINR trigger, LOS, street corners and window fading.
+
+\section{Controllers and protocol}
+
+Table~\ref{tab:II} lists the controllers. The flat front of a network is the curve of problems against handovers that one flat hysteresis traces when it is swept from 0 to 6~dB. We call the flat hysteresis tuned once on the training networks (0.5~dB grid) common\_fine. A second tuned flat setting, common\_1dB, is one CIO on all pairs on the 1~dB grid. The per-edge rule moves the offsets of each edge from its own failure counts, without learning.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Controllers.}\label{tab:II}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}p{0.27\columnwidth}p{0.17\columnwidth}X@{}}
+\toprule
+\textbf{Controller} & \textbf{Free values (13 cells)} & \textbf{How it is set} \\
+\midrule
+Zero CIO & 0 & $W=0$, hysteresis 3~dB \\
+Flat front & 1 & one hysteresis, 0-6~dB in 0.5~dB steps, swept per network on the test traffic \\
+common\_fine & 1 & flat hysteresis tuned on the training networks, 0.5~dB grid (PC: 0.5~dB) \\
+common\_1dB & 1 & one CIO on all pairs tuned on the training networks, 1~dB grid (PC: +2~dB) \\
+Per-edge rule & 156 & the non-learned per-edge rule of the earlier project phase \\
+Oracle search & 156, or 13 (CRE) & greedy search on the real simulator: selects on 5 runs, scored on 5 others \\
+Dir-GNN loop & 156 & learned predictor + greedy update + safety gate \\
+Undirected GNN, MLP & 156 & as the Dir-GNN loop, other encoder \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{fig_loop.png}
+\caption{The closed loop. Each iteration runs the simulator with the current offsets W, predicts the failure rates of each directed edge, proposes changed offsets and keeps them only if the safety gate passes.}\label{fig:2}
+\end{figure}
+
+\textbf{Dir-GNN loop (Fig.~\ref{fig:2}).} The graph is complete: each ordered cell pair is an edge. Node features are load, mean speed, the share of users in the vehicle group, mean dwell time, and the entropy of the shares of the cells that a cell's users cross into. Edge features are the two offsets of the pair, crossings, crossing share, crossing speed and the crossing SINR, the mean SINR in the step before the strongest cell changes. This SINR is the exact simulator value without measurement error. Two Dir-GNN layers feed a decoder $g(\mathbf{h}_i,\mathbf{h}_j,\mathbf{e}_{ij})$ that predicts Poisson rates of too-late, too-early and ping-pong for each directed edge. The loop starts at zero offsets. Per iteration it proposes, for each edge, the grid value within 1~dB that minimises the predicted problems of the edge and of its reverse edge (the ``pair'' update); a ``back-off'' variant retries a rejected step with half of the moved edges. Offsets stay in \textminus{}3..+3~dB, so that the effective hysteresis stays within the 0-6~dB of the flat sweep (our choice). A gate of five runs accepts the step only if problems do not rise and useful handovers (handovers minus two per ping-pong) stay at or above 90~\% of the zero-offset value. Its decision runs on a test network are the observed runs and the gate runs. The loop stops when the gate rejects a step, when nothing moves, or after 10 iterations; it uses the mean prediction of models from three training seeds, and its final offsets are scored on 10 traffic seeds that the loop did not use. The undirected GNN and the MLP use the same decoder, so all three learners can output directed offsets.
+
+\textbf{Front distance.} A controller can lower problems by making fewer handovers. So for each network we compare it with the flat front at its own handover count: its problems per run minus the flat curve at the same handovers per run. We average over networks with a 95~\% t interval; negative means better than every flat setting. Main decisions were pre-registered before the runs. Families of tests use Holm correction, and we give Holm-adjusted p-values. Equivalence is tested with two one-sided tests (TOST) against a margin fixed before the run, 10~\% of the gain unless stated. For the scenario families a diagnosis searches one direction parameter on every edge into the cell of each pair that served more users, jointly with the flat hysteresis; it labels a scenario NO DIRECTION when no directed setting beats the best flat one, and FLOOR when at least 5 of 10 networks have no problems at the best flat setting, so that no test can succeed. 
+
+\section{Results}
+
+\begin{table*}[t]\centering\footnotesize
+\caption{Trade-offs. Front distance: problems per 80~s run minus the flat front at the same handovers; negative is better. PC networks 110-129 unless marked; runs 5-9 = scoring runs of the oracle comparison.}\label{tab:III}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}p{0.14\textwidth}XXX@{}}
+\toprule
+\textbf{Rival} & \textbf{Front distance where it gained} & \textbf{Needs} & \textbf{Weak point, or result against the loop} \\
+\midrule
+Flat (common\_fine) & 0 (a point of the flat front) & one value, tuned once & cannot move one border alone \\
+CRE form of learned offsets & PC: \textminus{}4.63 & 13 values fitted to the loop's offsets (needs the loop first) & not shown worse than per-edge; needs offsets beyond the loop's $\pm$3~dB on 14 of 20 networks \\
+Oracle CRE search & PC: \textminus{}6.10 (runs 5-9); \textminus{}4.96 (100-107) & 300.8 distinct simulator runs per network & repeated on every network; offsets \textminus{}3 to +5~dB (loop $\pm$3); beat the loop by 1.24 \\
+Column rule (per target cell) & PC: \textminus{}5.45 (110-129, 170-199) & 5 observation runs; one scale tuned on training networks & not worse than the loop by more than 1.0 in front distance; more raw problems at fewer handovers \\
+Per-edge rule & PC: \textminus{}2.78 & per-edge counts, no training & stops at fewer handovers; Dir-GNN 2.15 problems per run better \\
+Oracle per-edge search & PC: \textminus{}4.39 (runs 5-9); \textminus{}4.88 (100-107) & 1117.5 distinct simulator runs per network & repeated on every network; offsets \textminus{}3 to +5~dB; the loop was not shown to differ from it \\
+Dir-GNN loop & PC: \textminus{}4.81 (100-109), \textminus{}4.93 & 640 training and 160 validation runs once, then 33.2 runs per network; noise-free crossing SINR & no transfer 13 to 7 with sum aggregation; mean aggregation transferred 13 to 7, and 7 to 13 in a secondary test; message passing not shown needed (MLP) \\
+Flat with A3 on SINR & PC: loop 1.71 above the SINR front & one value; noise-free SINR & beat the loop; no learned controller under SINR tested \\
+Undirected GNN & PC: \textminus{}3.60 & as Dir-GNN & 1.04 worse than Dir-GNN on fresh traffic (back-off update, Holm 0.0058) \\
+MLP & PC: \textminus{}4.36 & as Dir-GNN & not shown worse than Dir-GNN; no message passing \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Against flat settings}
+
+Fig.~\ref{fig:3} shows the front distance of each controller.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{fig_compare.pdf}
+\caption{Front distance of each controller (means with 95~\% t intervals over networks; negative is better than every flat setting). Oracle points are scored on 5 runs that the search did not use; loop and rule points on the 10 test runs of each network.}\label{fig:3}
+\end{figure}
+
+\textbf{PC probe (V2).} The directed pair loop had a front distance of \textminus{}4.81 [\textminus{}5.52, \textminus{}4.11] on networks 100-109 and \textminus{}4.93 [\textminus{}6.13, \textminus{}3.72] on the confirmation networks 110-129, where it was below the front on 19 of 20. Against common\_fine the difference was \textminus{}2.36 [\textminus{}3.24, \textminus{}1.48] problems per run over 30 networks, with fewer handovers (45.4 against 61.0 per run). With common\_fine at 15.82 problems per run, this is about 15~\%. The per-edge rule, which does not learn, also went below its flat front on networks 110-129 (\textminus{}2.78 [\textminus{}3.75, \textminus{}1.80]), at fewer handovers. There the Dir-GNN loop was below the rule in front distance (loop minus rule \textminus{}2.15 [\textminus{}3.38, \textminus{}0.92] problems per run, Holm p = 0.012; the rule used its own observation budget). On networks 100-109 the difference was not significant (\textminus{}1.09 [\textminus{}2.22, +0.03]). The gain held on fresh traffic of networks 110-129, with 70~\% load added and under window fading.
+
+\textbf{In-standard scenarios (V1, V4).} On umi\_meas (networks 100-109) the directed pair loop was not shown to differ from its flat front (+0.06 [\textminus{}0.36, +0.48]), and the oracle per-edge search on networks 100-107 was worse than the front (+0.99 [+0.21, +1.77]). In the load, crowd, power, speed and SINR-trigger scenarios the diagnosis found no directed setting that beat the best flat one; these tests could detect effects of 0.50 to 2.20 problems per run. A pre-registered test on networks 110-129 (not used for this model before) then showed the umi\_meas loop not worse than its flat front by more than 1.0 problem per run (+0.14 [\textminus{}0.01, +0.28]). 
+
+\textbf{Other KPIs.} On the PC networks 110-129, the loop changed the outage time (SINR below Qout) against common\_1dB by \textminus{}0.23 percentage points ([\textminus{}0.30, \textminus{}0.17]); mean SINR and spectral efficiency barely moved (+0.05~dB, +0.004 bit/s/Hz).
+
+
+\textbf{Sparse edges.} On edges with fewer than 10 attempts over 10 test runs at zero CIO, the loop left 1.63 [1.35, 1.92] fewer problems per run than the per-edge rule of Table~\ref{tab:II} (our stand-in for the proposal's rule) at equal total handovers (pre-registered, PC networks 110-129 and 170-199; HOF on target, which belongs to no edge, excluded).
+
+\subsection{Against one bias per cell (CRE)}
+
+On the PC networks 100-107, an oracle search over one bias per cell had a front distance of \textminus{}4.96 [\textminus{}6.93, \textminus{}2.99]. The per-edge oracle with the same search had \textminus{}4.88, and the difference, \textminus{}0.08 [\textminus{}2.00, +1.84], was not significant; equivalence was not shown either. The biases were highest on the three boosted cells in all 8 networks, so the gain is consistent with one bias per cell. Two probes of our own, outside any TS 36.331 parameter, target this. With pressure on 3 borders that share no cell, a greedy per-edge refinement of the CRE oracle result was not shown to improve on it (+0.019 [\textminus{}0.122, +0.161], detectable effect 0.18). With pressure in one direction of rotation on the three borders of a cell triangle, which one bias per cell cannot follow, the refinement changed the front distance by \textminus{}0.52 [\textminus{}0.96, \textminus{}0.07] (pre-registered, p = 0.012; narrow pass, small room, CRE level not searched). On networks 110-129 of this probe the Dir-GNN loop beat the column rule by 1.23 [+0.57, +1.89] and a CRE loop with a common level by 0.96 [+0.52, +1.40] in front distance, but an observed-count edge loop was not worse than it by more than 1.0 (+0.09 [\textminus{}0.39, +0.56]).
+
+The learned offsets point the same way. We fitted one bias per cell to the border shifts of each network's learned offsets by least squares, plus one common value, on the 1~dB grid. On networks 110-129 this CRE form had a front distance of \textminus{}4.63 [\textminus{}5.90, \textminus{}3.37], against \textminus{}4.93 for the learned offsets; the loss, +0.29 [\textminus{}0.20, +0.79], was not significant, and equivalence within 0.49 problems per run was not shown (TOST p = 0.21). On 14 of 20 networks the CRE form needed offsets beyond the loop's $\pm$3~dB range, which we simulated without clipping (all inside the search grid's \textminus{}3 to +5~dB, which also bounds the CRE oracle). 
+
+\textbf{Against cheap rivals at the same budget.} On PC networks 110-129 and 170-199 (n = 50), a 13-value column rule, one offset per target cell set from the same noise-free crossing SINR on 5 observation runs with one scale tuned on training networks (768 training and 160 observation runs), was not worse than the loop by more than 1.0 problem per run in front distance (rule minus loop \textminus{}0.69 [\textminus{}1.22, \textminus{}0.16], Holm p = $7.9\times10^{-08}$). No test of the rule being better was pre-registered, and the rule had more raw problems (15.90 against 13.94) at fewer handovers. It used 5 decision runs per network against 33.3 for the loop (n = 50). The loop beat an observed-count edge loop and a CRE loop without a common level at its own budget (by 1.43 and 3.57; Holm p = $6.5\times10^{-05}$ and $6.7\times10^{-14}$). So on the PC an advantage of the learned per-edge model over a cheap per-cell rule was not shown.
+
+\subsection{Symmetric offsets and undirected learners}
+
+Removing direction from the learned offsets (both directions set to the pair mean) lost almost the whole PC gain: the front distance rose by +4.95 on networks 100-109 and +4.81 on 110-129. A symmetric oracle search on networks 100-107 also lost the gain: it was +5.38 [+3.06, +7.70] problems per run above the unconstrained oracle. 
+
+Directed message passing is a separate question. The undirected GNN and the MLP were also far below the flat front on networks 110-129, at \textminus{}3.60 [\textminus{}4.87, \textminus{}2.33] and \textminus{}4.36 [\textminus{}5.48, \textminus{}3.25]. At equal handovers the directed GNN beat the undirected GNN with the back-off update (\textminus{}1.04 on fresh traffic, pre-registered, Holm 0.0058); with the pair update the difference was borderline (Holm 0.069 on networks 110-129, 0.048 on fresh traffic). Against the MLP, which has no message passing, the directed GNN was not significantly better after Holm correction with either update (pair \textminus{}0.57 [\textminus{}1.02, \textminus{}0.11], Holm 0.11). So message passing itself was not shown to be needed.
+
+\subsection{Against per-network search (V3)}
+
+On networks 110-129, scored on the same held-out runs, the loop was not shown to differ from the per-edge oracle search (\textminus{}0.46 [\textminus{}1.51, +0.58] problems per run; TOST p = 0.15, so equivalence within 1.0 was not shown either). The oracle search over one bias per cell beat the loop by +1.24 [+0.17, +2.31] (secondary). Part of this lead may come from the wider range of the searches (\textminus{}3 to +5~dB against $\pm$3~dB). Table~\ref{tab:III} gives the run counts, and Fig.~\ref{fig:4} shows the trade-off between quality and cost.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{fig_cost.pdf}
+\caption{Front distance on the unseen PC networks 110-129 (scoring runs 5-9; means with 95~\% t intervals) against the simulator runs that each method spends on a network. The loop also needed 800 training runs once, on other networks.}\label{fig:4}
+\end{figure}
+
+On 20 further networks that had never been simulated (150-169), the loop was again below its flat front (\textminus{}4.41 [\textminus{}5.34, \textminus{}3.48]). It used 32.9 decision runs per network against 1089 for the per-edge oracle. But a pre-registered test could not show that the loop is at most 1.0 problem per run worse than the per-edge oracle there: +0.35 [\textminus{}0.88, +1.59] (one-sided p = 0.14, power about 0.5).
+
+\subsection{Generalisation without retraining}
+
+Fig.~\ref{fig:5} shows the tests in which a frozen model was used where it was not trained. The main model stayed below the flat front on three sets of unseen networks of the same layout, with its frozen offsets on unused traffic seeds, and at 70~\% load with load-coupled interference, where it was not shown to differ from a model trained in place (+0.02 [\textminus{}0.97, +1.01]). Under weaker pressure (+5 and +4~dB, still outside the p-a list; +3~dB equals its largest value) its gain shrank, and at +3~dB no gain was shown. With sum aggregation the 13-cell model did not transfer to the 7-cell layout (+4.27 [+3.40, +5.15] above common\_1dB). A likely cause is that a cell has 12 in-neighbours on the 13-cell complete graph and 6 on the 7-cell one, so the message sums change with the size~\cite{yehudai}. With mean aggregation the 13-cell model beat the flat front on 40 networks of the 7-cell layout and was not worse than a model trained there by more than 1.0 problem per run (\textminus{}0.18 [\textminus{}0.55, +0.19]). Against zero CIO there, a criterion of the project proposal, it had 31~\% fewer raw problems at about 2.1 times the handovers (post hoc; a tuned flat setting had fewer). Transfer was not shown to be specific to the Dir-GNN: against few-data training from scratch only the MLP passed (7 to 13, sum aggregation), and the mean-aggregation transfer was not compared with an MLP.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\columnwidth]{fig_transfer.pdf}
+\caption{Front distance of frozen models used without retraining on the PC probe (means with 95~\% t intervals; negative is better). Blue: the main 13-cell model on unseen networks and conditions; orange: the +6~dB model under weaker pressure (networks 110-129); green: mean aggregation across layouts; the 13 to 7 point is on the 7-cell map (3 of 7 cells boosted) and not comparable in size. *A separate mean-aggregation model trained on 7 cells (secondary test).}\label{fig:5}
+\end{figure}
+
+\subsection{Robustness and the link to real networks}
+
+\textbf{A3 on SINR (side question).} With A3 on the noise-free SINR, one flat hysteresis (CIO 0) swept on networks 110-129 lay below the RSRP-triggered Dir-GNN loop: the loop had +1.71 [+0.98, +2.44] problems per run more at the same handovers, on 18 of 20 networks. No learned controller ran with the SINR trigger, so this does not show that direction is never needed. With an independent Gaussian error of 1.216~dB on each crossing-SINR report (the TR 36.839 RSRP error, our adaptation), with the model retrained on noisy data (n = 50), a loss of more than 1.0 problem per run was rejected (+0.14 [\textminus{}0.37, +0.65]); at 3~dB the test could not show that the loss stays below 1.0, and at 6~dB the loop lost more than 1.0 (+1.85 [+1.28, +2.41]).
+
+We did not measure how often real networks have the planted one-way pressure. Given the TR 36.839 result below 30~km/h (Section III), real pedestrian networks likely leave less room than our stress-test models. Handover failure rates are higher in HetNets, where cells differ in power (Section III). A per-edge directed controller can add value over a per-cell bias only where the pressure differs from pair to pair; how often that happens is open.
+
+\section{Trade-offs and limitations}
+
+Table~\ref{tab:III} sums up what each rival gave and what it costs. The scope of this study is pedestrians at 3~km/h, one cell type on 13 close sites, full load unless stated, TTT 0 and no fast fading in the main results. The probe runs on the Hata channel outside its defined range and without RSRP error; on the UMi channel the test was too weak to decide. The crossing-SINR feature is noise-free in the main results, and the noise test used independent errors, which is optimistic. The oracle searches are greedy. Our noise-free SINR was not mapped to the RS-SINR on which TS 36.331 allows A3 (triggerQuantity-v1310). The ``unseen networks'' share the 13 site positions and differ in shadowing and traffic only, 8 of the 20 networks 110-129 repeat a boosted-cell set of a training or validation network, and all transfer tests stay inside the planted-pressure family on two mobile-env maps. On a live network each decision run would be a trial with real users, so the loop needs a calibrated simulator, where the CRE search is also possible at about 9 times the runs. 
+
+\section{Conclusion}
+
+We asked whether a learned Dir-GNN handover controller is viable against simpler rivals. (V2) Under a planted one-way pressure, it had about 15~\% fewer problems than a flat setting tuned on training networks, and offsets equal in both directions lost this gain. Used without retraining, it stayed below the flat front on unseen networks, under weaker pressure (+4 and +5~dB) and at 70~\% load. (V3) On unseen networks of the same layout, it was not shown to differ from a per-network per-edge search, at about 1/34 of its runs. Non-inferiority was not shown on networks 150-169, and a per-network search over one bias per cell beat it. (V1) On umi\_meas networks 110-129 the loop was not worse than the flat front by more than 1.0 problem per run (+0.14 [\textminus{}0.01, +0.28], pre-registered). (V4) No in-standard pedestrian scenario that we tested showed directed room. So in our simulator the Dir-GNN loop is a working controller, cheap compared with a per-edge search. On the one-way probe, its advantage over per-cell forms was not shown, and one flat hysteresis with A3 on the noise-free SINR did better. Whether real networks have pressure that only per-edge directed offsets can fix remains to be measured.
+
+\textbf{Reproducibility.} The code (repository \path{efeolgun/ee492-dirgnn-mro}) is available from the author on request. All results use the definitions at commit 532162f.
+
+
+\section*{Acknowledgment}
+The author thanks Prof. Mutlu Koca, who supervised this project, and Prof. Alexis Aravanis, who guided the research direction of the Dir-GNN study.
+
+\begin{thebibliography}{99}
+\bibitem{ts36300} 3GPP, ``E-UTRA and E-UTRAN; Overall description; Stage 2,'' TS 36.300.
+\bibitem{rossi} E. Rossi, B. Charpentier, F. Di Giovanni, F. Frasca, S. Günnemann, and M. M. Bronstein, ``Edge directionality improves learning on heterophilic graphs,'' in Proc. 2nd Learning on Graphs Conf. (LoG), PMLR, vol. 231, 2024.
+\bibitem{draft} A. Aravanis, ``Dir GNN,'' research guidance note to the author (problem formulation), unpublished, 2 Dec. 2026.
+\bibitem{tr36839} 3GPP, ``Evolved Universal Terrestrial Radio Access (E-UTRA); Mobility enhancements in heterogeneous networks,'' TR 36.839, V11.1.0, Dec. 2012.
+\bibitem{hu} W. Hu, B. Liu, J. Gomes, M. Zitnik, P. Liang, V. Pande, and J. Leskovec, ``Strategies for pre-training graph neural networks,'' in Proc. Int. Conf. Learning Representations (ICLR), 2020.
+\bibitem{alizadeh} P. Alizadeh, A. Giovanidis, P. Ramachandra, V. Koutsoukis, and O. Arouk, ``Offline reinforcement learning for mobility robustness optimization,'' arXiv:2506.22793, Jun. 2025.
+\bibitem{salvatori} M. Salvatori, F. Vannella, S. Macaluso, S. E. Trevlakis, C. Segura Perales, J. Suarez-Varela, A.-A. A. Boulogeorgos, and I. Arapakis, ``Dual-graph multi-agent reinforcement learning for handover optimization,'' arXiv:2603.24634, 2026.
+\bibitem{tr38901} 3GPP, ``Study on channel model for frequencies from 0.5 to 100 GHz,'' TR 38.901.
+\bibitem{ts36331} 3GPP, ``Evolved Universal Terrestrial Radio Access (E-UTRA); Radio Resource Control (RRC); Protocol specification,'' TS 36.331.
+\bibitem{jensen} A. R. Jensen, K. I. Pedersen, M. Lauridsen, P. E. Mogensen, and J. Faaborg, ``LTE HetNet mobility performance through emulation with commercial smartphones,'' in Proc. IEEE 79th Vehicular Technology Conf. (VTC Spring), Seoul, Korea, 2014, pp. 1-5.
+\bibitem{weaver} C. Weaver and P. Monogioudis, ``Self-organizing mobility robustness optimization in LTE networks with eICIC,'' arXiv:1310.6173, 2013.
+\bibitem{yehudai} G. Yehudai, E. Fetaya, E. Meirom, G. Chechik, and H. Maron, ``From local structures to size generalization in graph neural networks,'' in Proc. Int. Conf. Machine Learning (ICML), PMLR, vol. 139, 2021, pp. 11975-11986.
+\end{thebibliography}
+\end{document}

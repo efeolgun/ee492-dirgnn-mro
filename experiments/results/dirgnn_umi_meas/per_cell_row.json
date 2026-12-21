@@ -1,0 +1,339 @@
+{
+ "model": "dirgnn_umi_meas",
+ "axis": "row",
+ "per_cell_minus_common": {
+  "problems": [
+   0.74,
+   0.23061733205771529,
+   1.2493826679422848
+  ],
+  "ping_pong": [
+   -0.32,
+   -0.7201176147084756,
+   0.0801176147084755
+  ],
+  "handovers": [
+   -5.9,
+   -10.165934500200397,
+   -1.6340654997996031
+  ]
+ },
+ "minus_own_front": [
+  0.3179923988621474,
+  0.07571974646887625,
+  0.5602650512554186
+ ],
+ "outside_front": 0,
+ "per_network": [
+  {
+   "net": 100,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 2,
+   "per_cell": {
+    "problems": 9.8,
+    "ping_pong": 1.8,
+    "handovers": 167.2
+   },
+   "common": {
+    "problems": 9.4,
+    "ping_pong": 2.2,
+    "handovers": 175.0
+   },
+   "minus_own_front": 0.03149606299212593
+  },
+  {
+   "net": 101,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 1,
+   "per_cell": {
+    "problems": 6.6,
+    "ping_pong": 0.8,
+    "handovers": 140.4
+   },
+   "common": {
+    "problems": 5.4,
+    "ping_pong": 0.8,
+    "handovers": 145.6
+   },
+   "minus_own_front": 0.6583333333333332
+  },
+  {
+   "net": 102,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 3,
+   "per_cell": {
+    "problems": 7.0,
+    "ping_pong": 1.2,
+    "handovers": 139.4
+   },
+   "common": {
+    "problems": 6.6,
+    "ping_pong": 2.4,
+    "handovers": 152.0
+   },
+   "minus_own_front": 0.276470588235294
+  },
+  {
+   "net": 103,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "cells_moved": 3,
+   "per_cell": {
+    "problems": 14.0,
+    "ping_pong": 1.8,
+    "handovers": 163.8
+   },
+   "common": {
+    "problems": 12.2,
+    "ping_pong": 2.4,
+    "handovers": 174.4
+   },
+   "minus_own_front": 1.0196319018404907
+  },
+  {
+   "net": 104,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2
+   ],
+   "cells_moved": 2,
+   "per_cell": {
+    "problems": 8.2,
+    "ping_pong": 1.6,
+    "handovers": 174.0
+   },
+   "common": {
+    "problems": 7.4,
+    "ping_pong": 1.8,
+    "handovers": 180.0
+   },
+   "minus_own_front": 0.27252747252747156
+  },
+  {
+   "net": 105,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 0,
+   "per_cell": {
+    "problems": 13.0,
+    "ping_pong": 2.4,
+    "handovers": 183.4
+   },
+   "common": {
+    "problems": 13.0,
+    "ping_pong": 2.4,
+    "handovers": 183.4
+   },
+   "minus_own_front": 0.0
+  },
+  {
+   "net": 106,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
+    2
+   ],
+   "cells_moved": 4,
+   "per_cell": {
+    "problems": 14.0,
+    "ping_pong": 1.4,
+    "handovers": 172.6
+   },
+   "common": {
+    "problems": 12.0,
+    "ping_pong": 2.6,
+    "handovers": 188.8
+   },
+   "minus_own_front": 0.48799999999999777
+  },
+  {
+   "net": 107,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 1,
+   "per_cell": {
+    "problems": 11.4,
+    "ping_pong": 3.6,
+    "handovers": 183.4
+   },
+   "common": {
+    "problems": 10.8,
+    "ping_pong": 3.0,
+    "handovers": 181.0
+   },
+   "minus_own_front": 0.4165605095541398
+  },
+  {
+   "net": 108,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "cells_moved": 1,
+   "per_cell": {
+    "problems": 8.4,
+    "ping_pong": 2.2,
+    "handovers": 149.4
+   },
+   "common": {
+    "problems": 8.4,
+    "ping_pong": 2.2,
+    "handovers": 150.4
+   },
+   "minus_own_front": -0.05102040816326614
+  },
+  {
+   "net": 109,
+   "common_h_eff": 2,
+   "cell_h_eff": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "cells_moved": 1,
+   "per_cell": {
+    "problems": 6.2,
+    "ping_pong": 1.8,
+    "handovers": 158.2
+   },
+   "common": {
+    "problems": 6.0,
+    "ping_pong": 2.0,
+    "handovers": 160.2
+   },
+   "minus_own_front": 0.06792452830188722
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "model": "dirgnn_pc",
+ "graph": "full",
+ "features": "rsrq",
+ "rule": [
+  0.5,
+  2.0
+ ],
+ "edges_with_crossing": {
+  "13": 1905,
+  "7": 825
+ },
+ "edges_seen": {
+  "13": 7800,
+  "7": 2100
+ },
+ "boosted_endpoint_edge_share": {
+  "13": 0.4230769230769231,
+  "7": 0.7142857142857143
+ },
+ "edge": {
+  "crossings": {
+   "median_13": 2.0,
+   "median_7": 2.0,
+   "ratio": 1.0,
+   "pass": true
+  },
+  "crossing_share": {
+   "median_13": 0.25,
+   "median_7": 0.3333333333333333,
+   "ratio": 1.3333333333333333,
+   "pass": true
+  },
+  "crossing_speed": {
+   "median_13": 0.8333333333333333,
+   "median_7": 0.8333333333333333,
+   "ratio": 1.0,
+   "pass": true
+  },
+  "crossing_sinr_db": {
+   "median_13": -4.931172686752213,
+   "median_7": -6.362908927326095,
+   "ratio": 1.2903439671501054,
+   "pass": true
+  }
+ },
+ "node": {
+  "load": {
+   "median_13": 0.06662499999999999,
+   "median_7": 0.13308333333333333,
+   "ratio": 1.997498436522827,
+   "pass": true
+  },
+  "mean_speed": {
+   "median_13": 0.8333333333333335,
+   "median_7": 0.8333333333333341,
+   "ratio": 1.0000000000000009,
+   "pass": true
+  },
+  "fast_share": {
+   "median_13": 0.0,
+   "median_7": 0.0,
+   "ratio": null,
+   "pass": true
+  },
+  "mean_dwell": {
+   "median_13": 21.72566844919786,
+   "median_7": 28.798701298701303,
+   "ratio": 1.3255611152330085,
+   "pass": true
+  },
+  "entropy": {
+   "median_13": 0.9401183499340275,
+   "median_7": 0.687985407536991,
+   "ratio": 0.7318072321269659,
+   "pass": true
+  }
+ },
+ "pass": true
+}

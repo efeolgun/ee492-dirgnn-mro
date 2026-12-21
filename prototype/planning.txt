@@ -1,0 +1,245 @@
+{\rtf1\ansi\ansicpg1254\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 Here is a complete plan for your Project S8 defense, including the slide deck structure and a spoken script tailored for a 20-minute presentation. The presentation is divided equally among the five team members (~4 minutes each).\
+\
+The narrative balances the technical depth required for your advisors with accessible explanations for the less technical audience members, while also highlighting your project management strategies.\
+\
+### Presentation Structure (Slide Deck)\
+\
+**Slide 1: Title Slide**\
+\
+* **Title:** Directed Graph Neural Networks for Cellular Network Optimization\
+* **Subtitle:** An Iterative Framework for Cell Individual Offset Tuning\
+* **Team:** Adrien Seigle, Efe Olgun, Nilsu T\'fcys\'fcz, Adam Ammour, Armand Choquel\
+* **Advisors:** Alexis Arvanis & Hiba Hojeij (CentraleSup\'e9lec)\
+\
+**Slide 2: The Handover Problem**\
+\
+* \
+**Concept:** Maintaining connection as users move between base stations.\
+\
+\
+* \
+**The Risk:** Handovers can trigger too early, too late, or cause ping-pong oscillations.\
+\
+\
+* \
+**The Control:** Cell Individual Offset (CIO) biases this decision directionally.\
+\
+\
+\
+**Slide 3: Project Vision**\
+\
+* \
+**Goal:** A closed-loop simulator-in-the-loop pipeline.\
+\
+\
+* \
+**Method:** Represent the network as a Directed Graph.\
+\
+\
+* \
+**Action:** Train a GNN to predict risk and update the CIO matrix recursively.\
+\
+\
+\
+**Slide 4: Simulating the Network**\
+\
+* *Visual:* Insert `simulation_engine_plot_original.png`.\
+* \
+**Engine:** `mobile-env` Gymnasium.\
+\
+\
+* \
+**Features:** Base stations are nodes; handovers are directed edges.\
+\
+\
+* \
+**Topology:** Handover logic is naturally sparse; users move locally, not globally across the entire network.\
+\
+\
+\
+**Slide 5: Defining Failure**\
+\
+* \
+**Too Early:** Target cell signal drops below source cell quickly.\
+\
+\
+* \
+**Too Late:** Source cell signal degrades before handover triggers.\
+\
+\
+* \
+**Ping-Pong:** Rapid return to the original cell.\
+\
+\
+* \
+**Severity:** Continuous metrics to penalize harmful deviations.\
+\
+\
+\
+**Slide 6: The AI Framework - Directed GNN**\
+\
+* *Visual:* Insert `large_predicted_risk_matrix.png`.\
+* \
+**The Student/Teacher Model:** The simulator acts as the teacher (generates labels); the GNN acts as the student (predicts risk).\
+\
+\
+* \
+**Prediction:** Learning risk on directed handover paths.\
+\
+\
+* \
+**Output:** A continuous predicted risk matrix for all edge pairs.\
+\
+\
+\
+**Slide 7: Recursive CIO Adaptation**\
+\
+* \
+**The Danger:** Naive updates cause "handover starvation" (no handovers occur).\
+\
+\
+* \
+**The Solution:** Row-wise, mean-centered CIO updates.\
+\
+\
+* \
+**The Formula:** $\\Delta CIO_\{i,j\}=\\eta(\\hat\{r\}_\{i,j\}-\\frac\{1\}\{|\\mathcal\{N\}_\{i\}|\}\\sum_\{m\\in\\mathcal\{N\}_\{i\}\}\\hat\{r\}_\{i,m\})$.\
+\
+\
+* \
+**Safety Gate:** Rejects updates that drop baseline handovers below 90%.\
+\
+\
+\
+**Slide 8: Project Management & Overcoming Hurdles**\
+\
+* \
+**Early Failures:** Ping-pong dominance, NaN losses, and the "Zero CIO" bug.\
+\
+\
+* **Coordination:** Weekly syncs with advisor and postdoc, continuous WhatsApp communication.\
+* \
+**Agile Problem Solving:** Pivoting from dynamic step-level updates to a recursive loop.\
+\
+\
+* \
+**Data Engineering:** Implementing numerical sanitization and environment detection.\
+\
+\
+\
+**Slide 9: Optimization Metrics & Stability**\
+\
+* *Visual:* Insert `large_optimization_metrics.png`.\
+* \
+**Learning Curve:** Consistent decrease in weighted MSE risk-prediction loss.\
+\
+\
+* \
+**Preservation:** Handover ratio safely maintained above the 90% threshold.\
+\
+\
+\
+**Slide 10: Final Results & Evaluation**\
+\
+* *Visuals:* Insert `large_failure_distribution.png` (left) and `large_cio_observed_edges.png` (right).\
+* \
+**Performance:** Preserved 95.2% of handovers in the large environment.\
+\
+\
+* \
+**Failure Control:** Meaningful distribution between normal and too-late handovers.\
+\
+\
+* \
+**The Output:** A readable, functionally sparse, directed CIO matrix.\
+\
+\
+\
+**Slide 11: Conclusion & Future Work**\
+\
+* \
+**Success:** End-to-end framework translating network data into actionable parameters.\
+\
+\
+* \
+**Takeaway:** Data engineering and strict safety constraints are just as important as the neural network architecture.\
+\
+\
+* \
+**Future Steps:** Calibrated channel models, real traffic traces, and multi-objective criteria.\
+\
+\
+\
+---\
+\
+### Speaker Script\
+\
+#### Speaker 1: Adrien (Introduction & Motivation) - *approx. 4 mins*\
+\
+**[Slide 1 & 2]**\
+"Good morning, everyone. Thank you for joining our Project S8 defense. Today, Efe, Nilsu, Adam, Armand, and I will present our work on optimizing cellular networks using Directed Graph Neural Networks.\
+\
+To set the stage, imagine you are streaming a video while riding a bus. As you move away from one cell tower and closer to another, the network must seamlessly transfer your connection. This is called a handover. If it happens too early, you connect to a weak cell. If it happens too late, your current connection degrades. If the network gets confused, you 'ping-pong' rapidly between two cells.\
+\
+To control this, networks use a parameter called the Cell Individual Offset, or CIO. A positive CIO encourages a handover in a specific direction, while a negative CIO discourages it. Because moving from Cell A to B is different from moving from B to A, this parameter is highly directional.\
+\
+**[Slide 3]**\
+Our project vision was to build an automated, closed-loop system to tune this matrix. We represented the network as a directed graph. By running simulations, generating data, and training a Graph Neural Network to predict failure risks, our system dynamically updates the CIO matrix to improve network stability. I will now pass the floor to Armand to explain how we simulated this complex environment."\
+\
+#### Speaker 2: Armand (The Simulator & Feature Engineering) - *approx. 4 mins*\
+\
+**[Slide 4]**\
+"Thank you, Adrien. To train our AI, we first needed a realistic sandbox. We utilized the Gymnasium `mobile-env` package to simulate users moving through overlapping cell coverage.\
+\
+As you can see in the plot on the slide, the blue dots are base stations, representing our graph nodes, and the red arrows are the observed handovers, representing our directed edges. One key realization here was that a realistic CIO matrix shouldn't be fully dense; users travel locally, so cell towers only exchange handovers with their direct neighbors.\
+\
+**[Slide 5]**\
+At each step of the simulation, we extract features like user velocity, cell load, and signal-to-noise ratio. More importantly, we had to strictly define what a 'failure' looks like. We set distinct flags for too-early handovers, too-late handovers, and ping-pong events.\
+\
+However, simply labeling an event as a 'failure' wasn't enough. We implemented continuous severity metrics. A handover that drops your signal drastically is penalized much more heavily than one that only drops it slightly. This continuous feedback is what allows our model to learn effectively. Efe will now explain the architecture of our Directed GNN and how it processes this data."\
+\
+#### Speaker 3: Efe (The GNN Model & Recursive Loop) - *approx. 4 mins*\
+\
+**[Slide 6]**\
+"Thanks, Armand. For the core intelligence of our framework, we built a Directed Graph Neural Network. You can think of our system as having two components: the simulator acts as the 'teacher' by applying the standard 3GPP handover rules and observing what fails. Our GNN acts as the 'student,' looking at the network's graph features and learning to predict where risks will occur.\
+\
+The matrix you see on the slide is the output of our GNN: a continuous edge-level prediction of handover risk for every directed pair of base stations.\
+\
+**[Slide 7]**\
+But predicting risk is only half the battle; we have to update the CIO matrix based on it. We initially applied a direct penalty to risky edges, but this caused a major issue: 'handover starvation'. If all neighboring cells looked risky, the system made *all* handovers unattractive, trapping users on degrading cells.\
+\
+To fix this, we implemented a row-wise, mean-centered update.\
+\
+\
+$$\\Delta CIO_\{i,j\}=\\eta(\\hat\{r\}_\{i,j\}-\\frac\{1\}\{|\\mathcal\{N\}_\{i\}|\}\\sum_\{m\\in\\mathcal\{N\}_\{i\}\}\\hat\{r\}_\{i,m\})$$\
+\
+This formula forces outgoing edges to compete. If one direction is penalized, another must be rewarded, guaranteeing that at least one handover path remains viable. Finally, we implemented a strict safety gate: before an update is applied, it is tested in the simulator. If it drops the total number of handovers below 90% of the baseline, the update is rejected and scaled down. Nilsu will now discuss how we reached this stable architecture."\
+\
+#### Speaker 4: Nilsu (Overcoming Challenges & Project Management) - *approx. 4 mins*\
+\
+**[Slide 8]**\
+"Thank you, Efe. As you might guess, our initial ideas did not work flawlessly out of the box. From a technical standpoint, our early experiments were dominated by ping-pong failures. We also faced severe numerical instability where signal drops would cause NaN losses, breaking the neural network entirely. Furthermore, because of our strict safety gate, we encountered the 'Zero CIO' bug\'97the optimizer was so afraid of causing starvation that it refused to change the matrix at all.\
+\
+Solving these issues required rigorous project management and tight collaboration. We didn't just write code; we continuously re-evaluated our strategy. We held weekly synchronization meetings with our advisor, Alexis, and his postdoc, Hiba, which were vital for keeping our academic methodology sound.\
+\
+On a day-to-day basis, we managed the workload through our team WhatsApp group, dividing tasks like simulation tuning, graph construction, and model training. When the dynamic step-level prototype proved unstable, we collaboratively made the tough decision to scrap it and pivot entirely to the recursive loop we are presenting today. It was this combination of data engineering and team communication that allowed us to sanitize our inputs and finally get the model to converge. Adam will now share our final results."\
+\
+#### Speaker 5: Adam (Results, Evaluation & Conclusion) - *approx. 4 mins*\
+\
+**[Slide 9]**\
+"Thank you, Nilsu. Looking at our optimization metrics for the large network environment, you can clearly see the success of our agile pivot. The top right graph shows a steady decline in our GNN's risk-prediction loss, proving the model is learning. In the bottom left, the orange line shows our handover preservation ratio remaining safely above our 90% constraint across all iterations.\
+\
+**[Slide 10]**\
+In our final evaluation, our pipeline successfully preserved 95.2% of all handovers while effectively redistributing the CIO weights. On the right, you can see our final CIO matrix. Notice how it is functionally sparse. Instead of a messy grid of random numbers, the optimizer focused only on the active handover edges. Values range cleanly between -0.18 and 0.37, proving the GNN learned meaningful, directional biases for specific cell tower pairs.\
+\
+**[Slide 11]**\
+To conclude, we successfully built an end-to-end framework that translates simulated network behavior into an actionable CIO matrix using directed graphs. The biggest takeaway from this project is that in machine learning for telecommunications, careful data engineering, numerical sanitization, and strict operational safety gates are just as crucial as the neural network itself.\
+\
+In the future, this framework could be expanded to real traffic traces or optimize additional parameters like hysteresis. We want to thank Alexis and Hiba for their incredible support. Thank you all for listening, and we are now open to your questions."}

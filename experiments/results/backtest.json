@@ -1,0 +1,974 @@
+[
+ {
+  "model": "dirgnn",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_2rx",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_2rx",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_epa",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_epa",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_lognormal",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_fading_lognormal",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_tdl",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_tdl",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_power",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_power",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_admission",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_admission",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_hotspot",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_hotspot",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_hotspot_admission",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_hotspot_admission",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_load50",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_load50",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_load70",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_load70",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_load70",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_load70",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_meas",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_meas",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_flow",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_flow",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_cars",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_cars",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_bounce",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_bounce",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_bounce",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_bounce",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_hotspot",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_hotspot",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_disperse",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_disperse",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_gather",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_gather",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_flow50",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_flow50",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_isd200",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_isd200",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_speeds",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_speeds",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_speeds",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_speeds",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_hotspot1",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_hotspot1",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_power",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_power",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load50",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load50",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc3",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc3",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_load70",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_load70",
+  "features": "rsrq",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90_hotspot1",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90_hotspot1",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90_gather",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load90_gather",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_sinr",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_sinr",
+  "features": "rsrq",
+  "runs": 4,
+  "match": 4,
+  "not_cached": 4,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_sinr",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_sinr",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_los",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_los",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_fading",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_fading",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_fading_2rx",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_fading_2rx",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_manhattan",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_manhattan",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_sitecorr",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_sitecorr",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_sitecorr",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_sitecorr",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3m3",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3m3",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_legacy",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_legacy",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_legacy",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_load70_legacy",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa1c",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa1c",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa2c",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa2c",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3c",
+  "features": "draft",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pa3c",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_fading",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_pc_fading",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pc6",
+  "features": "draft",
+  "runs": 8,
+  "match": 8,
+  "not_cached": 0,
+  "moved_fields": {},
+  "new_fields": []
+ },
+ {
+  "model": "dirgnn_umi_meas_pc6",
+  "features": "rsrq",
+  "runs": 0,
+  "match": 0,
+  "not_cached": 8,
+  "moved_fields": {},
+  "new_fields": []
+ }
+]

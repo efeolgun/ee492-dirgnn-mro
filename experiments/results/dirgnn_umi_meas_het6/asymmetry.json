@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_het6",
+ "mean_crossing_sinr_db": -2.7820324302189845,
+ "pairs": 251,
+ "mean_abs_db": 0.5443703348540377,
+ "quantiles_abs_db": {
+  "0.5": 0.4390489455108342,
+  "0.9": 1.1045436878192507
+ },
+ "share_above_1db": 0.13147410358565736,
+ "share_above_3db": 0.0,
+ "into_busier_minus_reverse_db": [
+  -0.025954284369826705,
+  -0.1149375868778786,
+  0.06302901813822519
+ ]
+}

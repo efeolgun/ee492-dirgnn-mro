@@ -1,0 +1,177 @@
+net 100: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 100: iteration 1: 16 edges moved, problem rate 0.254 -> 0.224 per user-minute, useful handovers 113.8 (91%), accepted
+net 100: iteration 2: 10 edges moved, problem rate 0.224 -> 0.212 per user-minute, useful handovers 119.5 (96%), accepted
+net 100: iteration 3: 8 edges moved, problem rate 0.212 -> 0.189 per user-minute, useful handovers 114.2 (91%), accepted
+net 100: iteration 4: 7 edges moved, problem rate 0.189 -> 0.219 per user-minute, useful handovers 120.4 (96%), rejected, stop
+net 100: TEST common 0.253, per-edge 0.268 problems per user-minute, paired diff 0.015 (95% CI -0.027 to 0.057); CIO mean -0.06 dB, 16 edges changed, range -2 to 3 dB
+net 101: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 101: iteration 1: 15 edges moved, problem rate 0.245 -> 0.191 per user-minute, useful handovers 109.4 (94%), accepted
+net 101: iteration 2: 6 edges moved, problem rate 0.191 -> 0.159 per user-minute, useful handovers 107.4 (92%), accepted
+net 101: iteration 3: 4 edges moved, problem rate 0.159 -> 0.190 per user-minute, useful handovers 109.2 (94%), rejected, stop
+net 101: TEST common 0.138, per-edge 0.155 problems per user-minute, paired diff 0.018 (95% CI -0.017 to 0.052); CIO mean -0.10 dB, 15 edges changed, range -1 to 0 dB
+net 102: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 102: iteration 1: 24 edges moved, problem rate 0.318 -> 0.299 per user-minute, useful handovers 120.5 (89%), rejected, stop
+net 102: TEST common 0.233, per-edge 0.215 problems per user-minute, paired diff -0.017 (95% CI -0.061 to 0.026); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+net 103: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 103: iteration 1: 10 edges moved, problem rate 0.203 -> 0.195 per user-minute, useful handovers 119.2 (92%), accepted
+net 103: iteration 2: 6 edges moved, problem rate 0.195 -> 0.159 per user-minute, useful handovers 117.8 (91%), accepted
+net 103: iteration 3: 5 edges moved, problem rate 0.159 -> 0.189 per user-minute, useful handovers 117.9 (91%), rejected, stop
+net 103: TEST common 0.158, per-edge 0.203 problems per user-minute, paired diff 0.045 (95% CI -0.003 to 0.093); CIO mean -0.05 dB, 6 edges changed, range -2 to 0 dB
+net 104: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 104: iteration 1: 25 edges moved, problem rate 0.360 -> 0.215 per user-minute, useful handovers 130.4 (88%), rejected, stop
+net 104: TEST common 0.245, per-edge 0.292 problems per user-minute, paired diff 0.048 (95% CI -0.004 to 0.099); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+net 105: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 105: iteration 1: 24 edges moved, problem rate 0.419 -> 0.361 per user-minute, useful handovers 145.4 (90%), rejected, stop
+net 105: TEST common 0.362, per-edge 0.440 problems per user-minute, paired diff 0.077 (95% CI 0.016 to 0.139); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+net 106: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 106: iteration 1: 27 edges moved, problem rate 0.345 -> 0.295 per user-minute, useful handovers 122.2 (88%), rejected, stop
+net 106: TEST common 0.275, per-edge 0.360 problems per user-minute, paired diff 0.085 (95% CI 0.003 to 0.167); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+net 107: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 107: iteration 1: 19 edges moved, problem rate 0.323 -> 0.285 per user-minute, useful handovers 142.8 (90%), rejected, stop
+net 107: TEST common 0.258, per-edge 0.328 problems per user-minute, paired diff 0.070 (95% CI -0.006 to 0.146); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+net 108: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 108: iteration 1: 9 edges moved, problem rate 0.191 -> 0.154 per user-minute, useful handovers 117.1 (92%), accepted
+net 108: iteration 2: 2 edges moved, problem rate 0.154 -> 0.155 per user-minute, useful handovers 115.7 (91%), rejected, stop
+net 108: TEST common 0.117, per-edge 0.175 problems per user-minute, paired diff 0.058 (95% CI 0.031 to 0.084); CIO mean -0.06 dB, 9 edges changed, range -1 to 0 dB
+net 109: network-tuned common setting Hys_eff 2.5 dB, TTT 0 ms
+net 109: iteration 1: 21 edges moved, problem rate 0.357 -> 0.284 per user-minute, useful handovers 125.4 (86%), rejected, stop
+net 109: TEST common 0.282, per-edge 0.352 problems per user-minute, paired diff 0.070 (95% CI -0.006 to 0.146); CIO mean 0.00 dB, 0 edges changed, range 0 to 0 dB
+{
+ "gate_rule": "GO if the network-level 95% CI of (per-edge - common) is below 0 and the pooled relative reduction is at least 10%",
+ "go": false,
+ "problem_rate_pp0.1": {
+  "mean_diff": -0.044375,
+  "ci_low": -0.0636371268584884,
+  "ci_high": -0.025112873141511602,
+  "relative_reduction": 0.24680200222469417,
+  "rate_common": 0.17980000000000002,
+  "rate_per_edge": 0.135425,
+  "per_network_diff": [
+   -0.029999999999999992,
+   -0.009499999999999998,
+   -0.08499999999999999,
+   -0.02475,
+   -0.06499999999999999,
+   -0.06200000000000001,
+   -0.052250000000000005,
+   -0.051500000000000004,
+   -0.0009999999999999985,
+   -0.06275
+  ]
+ },
+ "problem_rate_pp2": {
+  "mean_diff": 0.14800000000000002,
+  "ci_low": 0.09451912495106314,
+  "ci_high": 0.2014808750489369,
+  "relative_reduction": -0.510344827586207,
+  "rate_common": 0.29,
+  "rate_per_edge": 0.438,
+  "per_network_diff": [
+   0.065,
+   0.0475,
+   0.057499999999999996,
+   0.12250000000000001,
+   0.17250000000000001,
+   0.2325,
+   0.2375,
+   0.205,
+   0.12250000000000001,
+   0.21749999999999997
+  ]
+ },
+ "layout_wide_vs_network_tuned": {
+  "mean_diff": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0,
+  "relative_reduction": 0.0,
+  "rate_common": 0.232,
+  "rate_layout_wide": 0.232,
+  "per_network_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "per_edge_vs_start_common": {
+  "mean_diff": -0.01875,
+  "ci_low": -0.03671692770759653,
+  "ci_high": -0.0007830722924034687,
+  "relative_reduction": 0.06302521008403361,
+  "rate_start_common": 0.2975,
+  "rate_per_edge": 0.27875,
+  "per_network_diff": [
+   -0.032499999999999994,
+   -0.05500000000000001,
+   0.0,
+   -0.042499999999999996,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.057499999999999996,
+   0.0
+  ]
+ },
+ "start_common_vs_network_tuned": {
+  "mean_diff": 0.0655,
+  "ci_low": 0.04039621570360358,
+  "ci_high": 0.09060378429639643,
+  "relative_reduction": -0.28232758620689635,
+  "rate_common": 0.232,
+  "rate_start_common": 0.2975,
+  "per_network_diff": [
+   0.0475,
+   0.07250000000000001,
+   -0.01749999999999999,
+   0.0875,
+   0.04750000000000001,
+   0.0775,
+   0.085,
+   0.06999999999999999,
+   0.11500000000000002,
+   0.07
+  ]
+ },
+ "settings": {
+  "rule_weights": "score",
+  "tau": 0.01,
+  "n_min": 5,
+  "window_s": 3.0,
+  "start_hys": 2.0,
+  "centre": null
+ },
+ "main": {
+  "mean_diff": 0.04675,
+  "ci_low": 0.02338740399163655,
+  "ci_high": 0.07011259600836345,
+  "relative_reduction": -0.20150862068965503,
+  "rate_common": 0.232,
+  "rate_per_edge": 0.27875,
+  "per_network_diff": [
+   0.015,
+   0.0175,
+   -0.01749999999999999,
+   0.045000000000000005,
+   0.04750000000000001,
+   0.0775,
+   0.085,
+   0.06999999999999999,
+   0.05750000000000001,
+   0.07
+  ]
+ }
+}
+              too_late  too_early  wrong_cell  ping_pong  hof_on_target  problems  handovers  useful_handovers  hof_state2  hof_state3  coverage_rlf
+method                                                                                                                                              
+common            5.61       0.34        0.93       2.32           0.08      9.28     123.80            119.16       11.97        0.08          0.13
+layout_wide       5.61       0.34        0.93       2.32           0.08      9.28     123.80            119.16       11.97        0.08          0.13
+per_edge          3.48       0.38        0.79       6.37           0.13     11.15     145.87            133.13        9.03        0.15          0.09
+start_common      3.18       0.35        0.82       7.42           0.13     11.90     152.00            137.16        8.85        0.14          0.09
+NO-GO

@@ -1,0 +1,339 @@
+{
+ "model": "dirgnn_pc_load70",
+ "axis": "row",
+ "per_cell_minus_common": {
+  "problems": [
+   0.36000000000000043,
+   -1.413808036513534,
+   2.133808036513535
+  ],
+  "ping_pong": [
+   0.86,
+   0.06475337259438829,
+   1.6552466274056117
+  ],
+  "handovers": [
+   5.940000000000001,
+   0.4152634076908255,
+   11.464736592309176
+  ]
+ },
+ "minus_own_front": [
+  1.026752714830644,
+  -0.9419263532141915,
+  2.995431782875479
+ ],
+ "outside_front": 0,
+ "per_network": [
+  {
+   "net": 100,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "cells_moved": 4,
+   "per_cell": {
+    "problems": 6.0,
+    "ping_pong": 0.0,
+    "handovers": 58.2
+   },
+   "common": {
+    "problems": 8.6,
+    "ping_pong": 0.0,
+    "handovers": 47.0
+   },
+   "minus_own_front": -0.3894736842105253
+  },
+  {
+   "net": 101,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    3,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cells_moved": 5,
+   "per_cell": {
+    "problems": 6.4,
+    "ping_pong": 0.4,
+    "handovers": 42.8
+   },
+   "common": {
+    "problems": 5.8,
+    "ping_pong": 0.0,
+    "handovers": 43.6
+   },
+   "minus_own_front": 0.41999999999999993
+  },
+  {
+   "net": 102,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "cells_moved": 4,
+   "per_cell": {
+    "problems": 6.4,
+    "ping_pong": 0.2,
+    "handovers": 53.6
+   },
+   "common": {
+    "problems": 6.8,
+    "ping_pong": 0.0,
+    "handovers": 47.8
+   },
+   "minus_own_front": 0.608695652173914
+  },
+  {
+   "net": 103,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cells_moved": 7,
+   "per_cell": {
+    "problems": 21.6,
+    "ping_pong": 0.8,
+    "handovers": 52.8
+   },
+   "common": {
+    "problems": 16.4,
+    "ping_pong": 0.0,
+    "handovers": 42.4
+   },
+   "minus_own_front": 6.904918032786886
+  },
+  {
+   "net": 104,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "cells_moved": 3,
+   "per_cell": {
+    "problems": 8.0,
+    "ping_pong": 0.4,
+    "handovers": 64.4
+   },
+   "common": {
+    "problems": 8.0,
+    "ping_pong": 0.0,
+    "handovers": 60.8
+   },
+   "minus_own_front": 0.5837837837837849
+  },
+  {
+   "net": 105,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    2,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "cells_moved": 8,
+   "per_cell": {
+    "problems": 28.4,
+    "ping_pong": 3.0,
+    "handovers": 68.4
+   },
+   "common": {
+    "problems": 29.4,
+    "ping_pong": 0.0,
+    "handovers": 44.2
+   },
+   "minus_own_front": -0.238857142857146
+  },
+  {
+   "net": 106,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    0,
+    0,
+    2,
+    4,
+    1,
+    0,
+    3,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "cells_moved": 7,
+   "per_cell": {
+    "problems": 18.2,
+    "ping_pong": 2.8,
+    "handovers": 49.2
+   },
+   "common": {
+    "problems": 14.2,
+    "ping_pong": 0.0,
+    "handovers": 45.2
+   },
+   "minus_own_front": 4.820512820512821
+  },
+  {
+   "net": 107,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "cells_moved": 5,
+   "per_cell": {
+    "problems": 6.2,
+    "ping_pong": 0.0,
+    "handovers": 55.0
+   },
+   "common": {
+    "problems": 8.0,
+    "ping_pong": 0.0,
+    "handovers": 56.8
+   },
+   "minus_own_front": -2.256338028169014
+  },
+  {
+   "net": 108,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    1
+   ],
+   "cells_moved": 6,
+   "per_cell": {
+    "problems": 7.8,
+    "ping_pong": 0.8,
+    "handovers": 43.6
+   },
+   "common": {
+    "problems": 9.0,
+    "ping_pong": 0.0,
+    "handovers": 42.4
+   },
+   "minus_own_front": -0.9857142857142849
+  },
+  {
+   "net": 109,
+   "common_h_eff": 1,
+   "cell_h_eff": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "cells_moved": 3,
+   "per_cell": {
+    "problems": 7.0,
+    "ping_pong": 0.2,
+    "handovers": 53.8
+   },
+   "common": {
+    "problems": 6.2,
+    "ping_pong": 0.0,
+    "handovers": 52.2
+   },
+   "minus_own_front": 0.7999999999999998
+  }
+ ]
+}

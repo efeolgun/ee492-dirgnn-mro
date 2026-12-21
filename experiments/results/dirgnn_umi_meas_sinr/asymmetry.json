@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_sinr",
+ "mean_crossing_sinr_db": -2.9481147162955827,
+ "pairs": 218,
+ "mean_abs_db": 0.5340216348344973,
+ "quantiles_abs_db": {
+  "0.5": 0.4594536424412836,
+  "0.9": 1.1678630045472496
+ },
+ "share_above_1db": 0.14678899082568808,
+ "share_above_3db": 0.0,
+ "into_busier_minus_reverse_db": [
+  -0.05047060950043219,
+  -0.14144929036373846,
+  0.04050807136287409
+ ]
+}
