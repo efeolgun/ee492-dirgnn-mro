@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Run outputs (regenerate them with the commands in README.md)
+/results/
+results_recursive/
+experiments/results/phase3/cache/
+experiments/results/dirgnn*/cache/
+experiments/results/dirgnn/models/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Office lock files
+~$*
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# macOS resource forks
+._*
+experiments/results/dirgnn*/logs/
+experiments/results/backtest_logs/
+experiments/results/backtest_done.txt
+experiments/results/backtest_failed.txt
+experiments/results/backtest_progress.txt
+experiments/results/phase3_v2/cache/

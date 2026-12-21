@@ -1,0 +1,1400 @@
+{
+ "rules": "Every model of experiments/failure_model.py and every protocol constant listed here, with its value as the code resolves it and its source. tests/test_parameter_registry.py fails when a value changes without this file. A change of a default that changes what a run produces needs a new mro.simulator.SIM_VERSION and its hash under default_hashes (old cache tags are then never reused). Added by the definition audit, 07.12.2026. A NEW option whose default leaves every run unchanged goes under options_added_off with that default: the defaults hash of the version leaves it out, and the test pins its default. Each such entry needs an identity check (old and new tree give the same runs for existing models), cited in its 'why' (9 Dec 2026, R92; review G1/G2).",
+ "sim_version": 2,
+ "default_hashes": {
+  "1": "7295e3b55fad1ea5",
+  "2": "3aa7ee04a0300b6d"
+ },
+ "options_added_off": {
+  "ChannelConfig.interference_rest_db": {
+   "default": "0.0",
+   "added": "R92, 9 Dec 2026",
+   "why": "option for the R92 P_A plan; at its default every cell keeps weight 1 (mro.simulator.interference_weight), so no run changes and SIM_VERSION stays 2. o3 identity check (10 Dec 2026, empty caches, every model with stored raw results, cell by cell): docs/identity/interference_rest_db.md, copy the development records Earlier check (9 Dec, review CODE PASS 17:57Z; 3 models x 1 run x 60 steps, the development records) does not meet o3",
+   "decision": "9 Dec 2026 11:28Z + 15:50:53Z (R92 P_A plan, both forms); source of the plan: TS 36.331 PDSCH-ConfigDedicated p-a (R92 prereg V6)",
+   "commit": "7e08c2f",
+   "identity_file": "docs/identity/interference_rest_db.md"
+  },
+  "ChannelConfig.power_boost_cells": {
+   "default": "0",
+   "added": "R98, 19 Dec 2026",
+   "why": "cell count of the power plan for the R98 HetNet-like models; at its default the plan draws half of the cells as before (mro.simulator.power_plan_db: count = power_boost_cells or num_stations // 2), so no run changes and SIM_VERSION stays 2. Identity check: docs/identity/power_boost_cells.md",
+   "decision": "19 Dec 2026 22:08Z (firm up the HetNet claims); R98 prereg the development records",
+   "commit": "c6c15f4",
+   "identity_file": "docs/identity/power_boost_cells.md"
+  },
+  "ChannelConfig.zone_boost_db": {
+   "default": "0.0",
+   "added": "R109, 20 Dec 2026",
+   "why": "dose of the edge-only probe (R109); 0 = off: zone_factor returns 1, so no run changes and SIM_VERSION stays 2. Identity check: docs/identity/zone_boost.md",
+   "decision": "20 Dec 2026 11:28Z (V7 approved); R109 prereg the development records",
+   "commit": "201b3c8",
+   "identity_file": "docs/identity/zone_boost.md"
+  },
+  "ChannelConfig.zone_edges": {
+   "default": "3",
+   "added": "R109, 20 Dec 2026",
+   "why": "number of probe borders (R109); used only when zone_boost_db > 0. Identity check: docs/identity/zone_boost.md",
+   "decision": "20 Dec 2026 11:28Z (V7 approved); R109 prereg the development records",
+   "commit": "201b3c8",
+   "identity_file": "docs/identity/zone_boost.md"
+  },
+  "ChannelConfig.zone_margin_db": {
+   "default": "6.0",
+   "added": "R109, 20 Dec 2026",
+   "why": "RSRP margin of the probe zone (R109); used only when zone_boost_db > 0. Identity check: docs/identity/zone_boost.md",
+   "decision": "20 Dec 2026 11:28Z (V7 approved); R109 prereg the development records",
+   "commit": "201b3c8",
+   "identity_file": "docs/identity/zone_boost.md"
+  },
+  "ChannelConfig.crowd_min_users": {
+   "default": "0",
+   "added": "R110, 20 Dec 2026",
+   "why": "smallest border-crowd cluster per cell (R110). Identity check: docs/identity/border_crowd.md",
+   "decision": "20 Dec 2026 12:18Z (border crowd code now, runs only if R109 step 1 shows room); R110 prereg the development records",
+   "commit": "6d6765f",
+   "identity_file": "docs/identity/border_crowd.md"
+  },
+  "ChannelConfig.crowd_max_users": {
+   "default": "0",
+   "added": "R110, 20 Dec 2026",
+   "why": "largest border-crowd cluster per cell (R110); 0 = off: border_crowd returns None and no load changes, so SIM_VERSION stays 2. Identity check: docs/identity/border_crowd.md",
+   "decision": "20 Dec 2026 12:18Z (border crowd code now, runs only if R109 step 1 shows room); R110 prereg the development records",
+   "commit": "6d6765f",
+   "identity_file": "docs/identity/border_crowd.md"
+  },
+  "ChannelConfig.crowd_radius_m": {
+   "default": "10.0",
+   "added": "R110, 20 Dec 2026",
+   "why": "border-crowd cluster radius (R110); used only when crowd_max_users > 0. Identity check: docs/identity/border_crowd.md",
+   "decision": "20 Dec 2026 12:18Z (border crowd code now, runs only if R109 step 1 shows room); R110 prereg the development records",
+   "commit": "6d6765f",
+   "identity_file": "docs/identity/border_crowd.md"
+  },
+  "ChannelConfig.crowd_margin_db": {
+   "default": "3.0",
+   "added": "R110, 20 Dec 2026",
+   "why": "RSRP margin of the border points that hold the cluster centres (R110); used only when crowd_max_users > 0. Identity check: docs/identity/border_crowd.md",
+   "decision": "20 Dec 2026 12:18Z (border crowd code now, runs only if R109 step 1 shows room); R110 prereg the development records",
+   "commit": "6d6765f",
+   "identity_file": "docs/identity/border_crowd.md"
+  },
+  "ChannelConfig.zone_cycle": {
+   "default": "False",
+   "added": "R111, 20 Dec 2026",
+   "why": "cyclic edge-only probe (R111): the probe borders are one triangle boosted the same way round; False = off: zone_edges unchanged, so SIM_VERSION stays 2. Identity check: docs/identity/zone_cycle.md",
+   "decision": "R111 prereg the development records (V7b; the V7 approval 11:28Z, run pending approval)",
+   "commit": "0842741",
+   "identity_file": "docs/identity/zone_cycle.md"
+  }
+ },
+ "base_model": "dirgnn",
+ "base": {
+  "channel.pathloss": {
+   "value": "'hata-km'",
+   "source": "Hata with distances in km (Phase 2; mobile-env passed metres, fixed 20.10.2026, docs/mobile_env.md)",
+   "decision": "20.10.2026 (km fix, 1 m minimum)"
+  },
+  "channel.shadowing_std_db": {
+   "value": "6.0",
+   "source": "6 dB, UMa-type log-normal shadowing of Phase 2 (18be1a7); on this small-cell layout a limitation (ledger L31)",
+   "decision": "Phase 2 choice"
+  },
+  "channel.shadowing_dcorr_m": {
+   "value": "50.0",
+   "source": "50 m decorrelation (TR 36.814 / TR 38.901 UMa value), Phase 2 (18be1a7); limitation L31",
+   "decision": "Phase 2 choice"
+  },
+  "channel.shadowing_site_corr": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.metric": {
+   "value": "'power'",
+   "source": "A3 on RSRP: TR 36.839 Table 5.5.5.2.1.1 'Event A3 RSRP'",
+   "decision": "Prof. Aravanis 30.10.2026"
+  },
+  "channel.filter_k": {
+   "value": "4",
+   "source": "L3 filter k = 4: TR 36.839 Table 5.3.2.1 Set 2 (K = 4); TS 36.331 5.5.3.2 (k assumes a 200 ms sample rate)",
+   "decision": "Phase 2"
+  },
+  "channel.whole_map": {
+   "value": "True",
+   "source": "users move over the whole layout (mobile-env's movement area was 200 x 200)",
+   "decision": "20.10.2026"
+  },
+  "channel.vehicle_share": {
+   "value": "0.0",
+   "source": "no cars: pedestrians only",
+   "decision": "04.12.2026 and 06.12.2026 (cars out of scope)"
+  },
+  "channel.vehicle_speed_mps": {
+   "value": "8.333333333333334",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.pedestrian_speed_mps": {
+   "value": "0.8333333333333333",
+   "source": "3 km/h: TR 36.839 Table 5.2.4.1",
+   "decision": "Phase 2 (TR models, 3c29c18)"
+  },
+  "channel.pedestrian_speed_spread_mps": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.step_s": {
+   "value": "0.2",
+   "source": "200 ms: TR 36.839 Table 5.2.4.1 L1 measurement period; TS 36.331 5.5.3.2",
+   "decision": "20.10.2026"
+  },
+  "channel.fast_fading": {
+   "value": "False",
+   "source": "no fast fading in the base model",
+   "decision": "Prof. Aravanis 02.12.2026 (keep it simple); fading kept as side checks"
+  },
+  "channel.window_fading_n_eff": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.window_fading_law": {
+   "value": "'gamma'",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.power_boost_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.power_boost_cells": {
+   "value": "0",
+   "source": "off in the base model (option default: 0 = half of the cells, the old power plan)",
+   "decision": "-"
+  },
+  "channel.hotspot_count": {
+   "value": "0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.hotspot_radius_m": {
+   "value": "30.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.hotspot_share": {
+   "value": "0.5",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.hotspot_mode": {
+   "value": "'both'",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.admission_max_users": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.load_demand": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.flow_share": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.rsrp_error_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.flow_radii": {
+   "value": "(0.2, 0.9)",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.mobility": {
+   "value": "'waypoint'",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.interference_boost_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.interference_boost_cells": {
+   "value": "3",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.interference_cut_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.interference_rest_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.pa_constant_total_power": {
+   "value": "False",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.legacy_a3_offset_db": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.legacy_a3_share": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.layout_scale": {
+   "value": "1.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.street_pitch_m": {
+   "value": "0.0",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "channel.turn_prob": {
+   "value": "0.25",
+   "source": "off in the base model (option default)",
+   "decision": "-"
+  },
+  "rlf.q_out_db": {
+   "value": "-8.0",
+   "source": "Qout -8 dB: TR 36.839 Table 5.2.1.3.1",
+   "decision": "TR 36.839 (3c29c18)"
+  },
+  "rlf.rlf_steps": {
+   "value": "5",
+   "source": "T310 1 s = 5 steps, N310 = N311 = 1: TR 36.839 Table 5.2.1.3.1",
+   "decision": "TR 36.839 (3c29c18)"
+  },
+  "rlf.window_steps": {
+   "value": "15",
+   "source": "too-early / wrong-cell window 3 s = 15 steps, longer than T310; 3GPP gives no value (TS 38.300 15.5.2.2.2: a reported timer against a configured threshold)",
+   "decision": "17.11.2026 review (3eedb9f); reverted to 1 s on 04.12.2026 (51b9fcc); restored 07.12.2026 (R79)"
+  },
+  "rlf.q_in_db": {
+   "value": "-6.0",
+   "source": "Qin -6 dB: TR 36.839 Table 5.2.1.3.1",
+   "decision": "TR 36.839 (3c29c18)"
+  },
+  "execution.preparation_s": {
+   "value": "0.05",
+   "source": "handover preparation 50 ms: TR 36.839 Table 5.2.4.1",
+   "decision": "TR 36.839"
+  },
+  "execution.execution_s": {
+   "value": "0.04",
+   "source": "handover execution 40 ms: TR 36.839 Table 5.2.4.1",
+   "decision": "TR 36.839"
+  },
+  "execution.state3_samples": {
+   "value": "20",
+   "source": "state-3 check on the 200 ms filtered target SINR. TR 36.839 V11.1.0 5.2.1.3 has two sentences on it (docs/standards/tr36839_def3.md): (1) the state-3 criterion uses the 'filtered average wideband CQI', with '(the filtering/averaging here is same as that used for starting T310)', i.e. the 200 ms window of 20 samples; (2) 'For the purpose of PDCCH failure condition monitoring in state 3: The L1 sample rate should be at least two samples during the 40ms (i.e. the handover execution time) and averaged over the number of samples.' The value follows sentence (1); sentence (2) would give 4 samples (40 ms at the model's 10 ms sample rate; at least 2 are required). Without fading (every main model) the SINR is constant within a step, so both give the same result. With the 10 ms TDL fading (channel.fast_fading) they differ, and run register R81 arm E (1 sample, TDL) bounds the effect from the other side. With the window fading (channel.window_fading_n_eff) the state-3 check uses the step's 200 ms window SINR and this value has no effect (mro/simulator.py state-3 branch); a 40 ms reading there needs its own gain with N_eff for a 40 ms window (6.15 vs 17.71 for TUx, 3 km/h, 1 rx). Whether R84 (fading on) needs a 40 ms / 4-sample arm: backlog B37",
+   "decision": "17.11.2026 review (3eedb9f); was 1 sample before"
+  },
+  "execution.t310_triggered_counts": {
+   "value": "True",
+   "source": "state 2 counts 'Timer T310 has been triggered or is running when the HO_CMD is received by the UE': TR 36.839 V11.1.0 5.2.1.3 criterion 1 Checked once per 200 ms step on the source SINR of the window that ends at the decision: within this grid a source below Qout there is sufficient for criterion 1, not necessary (a T310 triggered in the 50 ms before HO_CMD is not seen). This says nothing about other step sizes: with a 100 ms step the whole model gives fewer problems (run register R81 arm J: umi_meas 6.98 vs 8.62 per run at Hys_eff 2), because A3 is evaluated more often too.",
+   "decision": "definition audit 07.12.2026 (R80); optimistic order before"
+  },
+  "ping_pong_steps": {
+   "value": "4",
+   "source": "ping-pong: back to the source within 4 steps, a time of stay below 1 s: TR 36.839 5.2.2 (MTS 1 s)",
+   "decision": "TR 36.839 (3c29c18); Phase 2 used 3 s"
+  },
+  "channel.zone_boost_db": {
+   "value": "0.0",
+   "source": "off in the base model (edge-only probe option, R109; used only when zone_boost_db > 0)",
+   "decision": "-"
+  },
+  "channel.zone_edges": {
+   "value": "3",
+   "source": "off in the base model (edge-only probe option, R109; used only when zone_boost_db > 0)",
+   "decision": "-"
+  },
+  "channel.zone_margin_db": {
+   "value": "6.0",
+   "source": "off in the base model (edge-only probe option, R109; used only when zone_boost_db > 0)",
+   "decision": "-"
+  },
+  "channel.crowd_min_users": {
+   "value": "0",
+   "source": "off in the base model (border crowd option, R110; used only when crowd_max_users > 0)",
+   "decision": "-"
+  },
+  "channel.crowd_max_users": {
+   "value": "0",
+   "source": "off in the base model (border crowd option, R110; used only when crowd_max_users > 0)",
+   "decision": "-"
+  },
+  "channel.crowd_radius_m": {
+   "value": "10.0",
+   "source": "off in the base model (border crowd option, R110; used only when crowd_max_users > 0)",
+   "decision": "-"
+  },
+  "channel.crowd_margin_db": {
+   "value": "3.0",
+   "source": "off in the base model (border crowd option, R110; used only when crowd_max_users > 0)",
+   "decision": "-"
+  },
+  "channel.zone_cycle": {
+   "value": "False",
+   "source": "off in the base model (cyclic edge-only probe option, R111; used only when zone_boost_db > 0)",
+   "decision": "-"
+  }
+ },
+ "field_sources": {
+  "channel.window_fading_n_eff": "window fading, N_eff of a walker for TUx / EPA, 1 or 2 rx antennas (mro.fading.window_n_eff; TR 36.839 Table 5.2.4.1; Prof. Aravanis 1 rx)",
+  "channel.window_fading_law": "lognormal law of the window gain, a check of the law's shape",
+  "channel.fast_fading": "10 ms tapped-delay-line fading EPA/EVA (TS 36.101 Annex B.2), Phase 3's",
+  "channel.power_boost_db": "power plan: half of the cells +3 dB (dirgnn_power); R98: -16 dB / -6 dB on 3 cells, the TR 36.839 HetNet macro/pico power ratio (R2-122522 Annex B, docs/standards/tr36839_5542.md:54)",
+  "channel.power_boost_cells": "cells of the power plan (R98: 3 of 13, our choice; TR 36.839 R2-122522 macro 46 / pico 30 dBm gives the -16 dB of power_boost_db)",
+  "channel.admission_max_users": "admission limit (X2AP 'No Radio Resources Available', TS 36.423)",
+  "channel.hotspot_count": "uneven density, hotspot discs (mro.mobility.HotspotWaypoints)",
+  "channel.hotspot_mode": "crowds that disperse ('start') or gather ('waypoints')",
+  "channel.load_demand": "load-coupled interference (Siomina and Yuan 2012, Eqs. 1 and 3)",
+  "channel.pathloss": "TR 38.901 UMi (Table 7.4.1-1), its LOS/NLOS form, or the ITU-R M.2135-1 Manhattan grid",
+  "channel.shadowing_std_db": "TR 38.901 UMi NLOS 7.82 dB; 0 where the path-loss model brings its own shadowing",
+  "channel.shadowing_dcorr_m": "TR 38.901 UMi decorrelation 13 m (Table 7.5-6)",
+  "channel.rsrp_error_db": "RSRP measurement error 1.216 dB: TR 36.839 Table 5.2.4.1",
+  "channel.flow_share": "one-way flow round the map centre (a probe)",
+  "channel.mobility": "TR 36.839 5.4.4 straight lines with bounce, or walkers on streets (UMTS 30.03 Manhattan)",
+  "channel.vehicle_share": "20 % cars at 30 km/h: TR 38.913 6.1.2 dense urban",
+  "channel.interference_boost_db": "positive control / P_A plan: per-cell PDSCH-to-CRS offset (TS 36.213 5.2, TS 36.331 p-a)",
+  "channel.interference_cut_db": "P_A plan arm 2: the narrowest cells at -3 dB",
+  "channel.interference_rest_db": "R92 P_A plan inside p-a: every cell outside the 3 widest at -x dB (TS 36.213 5.2, TS 36.331 p-a list {-6, -4.77, -3, -1.77, 0, 1, 2, 3} dB; F1 0 / -6, F2 +3 / -3; 09.12.2026 11:28Z, 15:50:53Z)",
+  "channel.pa_constant_total_power": "P_A at constant total transmit power (R78)",
+  "channel.layout_scale": "3GPP UMi inter-site distance 200 m: TR 38.901 Table 7.2-1",
+  "channel.street_pitch_m": "Manhattan block 200 m + street 30 m (UMTS 30.03)",
+  "channel.metric": "A3 on SINR (the proposal) as a side check",
+  "channel.pedestrian_speed_spread_mps": "walkers at 2-4 km/h each",
+  "channel.shadowing_site_corr": "inter-site shadowing correlation 0.5 (R2-122522)",
+  "channel.legacy_a3_offset_db": "legacy per-cell A3 offset (Ghoshal et al. 2025)",
+  "channel.legacy_a3_share": "share of cells with a legacy offset (Ghoshal et al. 2025)",
+  "channel.interference_boost_cells": "positive control (a probe, no 3GPP value): the 3 cells with the widest best-server area of the 13 get the boost; the choice when the positive control was built (6 Dec 2026, commit fd1b94c, independent audit Y2; model dirgnn_pc), reused for the R60 P_A arms (register R60: 'my choice of cells, the positive control's rule'). No source for 3: a design value",
+  "channel.hotspot_radius_m": "NO SOURCE (design value): 30 m disc radius, set with the hotspot option on 5 Dec 2026 (71d2e81) for the small-cell layout; the form (users clustered round centres) follows TR 36.814's clustered dropping, which gives no radius for walkers' waypoints. R2-122522 (TR 36.839 5.5.4.2's source) gives no cluster radius either (literature review 6 Dec)",
+  "channel.hotspot_share": "NO SOURCE (design value): half of the start points / waypoints in the hotspot discs, set with the hotspot option on 5 Dec 2026 (71d2e81); TR 36.814 clustered dropping gives fractions for static users, not for waypoints",
+  "channel.flow_radii": "NO SOURCE (probe): the one-way ring radii 0.2 and 0.9 x half the shorter map side, set with the flow probe on 5 Dec 2026 (4641f35); a probe of directed mobility, not a 3GPP mobility model",
+  "channel.turn_prob": "UMTS 30.03 (ETSI TR 101 112 V3.2.0) B.1.6.4.2 (Table 1.3.2.2.b) Manhattan pedestrian mobility: 'Probability to turn at cross street: 0.5', split left / right TurnProb / 2 each in its figure, so 0.25 each side (verbatim + rendered figure: docs/standards/umi_manhattan.md section 5; register R49, commit b9a793b)",
+  "channel.zone_boost_db": "probe, not a 3GPP model: the positive control's +6 dB (x4) interference dose on the target side of a border instead of a cell (R109)",
+  "channel.crowd_max_users": "TR 36.814 V9.2.0 Config 2: [10-100] UEs per macro cell (crowd_basis/sources_crowd.md S2); static border background users after TR 36.839 5.5.4.2 / R2-122522 (crowd_basis/FINDINGS.md section 4); draw law, radius and margin are ours",
+  "channel.crowd_min_users": "TR 36.814 V9.2.0 Config 2: [10-100] UEs per macro cell (crowd_basis/sources_crowd.md S2); static border background users after TR 36.839 5.5.4.2 / R2-122522 (crowd_basis/FINDINGS.md section 4); draw law, radius and margin are ours",
+  "channel.zone_cycle": "probe, not a 3GPP model: R109's edge-only dose on a cycle of three borders, the pattern one bias per cell cannot follow (R111)"
+ },
+ "historical_models": {
+  "phase2": "results kept as made (before the 07.12.2026 audit); not a current model",
+  "tr36839": "results kept as made (before the 07.12.2026 audit); not a current model",
+  "tr36839_ff": "results kept as made (before the 07.12.2026 audit); not a current model",
+  "tr36839_ff_cars0": "results kept as made (before the 07.12.2026 audit); not a current model",
+  "tr36839_ff_cars50": "results kept as made (before the 07.12.2026 audit); not a current model",
+  "phase3": "results kept as made (before the 07.12.2026 audit); not a current model"
+ },
+ "models": {
+  "dirgnn_fading": {
+   "purpose": "fading side check (05.12.2026)",
+   "diff": {
+    "channel.window_fading_n_eff": "17.714948775998597"
+   }
+  },
+  "dirgnn_fading_2rx": {
+   "purpose": "fading side check, 1x2 (TR 36.839)",
+   "diff": {
+    "channel.window_fading_n_eff": "35.42989755199719"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); added b54d544"
+  },
+  "dirgnn_fading_epa": {
+   "purpose": "fading side check, EPA",
+   "diff": {
+    "channel.window_fading_n_eff": "6.132712350120518"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); R27-R33 (P4 side checks); added b54d544"
+  },
+  "dirgnn_fading_lognormal": {
+   "purpose": "fading side check, law shape",
+   "diff": {
+    "channel.window_fading_n_eff": "17.714948775998597",
+    "channel.window_fading_law": "'lognormal'"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); R27-R33; added b54d544"
+  },
+  "dirgnn_tdl": {
+   "purpose": "Phase 3's 10 ms fading on the Dir-GNN model",
+   "diff": {
+    "channel.fast_fading": "True"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); R27-R33, R80; added b54d544"
+  },
+  "dirgnn_power": {
+   "purpose": "power plan (edge heterogeneity)",
+   "diff": {
+    "channel.power_boost_db": "3.0"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); R27-R33; added b54d544"
+  },
+  "dirgnn_admission": {
+   "purpose": "capacity limit (asymmetry route)",
+   "diff": {
+    "channel.admission_max_users": "4.615384615384615"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' / 'Yeni seçenekler (10:10Z)'; added 71d2e81"
+  },
+  "dirgnn_hotspot": {
+   "purpose": "uneven density",
+   "diff": {
+    "channel.hotspot_count": "2"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' / 'Yeni seçenekler (10:10Z)'; added 71d2e81"
+  },
+  "dirgnn_hotspot_admission": {
+   "purpose": "uneven density with a capacity limit",
+   "diff": {
+    "channel.hotspot_count": "2",
+    "channel.admission_max_users": "4.615384615384615"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' / 'Yeni seçenekler (10:10Z)'; R22-R26; added 71d2e81"
+  },
+  "dirgnn_load50": {
+   "purpose": "load-coupled interference, load 0.5",
+   "diff": {
+    "channel.load_demand": "0.6"
+   },
+   "basis": "hypothesis_log.md '05.12 öğle turu' (commit 71d2e81); R27-R33, R74; added 71d2e81"
+  },
+  "dirgnn_load70": {
+   "purpose": "load-coupled interference, load 0.7",
+   "diff": {
+    "channel.load_demand": "1.2"
+   },
+   "basis": "hypothesis_log.md '05.12 öğle turu' (commit 71d2e81); R27-R33, R74; added 71d2e81"
+  },
+  "dirgnn_umi": {
+   "purpose": "TR 38.901 UMi channel",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder); R22-R26; added bdbc21e"
+  },
+  "dirgnn_umi_load70": {
+   "purpose": "UMi with load coupling",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "1.2"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder); R22-R26; added bdbc21e"
+  },
+  "dirgnn_meas": {
+   "purpose": "TR 36.839 measurement error",
+   "diff": {
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder); R22-R26; added 966ff3f"
+  },
+  "dirgnn_umi_meas": {
+   "purpose": "main rung: UMi + measurement error",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder); main rung since 06.12; R19-R20, R43-R47, R79, R81, R82; added 966ff3f"
+  },
+  "dirgnn_umi_meas_los": {
+   "purpose": "R44 spatially consistent LOS/NLOS",
+   "diff": {
+    "channel.pathloss": "'umi_los'",
+    "channel.shadowing_std_db": "0.0",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216"
+   }
+  },
+  "dirgnn_flow": {
+   "purpose": "one-way flow probe",
+   "diff": {
+    "channel.flow_share": "1.0"
+   },
+   "basis": "hypothesis_log.md '05.12 akşam turu' (one-way flow probe); added 4641f35"
+  },
+  "dirgnn_bounce": {
+   "purpose": "TR 36.839 straight-line movement",
+   "diff": {
+    "channel.mobility": "'bounce'"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder) (TR 36.839 5.4.4 movement); added 490e3cd"
+  },
+  "dirgnn_umi_meas_bounce": {
+   "purpose": "main rung with TR 36.839 movement",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.mobility": "'bounce'"
+   },
+   "basis": "hypothesis_log.md '05.12 öğleden sonra turu' (scenario ladder); R22-R26; added 490e3cd"
+  },
+  "dirgnn_cars": {
+   "purpose": "20 % cars (side, out of scope)",
+   "diff": {
+    "channel.vehicle_share": "0.2"
+   },
+   "basis": "hypothesis_log.md '05.12 sabah turu' (08:43-09:04Z requests); side check only (cars out of scope, 06.12.2026 16:35Z); added b54d544"
+  },
+  "dirgnn_pc": {
+   "purpose": "positive control +6 dB (probe)",
+   "diff": {
+    "channel.interference_boost_db": "6.0"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' P1 (positive control asked by audit Y2); R1-R4, R37-R38, R43, R47, R82; added fd1b94c"
+  },
+  "dirgnn_pc_sinr": {
+   "purpose": "positive control +6 dB with A3 on SINR",
+   "diff": {
+    "channel.interference_boost_db": "6.0",
+    "channel.metric": "'sinr'"
+   },
+   "basis": "the development records (20.12.2026 07:29Z: 3GPP knob); R102"
+  },
+  "dirgnn_pc3": {
+   "purpose": "positive control +3 dB (dose)",
+   "diff": {
+    "channel.interference_boost_db": "3.0"
+   },
+   "basis": "hypothesis_log.md 'Ön kayıt: pozitif sonucun üzerine' 17:23Z (17:17Z / 17:21Z) Q3; R40; added 754a921"
+  },
+  "dirgnn_umi_meas_load70": {
+   "purpose": "partial load family",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2) F1; R5-R11; added fd1b94c"
+  },
+  "dirgnn_umi_meas_load70_hotspot": {
+   "purpose": "partial load, crowds",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "2",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2) F2; R5-R11, R55, R63; added fd1b94c"
+  },
+  "dirgnn_umi_meas_load70_disperse": {
+   "purpose": "partial load, dispersing crowd",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "2",
+    "channel.hotspot_mode": "'start'",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2) F3; R5-R11, R55, R63; added fd1b94c"
+  },
+  "dirgnn_umi_meas_load70_gather": {
+   "purpose": "partial load, gathering",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "2",
+    "channel.hotspot_mode": "'waypoints'",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2) F4; R5-R11; added fd1b94c"
+  },
+  "dirgnn_umi_meas_load70_flow50": {
+   "purpose": "partial load, half one-way flow",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "1.2",
+    "channel.flow_share": "0.5",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2) F5; R5-R11; added fd1b94c"
+  },
+  "dirgnn_umi_meas_load70_hotspot1": {
+   "purpose": "partial load, one crowd",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "1",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu', addition 16:46Z (16:35Z: exhaust the pedestrian space) F6; R34-R36; added 3635143"
+  },
+  "dirgnn_umi_meas_load70_power": {
+   "purpose": "partial load with power plan",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.power_boost_db": "3.0",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu', addition 16:46Z (16:35Z: exhaust the pedestrian space) F7; R34-R36; added 3635143"
+  },
+  "dirgnn_umi_meas_isd200": {
+   "purpose": "UMi ISD 200 m (audit O8)",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.layout_scale": "2.2368956911257074"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2), addition 13:59Z (13:51Z; audit O8); R21; added 6955d8f"
+  },
+  "dirgnn_pc_load70": {
+   "purpose": "positive control with load coupling",
+   "diff": {
+    "channel.load_demand": "1.2",
+    "channel.interference_boost_db": "6.0"
+   },
+   "basis": "hypothesis_log.md 'Ön kayıt: pozitif sonucun üzerine' 17:23Z Q2; R39, R41-R42, R52, R73; added 754a921"
+  },
+  "dirgnn_umi_meas_load90": {
+   "purpose": "load 0.89",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "4.0",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md 'Asimetri haritası' (commit 7599023); R63; added 7599023"
+  },
+  "dirgnn_umi_meas_load90_hotspot1": {
+   "purpose": "load 0.89, one crowd",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "1",
+    "channel.load_demand": "4.0",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md 'Asimetri x baskı' (21:07Z; pre-registration 21:18Z); R63; added 8cb6195"
+  },
+  "dirgnn_umi_meas_load90_gather": {
+   "purpose": "load 0.89, gathering",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.hotspot_count": "2",
+    "channel.hotspot_mode": "'waypoints'",
+    "channel.load_demand": "4.0",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md 'Asimetri x baskı' (21:07Z; pre-registration 21:18Z); added 8cb6195"
+  },
+  "dirgnn_umi_meas_load70_sinr": {
+   "purpose": "A3 on SINR, partial load",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.metric": "'sinr'",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md 'Asimetri x baskı' (21:07Z); R63; added 46fa9d8"
+  },
+  "dirgnn_umi_meas_sinr": {
+   "purpose": "A3 on SINR",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.metric": "'sinr'",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md 'Karar ve bulgu: RSRQ / SINR tetikli A3' (21:37Z); added 9507e9a"
+  },
+  "dirgnn_umi_meas_load50": {
+   "purpose": "load 0.5",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "0.6",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu', addition 16:46Z (16:35Z: exhaust the pedestrian space) F8; R34-R36; added 3635143"
+  },
+  "dirgnn_umi_meas_speeds": {
+   "purpose": "walker speed spread",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.pedestrian_speed_spread_mps": "0.2777777777777778",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2), addition 13:59Z (speed mix); R5-R11; added 4a1610d"
+  },
+  "dirgnn_umi_meas_load70_speeds": {
+   "purpose": "walker speed spread, partial load",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.pedestrian_speed_spread_mps": "0.2777777777777778",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "hypothesis_log.md '06.12 turu' pre-registration 13:48Z (13:45-13:51Z: scenario family P2), addition 13:59Z (speed mix); R5-R11; added 4a1610d"
+  },
+  "dirgnn_umi_meas_fading": {
+   "purpose": "R51 fading on the main rung",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.window_fading_n_eff": "17.714948775998597",
+    "channel.rsrp_error_db": "1.216"
+   }
+  },
+  "dirgnn_umi_meas_fading_2rx": {
+   "purpose": "R51 fading, 1x2",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.window_fading_n_eff": "35.42989755199719",
+    "channel.rsrp_error_db": "1.216"
+   }
+  },
+  "dirgnn_umi_meas_manhattan": {
+   "purpose": "R49 street corners",
+   "diff": {
+    "channel.pathloss": "'umi_manhattan'",
+    "channel.shadowing_std_db": "0.0",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.mobility": "'streets'",
+    "channel.layout_scale": "2.2368956911257074",
+    "channel.street_pitch_m": "230.0"
+   }
+  },
+  "dirgnn_umi_meas_sitecorr": {
+   "purpose": "R50 site correlation",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.shadowing_site_corr": "0.5",
+    "channel.rsrp_error_db": "1.216"
+   }
+  },
+  "dirgnn_pc_sitecorr": {
+   "purpose": "R50 site correlation on the PC",
+   "diff": {
+    "channel.shadowing_site_corr": "0.5",
+    "channel.interference_boost_db": "6.0"
+   }
+  },
+  "phase3_v2": {
+   "purpose": "R83: Phase 3 (17.11.2026) under the definitions of 07.12.2026 (state-2 check R80; window already 3 s)",
+   "diff": {
+    "channel.vehicle_share": "0.2",
+    "channel.fast_fading": "True"
+   }
+  },
+  "dirgnn_pc_fading": {
+   "purpose": "R84 fading side rung on the PC",
+   "diff": {
+    "channel.window_fading_n_eff": "17.714948775998597",
+    "channel.interference_boost_db": "6.0"
+   }
+  },
+  "dirgnn_umi_meas_pa3": {
+   "purpose": "R60 P_A arm 1",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "3.0"
+   }
+  },
+  "dirgnn_umi_meas_pa3m3": {
+   "purpose": "R60 P_A arm 2",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "3.0",
+    "channel.interference_cut_db": "3.0"
+   }
+  },
+  "dirgnn_umi_meas_pc6": {
+   "purpose": "R88 PC dose +6 dB on the UMi + measurement-error channel (08.12.2026 16:58Z; not 3GPP: p-a max +3 dB)",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "6.0"
+   }
+  },
+  "dirgnn_umi_meas_pa1c": {
+   "purpose": "R78 P_A +1 dB constant power",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "1.0",
+    "channel.pa_constant_total_power": "True"
+   }
+  },
+  "dirgnn_umi_meas_pa2c": {
+   "purpose": "R78 P_A +2 dB constant power",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "2.0",
+    "channel.pa_constant_total_power": "True"
+   }
+  },
+  "dirgnn_umi_meas_pa3c": {
+   "purpose": "R78 P_A +3 dB constant power",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "3.0",
+    "channel.pa_constant_total_power": "True"
+   }
+  },
+  "dirgnn_umi_meas_legacy": {
+   "purpose": "R70 legacy A3 offsets",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.legacy_a3_offset_db": "2.0",
+    "channel.legacy_a3_share": "0.38"
+   }
+  },
+  "dirgnn_umi_meas_load70_legacy": {
+   "purpose": "R70 legacy A3 offsets, partial load",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216",
+    "channel.legacy_a3_offset_db": "2.0",
+    "channel.legacy_a3_share": "0.38"
+   }
+  },
+  "dirgnn_umi_meas_pa0m6": {
+   "purpose": "R92 PC 6 dB contrast inside p-a, F1 0 / -6 dB, UMi + measurement error",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_rest_db": "6.0"
+   },
+   "basis": "run_register R92, prereg the development records (11:28Z, 15:50:53Z; review V5/V6)"
+  },
+  "dirgnn_umi_meas_pa3r3": {
+   "purpose": "R92 PC 6 dB contrast inside p-a, F2 +3 / -3 dB, UMi + measurement error",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.interference_boost_db": "3.0",
+    "channel.interference_rest_db": "3.0"
+   },
+   "basis": "run_register R92, prereg the development records (11:28Z, 15:50:53Z; review V5/V6)"
+  },
+  "dirgnn_pa0m6": {
+   "purpose": "R92 PC 6 dB contrast inside p-a, F1 0 / -6 dB, Hata (positive control's channel)",
+   "diff": {
+    "channel.interference_rest_db": "6.0"
+   },
+   "basis": "run_register R92, prereg the development records (11:28Z, 15:50:53Z; review V5/V6)"
+  },
+  "dirgnn_pa3r3": {
+   "purpose": "R92 PC 6 dB contrast inside p-a, F2 +3 / -3 dB, Hata (positive control's channel)",
+   "diff": {
+    "channel.interference_boost_db": "3.0",
+    "channel.interference_rest_db": "3.0"
+   },
+   "basis": "run_register R92, prereg the development records (11:28Z, 15:50:53Z; review V5/V6)"
+  },
+  "dirgnn_het16": {
+   "purpose": "R98 HetNet-like power imbalance on the PC's Hata channel: 3 of 13 cells -16 dB",
+   "diff": {
+    "channel.power_boost_db": "-16.0",
+    "channel.power_boost_cells": "3"
+   },
+   "basis": "run_register R98, prereg the development records (19 Dec 2026 22:08Z)"
+  },
+  "dirgnn_umi_meas_het16": {
+   "purpose": "R98 HetNet-like power imbalance on the UMi rung: 3 of 13 cells -16 dB",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.power_boost_db": "-16.0",
+    "channel.power_boost_cells": "3",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "run_register R98, prereg the development records (19 Dec 2026 22:08Z)"
+  },
+  "dirgnn_umi_meas_het6": {
+   "purpose": "R98 dose: 3 of 13 cells -6 dB on the UMi rung",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.power_boost_db": "-6.0",
+    "channel.power_boost_cells": "3",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "run_register R98, prereg the development records (19 Dec 2026 22:08Z)"
+  },
+  "dirgnn_umi_meas_load70_het16": {
+   "purpose": "R98 HetNet-like power imbalance with load-coupled interference (mean load ~0.7)",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.power_boost_db": "-16.0",
+    "channel.power_boost_cells": "3",
+    "channel.load_demand": "1.2",
+    "channel.rsrp_error_db": "1.216"
+   },
+   "basis": "run_register R98, prereg the development records (19 Dec 2026 22:08Z)"
+  },
+  "dirgnn_pc4": {
+   "purpose": "positive control +4 dB (dose, viability audit V4)",
+   "diff": {
+    "channel.interference_boost_db": "4.0"
+   },
+   "basis": "the development records 20 Dec 2026)"
+  },
+  "dirgnn_pc5": {
+   "purpose": "positive control +5 dB (dose, viability audit V4)",
+   "diff": {
+    "channel.interference_boost_db": "5.0"
+   },
+   "basis": "the development records 20 Dec 2026)"
+  },
+  "dirgnn_zone": {
+   "purpose": "edge-only probe +6 dB on the target side of three disjoint borders (viability audit V7)",
+   "diff": {
+    "channel.zone_boost_db": "6.0"
+   },
+   "basis": "the development records 20 Dec 2026 11:28Z)"
+  },
+  "dirgnn_umi_meas_crowd": {
+   "purpose": "static border crowd after R2-122522 (background users at cell borders carry the load; statistics from the walkers only), viability audit / border crowd",
+   "basis": "the development records 20 Dec 2026 12:18Z)",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.load_demand": "0.022",
+    "channel.crowd_min_users": "10",
+    "channel.crowd_max_users": "100"
+   }
+  },
+  "dirgnn_umi_meas_crowd55": {
+   "purpose": "static border crowd after R2-122522 (background users at cell borders carry the load; statistics from the walkers only), viability audit / border crowd",
+   "basis": "the development records 20 Dec 2026 12:18Z)",
+   "diff": {
+    "channel.pathloss": "'umi'",
+    "channel.shadowing_std_db": "7.82",
+    "channel.shadowing_dcorr_m": "13.0",
+    "channel.rsrp_error_db": "1.216",
+    "channel.load_demand": "0.022",
+    "channel.crowd_min_users": "55",
+    "channel.crowd_max_users": "55"
+   }
+  },
+  "dirgnn_zone_cycle": {
+   "purpose": "cyclic edge-only probe +6 dB on the target side of a triangle of borders, same way round (viability audit V7b)",
+   "diff": {
+    "channel.zone_boost_db": "6.0",
+    "channel.zone_cycle": "True"
+   },
+   "basis": "the development records "
+  }
+ },
+ "protocol": {
+  "data.HYS_DB": {
+   "value": "3.0",
+   "source": "A3 offset 3 dB of TR 36.839 Set 2 (Table 5.3.2.1)"
+  },
+  "data.TTT": {
+   "value": "0",
+   "source": "TTT 0 (TS 36.331 TimeToTrigger ms0; TR 36.839 sets use 40-480 ms): our choice"
+  },
+  "data.W_MAX_DB": {
+   "value": "3",
+   "source": "offsets -3..+3 dB: Hys_eff 0..6 dB at Hys 3 (Dir-GNN choice)"
+  },
+  "common.BASE_STEPS": {
+   "value": "400",
+   "source": "80 s per run (Phase 3 choice)"
+  },
+  "headroom.USEFUL_SHARE": {
+   "value": "0.9",
+   "source": "acceptance: useful handovers (minus 2 per ping-pong) >= 90 % of W = 0 (Phase 3; 20.10.2026: ping-pongs are no success)"
+  },
+  "screen.CALIBRATION_TTT": {
+   "value": "1",
+   "source": "TR 36.839 Set 2 TTT 160 ms mapped to one 200 ms step (our mapping)"
+  },
+  "screen.TR_SET2_PCT": {
+   "value": "[3.705, 0.113]",
+   "source": "TR 36.839 V11.1.0 Table 5.5.1.2.1, 5.5.1 hotspot calibration (average of companies): state-2 3.705 %, state-3 0.113 %, Set 2, 3 km/h; macro/pico handovers only (5.3.2: macro-macro excluded; one pico at 0.5 ISD, 200 m hotspot), not a macro-only rate. Macro-only reference: Table 5.5.2.2.1 legacy macro-macro, large area, Set 3, 30 km/h: state-2 2.05 %, state-3 0.51 % (docs/standards/tr36839_def3.md)"
+  },
+  "stats.CALIBRATED": {
+   "value": "(0.5, 2.0)",
+   "source": "label rule 0.5-2x TR Set 2 = calibrated (07.12.2026, our rule)"
+  },
+  "front.FRONT_HYS": {
+   "value": "[0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0]",
+   "source": "TS 36.331 Hysteresis in 0.5 dB steps"
+  }
+ },
+ "observability": {
+  "rules": "Every definition that decides whether a failure type can be observed, with the adopted side (the value of the base model, checked by tests/test_parameter_registry.py), its source, the other sides and the arms of experiments/definitions_sensitivity.py that run them. Descriptive matrix R81 (definition audit, 07.12.2026) ran every arm on dirgnn_umi_meas and dirgnn_pc before the freeze; after the defs-v2 freeze it is re-run on the tagged commit and reports its columns next to each headline result (WORKFLOW G3).",
+  "plan_after_freeze": "(1) run every arm of experiments/definitions_sensitivity.py on dirgnn_umi_meas and dirgnn_pc at the defs-v2 tag (~45 min on 4 cores) and register it; (2) report per type TL / TE / WC / PP / state-2 / state-3 HOF at the adopted side and at each other side, plus the relabelled windows. A Dir-GNN run on a fading-on side is a scope decision for the author, not part of this plan.",
+  "zero_by_geometry": {
+   "hof_on_target": "A state-3 HOF whose UE re-establishes on the handover target (labels.classify_rlf: failed cell = target, re-established cell = target, within the window -> 'coverage' during a handover; counted in problems). Re-establishment goes to the strongest-RSRP cell (simulator: argmax rx), so the type needs that cell's SINR below Qout (-8 dB). Without an interference boost the strongest-RSRP cell is also the highest-SINR cell (same total received power in every SINR denominator at full load), and on dirgnn_umi_meas its SINR never fell below -7.48 dB in 60,000 user steps (net 100, test traffic 10050-10054, W = 0; 8 Dec 2026, check). So the type is reachable in the code but not observed on the main rung: 0 in all 12,000 stage-1 test rows of R82. With the positive control's interference boost the RSRP order and the SINR order differ and it occurs (dirgnn_pc: 3,323 of 24,000 stage-1 rows > 0; tests/test_invariants.py reachability test). Limit: the argument holds only without fast fading; with fading the end-of-execution SINR (mro/simulator.py end_sinr) differs from the RSRP-ordered SINR, so it does not carry over to the fading models (R84 records whether the type occurs there; review note 8 Dec 04:58Z)."
+  },
+  "items": {
+   "state2_order": {
+    "keys": {
+     "execution.t310_triggered_counts": "True"
+    },
+    "adopted": "a handover whose source SINR is below Qout at the decision step is a state-2 HOF; after it the UE stays on the source with T310 running (TR 36.839 5.4.1)",
+    "source": "TR 36.839 V11.1.0 5.2.1.3 state-2 criterion 1: \"Timer T310 has been triggered or is running when the HO_CMD is received by the UE\"; A3 on the 200 ms grid, HO_CMD 50 ms later (Table 5.2.4.1). Checked once per 200 ms step on the source SINR of the window that ends at the decision: within this grid a source below Qout there is sufficient for criterion 1, not necessary (a T310 triggered in the 50 ms before HO_CMD is not seen). This says nothing about other step sizes: with a 100 ms step the whole model gives fewer problems (run register R81 arm J: umi_meas 6.98 vs 8.62 per run at Hys_eff 2), because A3 is evaluated more often too.",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "False: only a T310 started on an earlier step counts (defs-v1)"
+    ],
+    "arms": [
+     "B_old_order",
+     "K_step_0.1s_old_order"
+    ],
+    "decision": "definition audit 07.12.2026 (R80, L54); 15:17Z: fixes as defaults"
+   },
+   "too_early_window": {
+    "keys": {
+     "rlf.window_steps": "15"
+    },
+    "adopted": "3 s from the last handover to the RLF",
+    "source": "TS 36.300 22.4.2.2 \"shortly after\"; TS 38.300 15.5.2.2.2 UE timer < configured threshold (e.g. Tstore_UE_cntxt); no 3GPP value. Must exceed T310 + one Qout evaluation, or RLF-type too-early is impossible (L53)",
+    "quote": "docs/standards/tr36839_def3.md (T310) sources",
+    "other_sides": [
+     "1 s (= T310: RLF-type too-early exactly 0; Aravanis draft, from our 8 Nov paper)",
+     "2 s",
+     "5 s"
+    ],
+    "arms": [
+     "A_base (relabelled at 1/2/3/5 s)"
+    ],
+    "decision": "17.11.2026 (3eedb9f), lost 04.12.2026 (51b9fcc), restored 07.12.2026 (R79)"
+   },
+   "t310": {
+    "keys": {
+     "rlf.rlf_steps": "5"
+    },
+    "adopted": "T310 1 s, N310 = N311 = 1",
+    "source": "TR 36.839 Table 5.2.1.3.1 (\"T310 1s (the default value in 36.331)\")",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "0.4 s",
+     "2 s"
+    ],
+    "arms": [
+     "F_t310_0.4s",
+     "G_t310_2s"
+    ],
+    "decision": "TR 36.839 (3c29c18)"
+   },
+   "qout_qin": {
+    "keys": {
+     "rlf.q_out_db": "-8.0",
+     "rlf.q_in_db": "-6.0"
+    },
+    "adopted": "Qout -8 dB, Qin -6 dB",
+    "source": "TR 36.839 Table 5.2.1.3.1",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "-6 / -4 dB",
+     "-10 / -8 dB"
+    ],
+    "arms": [
+     "H_qout_-6",
+     "I_qout_-10"
+    ],
+    "decision": "TR 36.839 (3c29c18)"
+   },
+   "fast_fading": {
+    "keys": {
+     "channel.fast_fading": "False",
+     "channel.window_fading_n_eff": "0.0"
+    },
+    "adopted": "no fast fading",
+    "source": "Prof. Aravanis 02.12.2026 (keep the model simple). Against it: TR 36.839 5.2.4 \"Fast fading is included in the simulation since it may have a big impact to low speed UE's handover performance.\"",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "window fading (TUx walker, 1 rx)",
+     "TDL fading (EPA, 10 ms samples)"
+    ],
+    "arms": [
+     "C_window_fading",
+     "D_tdl"
+    ],
+    "decision": "Aravanis 02.12.2026; both sides measured in R81 (07.12.2026 15:20Z)"
+   },
+   "state3_samples": {
+    "keys": {
+     "execution.state3_samples": "20"
+    },
+    "adopted": "state-3 check on the mean of 20 samples (200 ms), only matters with fading",
+    "source": "TR 36.839 5.2.1.3: target CQI filtered \"same as that used for starting T310\" (200 ms window)",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "1 sample (first implementation, before 17.11.2026)"
+    ],
+    "arms": [
+     "E_tdl_state3_1"
+    ],
+    "decision": "17.11.2026 review"
+   },
+   "ping_pong_window": {
+    "keys": {
+     "ping_pong_steps": "4"
+    },
+    "adopted": "time of stay below 1 s (MTS)",
+    "source": "TR 36.839 5.2.2: \"Recommended MTS value to be used for the simulation is 1 second.\"",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "2 s",
+     "3 s (Phase 2; Awada et al. ICC 2013 T_PP = 3 s)"
+    ],
+    "arms": [
+     "A_base (relabelled at 1/2/3 s)"
+    ],
+    "decision": "TR 36.839 (3c29c18)"
+   },
+   "step": {
+    "keys": {
+     "channel.step_s": "0.2",
+     "channel.filter_k": "4"
+    },
+    "adopted": "200 ms step, L3 filter k 4",
+    "source": "TR 36.839 Table 5.2.4.1 (L1 measurement period 200 ms) and Table 5.3.2.1 (K 4); TS 36.331 5.5.3.2 (k assumes 200 ms)",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "100 ms step with k 7 (same filter time constant) and doubled step counts"
+    ],
+    "arms": [
+     "J_step_0.1s",
+     "K_step_0.1s_old_order"
+    ],
+    "decision": "20.10.2026 (the author); 100 ms arm"
+   },
+   "rsrp_error": {
+    "keys": {},
+    "adopted": "per model: 1.216 dB in *_meas models, 0 otherwise",
+    "source": "TR 36.839 Table 5.2.4.1 (1.216 dB, from the +/-2 dB 90 % bound of TS 36.133)",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "pairs dirgnn_umi / dirgnn_umi_meas"
+    ],
+    "arms": [],
+    "decision": "05.12.2026 ladder"
+   },
+   "score_composition": {
+    "keys": {},
+    "adopted": "score = TL + TE + WC + PP + HOF re-established on the target; a state-2 HOF counts only through the RLF it may lead to; failed handovers count in HO and ping-pong",
+    "source": "our choice; TR 36.839 Definitions 4 and 6 count every HOF and exclude failed HOs from the time of stay",
+    "quote": "docs/standards/tr36839_def3.md",
+    "other_sides": [
+     "HOF rate of Definition 4 as a side column (hof_state2, hof_state3 in the output)"
+    ],
+    "arms": [
+     "all (columns)"
+    ],
+    "decision": "Phase 3; L56: small without fading, large with fading (R81 D arm)"
+   }
+  },
+  "draft_values": {
+   "rules": "Every numeric value of the Aravanis draft (02.12.2026) against our 8 Nov 2026 paper (submission/paper.md Table 1) and its real source.",
+   "rows": [
+    {
+     "value": "A3 on L3-filtered RSRP, k = 4, 200 ms",
+     "paper_8nov": "same",
+     "source": "TS 36.331 5.5.3.2; TR 36.839 Table 5.3.2.1",
+     "verdict": "external source"
+    },
+    {
+     "value": "CIO: 31 Q-OffsetRange values -24..+24 dB",
+     "paper_8nov": "same",
+     "source": "TS 36.331 Q-OffsetRange",
+     "verdict": "external source (our offsets use -3..+3 dB of it, data.W_MAX_DB)"
+    },
+    {
+     "value": "Qout -8 dB, Qin -6 dB, T310 1 s, HOF states 2 and 3",
+     "paper_8nov": "same",
+     "source": "TR 36.839 5.2.1.3",
+     "verdict": "external source"
+    },
+    {
+     "value": "T_early = 1 s",
+     "paper_8nov": "too-early window (1 s): 'No source (my choice)'",
+     "source": "none",
+     "verdict": "our own unsourced choice, echoed by the draft; conflicts with 17.11.2026 decision; replaced by 3 s"
+    },
+    {
+     "value": "T_PP = 1 s",
+     "paper_8nov": "ping-pong: return within 1 s",
+     "source": "TR 36.839 5.2.2 MTS 1 s",
+     "verdict": "external source"
+    },
+    {
+     "value": "graph: edge if at least one handover attempt or ping-pong at zero offsets",
+     "paper_8nov": "neighbour set: cells with a handover attempt or ping-pong at zero CIO: 'No source (my choice)'",
+     "source": "none",
+     "verdict": "our own choice, echoed by the draft; protocol, not a radio definition (data.py --graph also offers the measured neighbours)"
+    }
+   ]
+  }
+ },
+ "spec_versions": {
+  "rule": "The version of every specification the registry cites. 'read' = clauses whose text in that version is on file (record); 'not on file' = cited clauses whose text in this version was not kept: they are cited as in the earlier reading named there and are to be checked before a paper. tests/test_parameter_registry.py fails when a cited specification has no entry here. Added 08.12.2026.",
+  "TR 36.839": {
+   "version": "V11.1.0 (2012-12)",
+   "record": "docs/standards/tr36839_def3.md, tr36839_5542.md (official zip 36839-b10)",
+   "read": "5.2.1.1, 5.2.1.3 (Definitions 3-4, Table 5.2.1.3.1), 5.2.2, Table 5.2.4.1 (rows used), 5.3.2 (Table 5.3.2.1 Set 2, hotspot setup), 5.4.1, 5.4.5, Tables 5.5.1.2.1, 5.5.2.2.1, 5.5.5.2.1.2, 5.5.4.2",
+   "not on file": "Table 5.5.5.2.1.1 ('Event A3 RSRP', base channel.metric), the 1x2 antenna setting (dirgnn_fading_2rx), 5.4.4 movement (dirgnn_bounce): cited from the 05.12.2026 readings (simulator-vs-3GPP audit; hypothesis_log '05.12 öğleden sonra turu' / 'Kaynak doğrulamaları'), no verbatim record"
+  },
+  "TR 38.901": {
+   "version": "V19.5.0 (2026-09)",
+   "record": "docs/standards/tr38901_los.md (official zip 38901-j50)",
+   "read": "Table 7.4.1-1 (UMi rows), Table 7.4.2-1 (UMi LOS probability), Table 7.5-6 Part-1 (UMi and UMa SF correlation distances 10/13/37/50 m), Table 7.6.3.1-2, 7.6.3.3",
+   "not on file": "Table 7.2-1 (UMi ISD 200 m, channel.layout_scale)"
+  },
+  "TR 36.814": {
+   "version": "V9.2.0",
+   "record": "docs/standards/umi_manhattan.md (official zip 36814-920)",
+   "read": "Table B.1.2.1-1 (UMi Manhattan NLoS formula, shadowing 3 / 4 dB)",
+   "not on file": "UMa shadowing decorrelation 50 m (base channel.shadowing_dcorr_m; the TR 38.901 V19.5.0 value 50 m is on file), clustered dropping (hotspot form)"
+  },
+  "TS 36.331": {
+   "version": "V19.4.0",
+   "record": "run_register.md 'R60 notu' (7 Dec 12:50Z, official zip)",
+   "read": "p-a value list (PDSCH-ConfigDedicated), p-b, referenceSignalPower",
+   "not on file": "5.5.3.2 (L3 filter, k assumes 200 ms), TimeToTrigger ms0, Hysteresis 0.5 dB steps"
+  },
+  "TS 36.213": {
+   "version": "V19.5.0",
+   "record": "run_register.md 'R60 notu'",
+   "read": "5.2 (rho_A = delta_power-offset + P_A)",
+   "not on file": "-"
+  },
+  "TS 38.300": {
+   "version": "V19.4.0",
+   "record": "run_register.md G11",
+   "read": "15.4.2.3 (cell DTX/DRX)",
+   "not on file": "15.5.2.2.2 (observability.ping_pong_window)"
+  },
+  "TS 36.300": {
+   "version": "V19.2.0",
+   "record": "the development records S2 (official zip 36300-j20, read 08.12.2026)",
+   "read": "22.4.1.4 (handover trigger, MLB), 22.4.2.2 (too-late / too-early / wrong-cell), 22.4.2.4 (MRO O&M, maximum deviation of handover trigger)",
+   "not on file": "verbatim text of 22.4.2.2 (the record gives a summary; the definitions match mro/labels.py docstring); the 20.10.2026 failure-type decision read it without a version record"
+  },
+  "TS 36.101": {
+   "version": "not recorded",
+   "record": "-",
+   "read": "-",
+   "not on file": "Annex B.2 EPA / EVA (channel.fast_fading, Phase 3)"
+  },
+  "TS 36.133": {
+   "version": "not read",
+   "record": "-",
+   "read": "-",
+   "not on file": "cited only through TR 36.839 Table 5.2.4.1 ('ref: TS36.133 [2]'), whose text is on file"
+  },
+  "TS 36.423": {
+   "version": "V19.1.0",
+   "record": "the development records S3 (official zip 36423-j10, read 08.12.2026)",
+   "read": "8.3.8.1 (Mobility Settings Change), 9.1.2.15 (MOBILITY CHANGE REQUEST), 9.2.48 (Handover Trigger Change)",
+   "not on file": "X2AP cause 'No Radio Resources Available' (channel.admission_max_users)"
+  },
+  "TR 38.913": {
+   "version": "not recorded",
+   "record": "-",
+   "read": "-",
+   "not on file": "6.1.2 dense urban speeds (historical car share, out of scope)"
+  },
+  "ITU-R M.2135-1": {
+   "version": "12/2009",
+   "record": "docs/standards/umi_manhattan.md sections 1-2",
+   "read": "Table A1-2 (UMi rows), 1.2.2.1 (urban micro-cell scenario), Table 8-4 (urban micro-cell column)",
+   "not on file": "-"
+  },
+  "ETSI TR 101 112 (UMTS 30.03)": {
+   "version": "V3.2.0 (1998-04)",
+   "record": "docs/standards/umi_manhattan.md section 5 (official 3GPP archive 3003U-320.zip)",
+   "read": "B.1.6.4.2 (pedestrian deployment and mobility, Table 1.3.2.2.b), B.1.4.1.2, B.1.4.1.4",
+   "not on file": "-"
+  }
+ }
+}

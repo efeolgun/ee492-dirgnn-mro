@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_manhattan",
+ "mean_crossing_sinr_db": -1.0528657174919314,
+ "pairs": 125,
+ "mean_abs_db": 0.6618691736083367,
+ "quantiles_abs_db": {
+  "0.5": 0.5461995552335555,
+  "0.9": 1.356645612514466
+ },
+ "share_above_1db": 0.216,
+ "share_above_3db": 0.0,
+ "into_busier_minus_reverse_db": [
+  -0.056490780931608885,
+  -0.2051961748481796,
+  0.09221461298496181
+ ]
+}

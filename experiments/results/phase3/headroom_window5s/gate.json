@@ -1,0 +1,92 @@
+{
+ "gate_rule": "GO if the network-level 95% CI of (per-edge - common) is below 0 and the pooled relative reduction is at least 10%",
+ "main": {
+  "mean_diff": 0.005750000000000002,
+  "ci_low": -0.0018859951708994679,
+  "ci_high": 0.013385995170899471,
+  "relative_reduction": -0.024784482758620552,
+  "rate_common": 0.232,
+  "rate_per_edge": 0.23775,
+  "per_network_diff": [
+   0.007500000000000007,
+   0.0,
+   0.0,
+   0.030000000000000006,
+   0.020000000000000004,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "go": false,
+ "problem_rate_pp0.1": {
+  "mean_diff": -0.0052749999999999984,
+  "ci_low": -0.01201236551275793,
+  "ci_high": 0.0014623655127579327,
+  "relative_reduction": 0.02933815350389335,
+  "rate_common": 0.17980000000000002,
+  "rate_per_edge": 0.17452499999999999,
+  "per_network_diff": [
+   -0.023999999999999987,
+   0.0,
+   0.0,
+   -0.012750000000000001,
+   -0.01824999999999999,
+   0.0,
+   0.0,
+   0.0,
+   0.0022499999999999977,
+   0.0
+  ]
+ },
+ "problem_rate_pp2": {
+  "mean_diff": 0.018,
+  "ci_low": -0.003963283588753298,
+  "ci_high": 0.0399632835887533,
+  "relative_reduction": -0.0620689655172415,
+  "rate_common": 0.29,
+  "rate_per_edge": 0.308,
+  "per_network_diff": [
+   0.042499999999999996,
+   0.0,
+   0.0,
+   0.07749999999999999,
+   0.0625,
+   0.0,
+   0.0,
+   0.0,
+   -0.002500000000000005,
+   0.0
+  ]
+ },
+ "layout_wide_vs_network_tuned": {
+  "mean_diff": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0,
+  "relative_reduction": 0.0,
+  "rate_common": 0.232,
+  "rate_layout_wide": 0.232,
+  "per_network_diff": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "settings": {
+  "rule_weights": "score",
+  "tau": 0.01,
+  "n_min": 5,
+  "window_s": 5.0,
+  "start_hys": null,
+  "centre": null
+ }
+}

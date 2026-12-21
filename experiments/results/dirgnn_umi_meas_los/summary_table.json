@@ -1,0 +1,51 @@
+{
+ "model": "dirgnn_umi_meas_los",
+ "screen": {
+  "set2_hof_pct": 45.07,
+  "best_common_h_eff": 3.0,
+  "best_common": [
+   43.92,
+   82.5
+  ],
+  "floor_networks": 0,
+  "separable_minus_common": [
+   1.34,
+   0.64,
+   2.04
+  ],
+  "directed_gate_minus_common": [
+   0.6,
+   -0.09,
+   1.29
+  ],
+  "gate_sign": "load",
+  "fixed_h": {
+   "1": [
+    -0.86,
+    -3.67,
+    1.95
+   ],
+   "2": [
+    0.72,
+    -0.5,
+    1.94
+   ],
+   "3": [
+    0.58,
+    -0.12,
+    1.28
+   ],
+   "4": [
+    -0.22,
+    -1.15,
+    0.71
+   ]
+  },
+  "asymmetric_attempt_pairs": [
+   4,
+   690
+  ]
+ },
+ "loops": [],
+ "directed_minus_variants": {}
+}

@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_load70_hotspot",
+ "mean_crossing_sinr_db": -1.650432350668779,
+ "pairs": 230,
+ "mean_abs_db": 1.5129801873793622,
+ "quantiles_abs_db": {
+  "0.5": 0.955489896332661,
+  "0.9": 3.3299900985232918
+ },
+ "share_above_1db": 0.4782608695652174,
+ "share_above_3db": 0.13478260869565217,
+ "into_busier_minus_reverse_db": [
+  -1.043760208135681,
+  -1.3077968584030275,
+  -0.7797235578683344
+ ]
+}

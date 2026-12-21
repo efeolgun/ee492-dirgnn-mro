@@ -1,0 +1,182 @@
+{
+ "model": "dirgnn_pc",
+ "nets": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107
+ ],
+ "search_minus_common": {
+  "problems": [
+   -6.6,
+   -8.932682767299733,
+   -4.267317232700266
+  ],
+  "ping_pong": [
+   0.95,
+   0.23628928054047782,
+   1.6637107194595222
+  ],
+  "handovers": [
+   15.874999999999996,
+   11.415469683854026,
+   20.334530316145965
+  ]
+ },
+ "minus_own_front": [
+  -4.8792185118734075,
+  -8.363017212765593,
+  -1.3954198109812217
+ ],
+ "outside_front": 0,
+ "per_network": [
+  {
+   "net": 100,
+   "common_h_eff": 1,
+   "moves": 26,
+   "edges_off_common": 21,
+   "mean_abs_direction_db": 0.3076923076923077,
+   "search": {
+    "problems": 7.8,
+    "ping_pong": 2.6,
+    "handovers": 64.6
+   },
+   "common": {
+    "problems": 13.0,
+    "ping_pong": 0.0,
+    "handovers": 42.6
+   },
+   "minus_own_front": -3.2812903225806442
+  },
+  {
+   "net": 101,
+   "common_h_eff": 1,
+   "moves": 29,
+   "edges_off_common": 24,
+   "mean_abs_direction_db": 0.34615384615384615,
+   "search": {
+    "problems": 6.2,
+    "ping_pong": 1.6,
+    "handovers": 55.0
+   },
+   "common": {
+    "problems": 10.0,
+    "ping_pong": 0.0,
+    "handovers": 40.2
+   },
+   "minus_own_front": -2.580392156862744
+  },
+  {
+   "net": 102,
+   "common_h_eff": 1,
+   "moves": 21,
+   "edges_off_common": 17,
+   "mean_abs_direction_db": 0.24358974358974358,
+   "search": {
+    "problems": 5.2,
+    "ping_pong": 0.0,
+    "handovers": 56.0
+   },
+   "common": {
+    "problems": 9.8,
+    "ping_pong": 0.0,
+    "handovers": 46.2
+   },
+   "minus_own_front": -2.9666666666666677
+  },
+  {
+   "net": 103,
+   "common_h_eff": 1,
+   "moves": 29,
+   "edges_off_common": 22,
+   "mean_abs_direction_db": 0.32051282051282054,
+   "search": {
+    "problems": 11.4,
+    "ping_pong": 0.6,
+    "handovers": 54.0
+   },
+   "common": {
+    "problems": 19.2,
+    "ping_pong": 0.0,
+    "handovers": 39.8
+   },
+   "minus_own_front": -7.4
+  },
+  {
+   "net": 104,
+   "common_h_eff": 1,
+   "moves": 20,
+   "edges_off_common": 19,
+   "mean_abs_direction_db": 0.23076923076923078,
+   "search": {
+    "problems": 5.0,
+    "ping_pong": 0.4,
+    "handovers": 70.6
+   },
+   "common": {
+    "problems": 13.6,
+    "ping_pong": 0.0,
+    "handovers": 55.6
+   },
+   "minus_own_front": -5.208695652173914
+  },
+  {
+   "net": 105,
+   "common_h_eff": 1,
+   "moves": 34,
+   "edges_off_common": 28,
+   "mean_abs_direction_db": 0.38461538461538464,
+   "search": {
+    "problems": 24.8,
+    "ping_pong": 1.4,
+    "handovers": 66.8
+   },
+   "common": {
+    "problems": 37.0,
+    "ping_pong": 0.0,
+    "handovers": 41.2
+   },
+   "minus_own_front": -13.900000000000002
+  },
+  {
+   "net": 106,
+   "common_h_eff": 1,
+   "moves": 18,
+   "edges_off_common": 16,
+   "mean_abs_direction_db": 0.20512820512820512,
+   "search": {
+    "problems": 12.0,
+    "ping_pong": 0.6,
+    "handovers": 54.0
+   },
+   "common": {
+    "problems": 17.8,
+    "ping_pong": 0.0,
+    "handovers": 43.0
+   },
+   "minus_own_front": -3.2285714285714278
+  },
+  {
+   "net": 107,
+   "common_h_eff": 1,
+   "moves": 22,
+   "edges_off_common": 18,
+   "mean_abs_direction_db": 0.28205128205128205,
+   "search": {
+    "problems": 10.6,
+    "ping_pong": 0.4,
+    "handovers": 64.4
+   },
+   "common": {
+    "problems": 15.4,
+    "ping_pong": 0.0,
+    "handovers": 49.8
+   },
+   "minus_own_front": -0.46813186813186647
+  }
+ ]
+}

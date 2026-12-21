@@ -1,0 +1,13 @@
+group,label,networks,mean,ci_low,ci_high,source_tag
+PC probe,"pair",100-109,-4.81,-5.52,-4.11,[L2]
+PC probe,"pair",110-129,-4.93,-6.13,-3.72,[L2]
+PC probe,"pair, fresh traffic",110-129,-4.78,-5.92,-3.63,[R93]
+PC probe,"pair, +70 % load",100-109,-4.53,-5.40,-3.66,"[L5] [../final_docs/work/FACTS.md ""pc_load70 (PC + 70 % load): pair front -4.53 [-5.40, -3.66]""]"
+PC probe,"window fading",100-109,-4.29,-5.66,-2.93,[L69]
+PC probe,"window fading",110-129,-4.25,-5.73,-2.76,[L69]
+PC probe,"backoff3, crossing SINR",,-4.27,-5.26,-3.29,[L3]
+PC probe,"backoff3, draft features",,-0.68,-1.31,-0.05,"[the development records:3 ""front -0.68 [-1.31, -0.05]""]"
+PC probe,"undirected GNN, pair",110-129,-3.60,-4.87,-2.33,"[../final_docs/work/FACTS.md ""110-129 pair -3.60 / -4.36""] [the development records ""undirected -3.60 [-4.87, -2.33]""]"
+PC probe,"MLP, pair",110-129,-4.36,-5.48,-3.25,"[../final_docs/work/FACTS.md ""110-129 pair -3.60 / -4.36""] [the development records ""MLP (no_mp) -4.36 [-5.48, -3.25]""]"
+umi_meas (in-standard),"Dir-GNN pair",,+0.06,-0.36,+0.48,"[the development records ""directed pair +0.06 [-0.36, +0.48]""]"
+umi_meas (in-standard),"oracle per-edge search",,+0.99,+0.21,+1.77,[L10]

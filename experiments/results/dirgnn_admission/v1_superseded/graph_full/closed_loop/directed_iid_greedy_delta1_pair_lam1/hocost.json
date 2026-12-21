@@ -1,0 +1,146 @@
+[
+ {
+  "rival": "common",
+  "w": 0.0,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 3.7199999999999998,
+  "rival_per_run": 3.2599999999999993,
+  "dirgnn_minus_rival": [
+   0.45999999999999996,
+   0.0826985205435844,
+   0.8373014794564155
+  ]
+ },
+ {
+  "rival": "common",
+  "w": 0.005,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 3.9232500000000003,
+  "rival_per_run": 3.5125,
+  "dirgnn_minus_rival": [
+   0.41075,
+   0.03980336969578768,
+   0.7816966303042123
+  ]
+ },
+ {
+  "rival": "common",
+  "w": 0.01,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 4.1265,
+  "rival_per_run": 3.7650000000000006,
+  "dirgnn_minus_rival": [
+   0.36149999999999993,
+   -0.004205118553459786,
+   0.7272051185534596
+  ]
+ },
+ {
+  "rival": "common",
+  "w": 0.02,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 4.5329999999999995,
+  "rival_per_run": 4.27,
+  "dirgnn_minus_rival": [
+   0.2629999999999999,
+   -0.09574698792435882,
+   0.6217469879243587
+  ]
+ },
+ {
+  "rival": "common",
+  "w": 0.05,
+  "tuned_offset_db": 1,
+  "dirgnn_per_run": 5.7524999999999995,
+  "rival_per_run": 5.420000000000001,
+  "dirgnn_minus_rival": [
+   0.3325,
+   0.04574571092135349,
+   0.6192542890786465
+  ]
+ },
+ {
+  "rival": "common",
+  "w": 0.1,
+  "tuned_offset_db": 1,
+  "dirgnn_per_run": 7.785000000000001,
+  "rival_per_run": 7.340000000000001,
+  "dirgnn_minus_rival": [
+   0.4450000000000001,
+   0.11089631247171194,
+   0.7791036875282883
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.0,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 3.7199999999999998,
+  "rival_per_run": 3.2599999999999993,
+  "dirgnn_minus_rival": [
+   0.45999999999999996,
+   0.0826985205435844,
+   0.8373014794564155
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.005,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 3.9232500000000003,
+  "rival_per_run": 3.5125,
+  "dirgnn_minus_rival": [
+   0.41075,
+   0.03980336969578768,
+   0.7816966303042123
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.01,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 4.1265,
+  "rival_per_run": 3.7650000000000006,
+  "dirgnn_minus_rival": [
+   0.36149999999999993,
+   -0.004205118553459786,
+   0.7272051185534596
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.02,
+  "tuned_offset_db": 2,
+  "dirgnn_per_run": 4.5329999999999995,
+  "rival_per_run": 4.27,
+  "dirgnn_minus_rival": [
+   0.2629999999999999,
+   -0.09574698792435882,
+   0.6217469879243587
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.05,
+  "tuned_offset_db": 1,
+  "dirgnn_per_run": 5.7524999999999995,
+  "rival_per_run": 5.420000000000001,
+  "dirgnn_minus_rival": [
+   0.3325,
+   0.04574571092135349,
+   0.6192542890786465
+  ]
+ },
+ {
+  "rival": "common_graph",
+  "w": 0.1,
+  "tuned_offset_db": 1,
+  "dirgnn_per_run": 7.785000000000001,
+  "rival_per_run": 7.340000000000001,
+  "dirgnn_minus_rival": [
+   0.4450000000000001,
+   0.11089631247171194,
+   0.7791036875282883
+  ]
+ }
+]

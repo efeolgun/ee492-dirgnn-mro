@@ -1,0 +1,346 @@
+{
+ "model": "dirgnn_het16",
+ "setting": "zero offsets, Hys 3 dB, TTT 0, test traffic",
+ "weak_share_mean_over_nets": {
+  "handovers": 0.14197126477765348,
+  "too_late": 0.28862770683422856,
+  "too_early": null,
+  "wrong_cell": null,
+  "ping_pong": null
+ },
+ "user_steps_served_by_weak_share_mean": 0.046239166666666665,
+ "mean_load_weak": null,
+ "mean_load_other": null,
+ "per_network": {
+  "100": {
+   "weak_cells": [
+    2,
+    6,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 5.9,
+    "other_edges_per_run": 26.3,
+    "weak_share": 0.18322981366459629
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.7,
+    "other_edges_per_run": 2.9,
+    "weak_share": 0.19444444444444445
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.082725
+  },
+  "101": {
+   "weak_cells": [
+    10,
+    11,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 3.7,
+    "other_edges_per_run": 29.3,
+    "weak_share": 0.11212121212121212
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.3333333333333333
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.025208333333333333
+  },
+  "102": {
+   "weak_cells": [
+    2,
+    5,
+    9
+   ],
+   "handovers": {
+    "weak_edges_per_run": 7.0,
+    "other_edges_per_run": 28.9,
+    "weak_share": 0.19498607242339833
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.3,
+    "other_edges_per_run": 0.8,
+    "weak_share": 0.2727272727272727
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.06619166666666666
+  },
+  "103": {
+   "weak_cells": [
+    1,
+    2,
+    10
+   ],
+   "handovers": {
+    "weak_edges_per_run": 4.0,
+    "other_edges_per_run": 39.2,
+    "weak_share": 0.09259259259259259
+   },
+   "too_late": {
+    "weak_edges_per_run": 1.7,
+    "other_edges_per_run": 0.9,
+    "weak_share": 0.6538461538461539
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.05524166666666667
+  },
+  "104": {
+   "weak_cells": [
+    2,
+    3,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 5.4,
+    "other_edges_per_run": 30.3,
+    "weak_share": 0.15126050420168066
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.5,
+    "weak_share": 0.16666666666666666
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.024483333333333333
+  },
+  "105": {
+   "weak_cells": [
+    1,
+    2,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 3.5,
+    "other_edges_per_run": 37.8,
+    "weak_share": 0.0847457627118644
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.3,
+    "other_edges_per_run": 1.3,
+    "weak_share": 0.1875
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.026316666666666665
+  },
+  "106": {
+   "weak_cells": [
+    4,
+    6,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 5.4,
+    "other_edges_per_run": 31.4,
+    "weak_share": 0.14673913043478262
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.4,
+    "other_edges_per_run": 1.9,
+    "weak_share": 0.17391304347826086
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.034708333333333334
+  },
+  "107": {
+   "weak_cells": [
+    5,
+    6,
+    10
+   ],
+   "handovers": {
+    "weak_edges_per_run": 4.2,
+    "other_edges_per_run": 32.2,
+    "weak_share": 0.11538461538461539
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.3,
+    "weak_share": 0.25
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.01995
+  },
+  "108": {
+   "weak_cells": [
+    10,
+    11,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 4.2,
+    "other_edges_per_run": 26.2,
+    "weak_share": 0.13815789473684212
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.4,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.5
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.04944166666666667
+  },
+  "109": {
+   "weak_cells": [
+    0,
+    1,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 8.1,
+    "other_edges_per_run": 32.3,
+    "weak_share": 0.2004950495049505
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.2,
+    "other_edges_per_run": 1.1,
+    "weak_share": 0.15384615384615385
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.078125
+  }
+ }
+}

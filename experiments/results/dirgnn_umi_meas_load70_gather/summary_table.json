@@ -1,0 +1,1075 @@
+{
+ "model": "dirgnn_umi_meas_load70_gather",
+ "screen": {
+  "set2_hof_pct": 12.1,
+  "best_common_h_eff": 2.0,
+  "best_common": [
+   5.11,
+   177.5
+  ],
+  "floor_networks": 0,
+  "separable_minus_common": [
+   0.98,
+   0.42,
+   1.54
+  ],
+  "directed_gate_minus_common": [
+   0.2,
+   -0.25,
+   0.65
+  ],
+  "gate_sign": "load",
+  "fixed_h": {
+   "1": [
+    1.52,
+    0.19,
+    2.85
+   ],
+   "2": [
+    0.2,
+    -0.25,
+    0.65
+   ],
+   "3": [
+    -0.1,
+    -0.25,
+    0.05
+   ],
+   "4": [
+    0.52,
+    -0.57,
+    1.61
+   ]
+  },
+  "asymmetric_attempt_pairs": [
+   6,
+   712
+  ]
+ },
+ "loops": [
+  {
+   "features": "rsrq",
+   "run": "directed_iid_eq8_eta100_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.9,
+     153.29
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -0.85,
+     -1.769,
+     0.069
+    ],
+    "handovers": [
+     16.66,
+     5.958,
+     27.362
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.79,
+     0.002,
+     1.578
+    ],
+    "handovers": [
+     -24.25,
+     -35.823,
+     -12.677
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.79,
+     0.002,
+     1.578
+    ],
+    "handovers": [
+     -24.25,
+     -35.823,
+     -12.677
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     0.39,
+     -0.421,
+     1.201
+    ],
+    "handovers": [
+     -18.19,
+     -28.144,
+     -8.236
+    ]
+   },
+   "minus_own_front": [
+    0.18,
+    -0.205,
+    0.565
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "directed_iid_greedy_delta1_backoff3_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.25,
+     158.93
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.5,
+     -2.288,
+     -0.712
+    ],
+    "handovers": [
+     22.3,
+     18.165,
+     26.435
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.14,
+     -0.629,
+     0.909
+    ],
+    "handovers": [
+     -18.61,
+     -23.214,
+     -14.006
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.14,
+     -0.629,
+     0.909
+    ],
+    "handovers": [
+     -18.61,
+     -23.214,
+     -14.006
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.26,
+     -0.945,
+     0.425
+    ],
+    "handovers": [
+     -12.55,
+     -20.073,
+     -5.027
+    ]
+   },
+   "minus_own_front": [
+    0.034,
+    -0.467,
+    0.534
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "directed_iid_greedy_delta1_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.44,
+     160.74
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.31,
+     -2.244,
+     -0.376
+    ],
+    "handovers": [
+     24.11,
+     18.649,
+     29.571
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.33,
+     -0.391,
+     1.051
+    ],
+    "handovers": [
+     -16.8,
+     -22.703,
+     -10.897
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.33,
+     -0.391,
+     1.051
+    ],
+    "handovers": [
+     -16.8,
+     -22.703,
+     -10.897
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.07,
+     -0.855,
+     0.715
+    ],
+    "handovers": [
+     -10.74,
+     -18.372,
+     -3.108
+    ]
+   },
+   "minus_own_front": [
+    0.22,
+    -0.311,
+    0.75
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "directed_iid_greedy_delta1_pair_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.47,
+     153.49
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.28,
+     -1.979,
+     -0.581
+    ],
+    "handovers": [
+     16.86,
+     13.579,
+     20.141
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.36,
+     -0.215,
+     0.935
+    ],
+    "handovers": [
+     -24.05,
+     -27.182,
+     -20.918
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.36,
+     -0.215,
+     0.935
+    ],
+    "handovers": [
+     -24.05,
+     -27.182,
+     -20.918
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.04,
+     -0.577,
+     0.497
+    ],
+    "handovers": [
+     -17.99,
+     -24.372,
+     -11.608
+    ]
+   },
+   "minus_own_front": [
+    0.203,
+    -0.213,
+    0.618
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "no_mp_iid_greedy_delta1_backoff3_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     4.69,
+     161.97
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -2.06,
+     -2.633,
+     -1.487
+    ],
+    "handovers": [
+     25.34,
+     22.145,
+     28.535
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     -0.42,
+     -0.893,
+     0.053
+    ],
+    "handovers": [
+     -15.57,
+     -18.549,
+     -12.591
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     -0.42,
+     -0.893,
+     0.053
+    ],
+    "handovers": [
+     -15.57,
+     -18.549,
+     -12.591
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.82,
+     -1.343,
+     -0.297
+    ],
+    "handovers": [
+     -9.51,
+     -14.494,
+     -4.526
+    ]
+   },
+   "minus_own_front": [
+    -0.421,
+    -0.731,
+    -0.11
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "no_mp_iid_greedy_delta1_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     4.78,
+     166.08
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.97,
+     -2.591,
+     -1.349
+    ],
+    "handovers": [
+     29.45,
+     24.51,
+     34.39
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     -0.33,
+     -0.79,
+     0.13
+    ],
+    "handovers": [
+     -11.46,
+     -15.632,
+     -7.288
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     -0.33,
+     -0.79,
+     0.13
+    ],
+    "handovers": [
+     -11.46,
+     -15.632,
+     -7.288
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.73,
+     -1.292,
+     -0.168
+    ],
+    "handovers": [
+     -5.4,
+     -9.678,
+     -1.122
+    ]
+   },
+   "minus_own_front": [
+    -0.321,
+    -0.667,
+    0.026
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "no_mp_iid_greedy_delta1_pair_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.25,
+     154.68
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.5,
+     -1.949,
+     -1.051
+    ],
+    "handovers": [
+     18.05,
+     14.582,
+     21.518
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.14,
+     -0.472,
+     0.752
+    ],
+    "handovers": [
+     -22.86,
+     -25.184,
+     -20.536
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.14,
+     -0.472,
+     0.752
+    ],
+    "handovers": [
+     -22.86,
+     -25.184,
+     -20.536
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.26,
+     -0.869,
+     0.349
+    ],
+    "handovers": [
+     -16.8,
+     -20.937,
+     -12.663
+    ]
+   },
+   "minus_own_front": [
+    0.01,
+    -0.42,
+    0.441
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "undirected_iid_greedy_delta1_backoff3_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     4.98,
+     162.21
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.77,
+     -2.458,
+     -1.082
+    ],
+    "handovers": [
+     25.58,
+     21.816,
+     29.344
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     -0.13,
+     -0.73,
+     0.47
+    ],
+    "handovers": [
+     -15.33,
+     -18.842,
+     -11.818
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     -0.13,
+     -0.73,
+     0.47
+    ],
+    "handovers": [
+     -15.33,
+     -18.842,
+     -11.818
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.53,
+     -1.2,
+     0.14
+    ],
+    "handovers": [
+     -9.27,
+     -15.505,
+     -3.035
+    ]
+   },
+   "minus_own_front": [
+    -0.108,
+    -0.498,
+    0.282
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "undirected_iid_greedy_delta1_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.0,
+     162.34
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.75,
+     -2.493,
+     -1.007
+    ],
+    "handovers": [
+     25.71,
+     21.166,
+     30.254
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     -0.11,
+     -0.569,
+     0.349
+    ],
+    "handovers": [
+     -15.2,
+     -19.09,
+     -11.31
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     -0.11,
+     -0.569,
+     0.349
+    ],
+    "handovers": [
+     -15.2,
+     -19.09,
+     -11.31
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.51,
+     -1.085,
+     0.065
+    ],
+    "handovers": [
+     -9.14,
+     -15.141,
+     -3.139
+    ]
+   },
+   "minus_own_front": [
+    -0.096,
+    -0.463,
+    0.271
+   ],
+   "outside_front": 0
+  },
+  {
+   "features": "rsrq",
+   "run": "undirected_iid_greedy_delta1_pair_lam1",
+   "per_run": {
+    "common": [
+     5.11,
+     177.54
+    ],
+    "common_fine": [
+     5.11,
+     177.54
+    ],
+    "common_graph": [
+     5.11,
+     177.54
+    ],
+    "dirgnn": [
+     5.32,
+     154.23
+    ],
+    "random": [
+     21.46,
+     164.93
+    ],
+    "rule": [
+     6.75,
+     136.63
+    ],
+    "rule_eb": [
+     5.51,
+     171.48
+    ],
+    "zero": [
+     6.75,
+     136.63
+    ]
+   },
+   "dirgnn_minus_zero": {
+    "problems": [
+     -1.43,
+     -1.972,
+     -0.888
+    ],
+    "handovers": [
+     17.6,
+     13.825,
+     21.375
+    ]
+   },
+   "dirgnn_minus_common": {
+    "problems": [
+     0.21,
+     -0.459,
+     0.879
+    ],
+    "handovers": [
+     -23.31,
+     -27.161,
+     -19.459
+    ]
+   },
+   "dirgnn_minus_common_fine": {
+    "problems": [
+     0.21,
+     -0.459,
+     0.879
+    ],
+    "handovers": [
+     -23.31,
+     -27.161,
+     -19.459
+    ]
+   },
+   "dirgnn_minus_rule_eb": {
+    "problems": [
+     -0.19,
+     -0.964,
+     0.584
+    ],
+    "handovers": [
+     -17.25,
+     -23.532,
+     -10.968
+    ]
+   },
+   "minus_own_front": [
+    0.006,
+    -0.414,
+    0.426
+   ],
+   "outside_front": 0
+  }
+ ],
+ "directed_minus_variants": {
+  "rsrq: directed_iid_greedy_delta1_backoff3_lam1 - undirected": {
+   "problems": [
+    0.27,
+    -0.154,
+    0.694
+   ],
+   "handovers": [
+    -3.28,
+    -8.159,
+    1.599
+   ],
+   "own_front_distance": [
+    0.142,
+    -0.228,
+    0.511
+   ]
+  },
+  "rsrq: directed_iid_greedy_delta1_backoff3_lam1 - no_mp": {
+   "problems": [
+    0.56,
+    0.055,
+    1.065
+   ],
+   "handovers": [
+    -3.04,
+    -6.629,
+    0.549
+   ],
+   "own_front_distance": [
+    0.454,
+    0.008,
+    0.901
+   ]
+  },
+  "rsrq: directed_iid_greedy_delta1_lam1 - undirected": {
+   "problems": [
+    0.44,
+    0.031,
+    0.849
+   ],
+   "handovers": [
+    -1.6,
+    -7.852,
+    4.652
+   ],
+   "own_front_distance": [
+    0.316,
+    0.013,
+    0.619
+   ]
+  },
+  "rsrq: directed_iid_greedy_delta1_lam1 - no_mp": {
+   "problems": [
+    0.66,
+    0.044,
+    1.276
+   ],
+   "handovers": [
+    -5.34,
+    -9.658,
+    -1.022
+   ],
+   "own_front_distance": [
+    0.541,
+    -0.011,
+    1.092
+   ]
+  },
+  "rsrq: directed_iid_greedy_delta1_pair_lam1 - undirected": {
+   "problems": [
+    0.15,
+    -0.215,
+    0.515
+   ],
+   "handovers": [
+    -0.74,
+    -3.063,
+    1.583
+   ],
+   "own_front_distance": [
+    0.197,
+    -0.186,
+    0.58
+   ]
+  },
+  "rsrq: directed_iid_greedy_delta1_pair_lam1 - no_mp": {
+   "problems": [
+    0.22,
+    -0.066,
+    0.506
+   ],
+   "handovers": [
+    -1.19,
+    -4.517,
+    2.137
+   ],
+   "own_front_distance": [
+    0.193,
+    -0.152,
+    0.537
+   ]
+  }
+ }
+}

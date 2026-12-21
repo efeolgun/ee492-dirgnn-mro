@@ -1,0 +1,17 @@
+{
+ "model": "dirgnn_umi_meas_load70_disperse",
+ "mean_crossing_sinr_db": -1.7891688148929195,
+ "pairs": 244,
+ "mean_abs_db": 1.3980164474259813,
+ "quantiles_abs_db": {
+  "0.5": 0.8442845678306113,
+  "0.9": 3.644529045298812
+ },
+ "share_above_1db": 0.4180327868852459,
+ "share_above_3db": 0.13524590163934427,
+ "into_busier_minus_reverse_db": [
+  -0.9266081519863227,
+  -1.1668419343633758,
+  -0.6863743696092697
+ ]
+}

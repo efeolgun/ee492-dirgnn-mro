@@ -1,0 +1,366 @@
+{
+ "model": "dirgnn_umi_meas_load70_het16",
+ "setting": "zero offsets, Hys 3 dB, TTT 0, test traffic",
+ "weak_share_mean_over_nets": {
+  "handovers": 0.11871798459479033,
+  "too_late": 0.13851115431410302,
+  "too_early": 0.12,
+  "wrong_cell": 0.18190476190476187,
+  "ping_pong": 0.2222222222222222
+ },
+ "user_steps_served_by_weak_share_mean": 0.04315583333333333,
+ "mean_load_weak": 0.26495970058797697,
+ "mean_load_other": 0.8306000297789222,
+ "per_network": {
+  "100": {
+   "weak_cells": [
+    2,
+    6,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 18.7,
+    "other_edges_per_run": 123.3,
+    "weak_share": 0.1316901408450704
+   },
+   "too_late": {
+    "weak_edges_per_run": 1.1,
+    "other_edges_per_run": 6.3,
+    "weak_share": 0.14864864864864866
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.2,
+    "other_edges_per_run": 0.5,
+    "weak_share": 0.2857142857142857
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.0
+   },
+   "user_steps_served_by_weak_share": 0.08015,
+   "mean_load_weak": 0.3907458156455427,
+   "mean_load_other": 0.826250704757667
+  },
+  "101": {
+   "weak_cells": [
+    10,
+    11,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 13.0,
+    "other_edges_per_run": 114.1,
+    "weak_share": 0.1022816679779701
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.5,
+    "other_edges_per_run": 4.8,
+    "weak_share": 0.09433962264150944
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.0
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.0,
+    "weak_share": null
+   },
+   "user_steps_served_by_weak_share": 0.029575,
+   "mean_load_weak": 0.19595300845061336,
+   "mean_load_other": 0.8645309188410473
+  },
+  "102": {
+   "weak_cells": [
+    2,
+    5,
+    9
+   ],
+   "handovers": {
+    "weak_edges_per_run": 17.4,
+    "other_edges_per_run": 107.3,
+    "weak_share": 0.13953488372093023
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.3,
+    "other_edges_per_run": 3.5,
+    "weak_share": 0.07894736842105263
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.3,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.5,
+    "weak_share": 0.0
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.3333333333333333
+   },
+   "user_steps_served_by_weak_share": 0.04535,
+   "mean_load_weak": 0.29576412503271293,
+   "mean_load_other": 0.8139009427122685
+  },
+  "103": {
+   "weak_cells": [
+    1,
+    2,
+    10
+   ],
+   "handovers": {
+    "weak_edges_per_run": 17.8,
+    "other_edges_per_run": 126.1,
+    "weak_share": 0.12369701181375956
+   },
+   "too_late": {
+    "weak_edges_per_run": 1.7,
+    "other_edges_per_run": 8.0,
+    "weak_share": 0.17525773195876287
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.2
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.3,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.75
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.3333333333333333
+   },
+   "user_steps_served_by_weak_share": 0.04815833333333333,
+   "mean_load_weak": 0.2992064150469454,
+   "mean_load_other": 0.8393090303123936
+  },
+  "104": {
+   "weak_cells": [
+    2,
+    3,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 17.5,
+    "other_edges_per_run": 118.3,
+    "weak_share": 0.12886597938144329
+   },
+   "too_late": {
+    "weak_edges_per_run": 1.1,
+    "other_edges_per_run": 4.1,
+    "weak_share": 0.21153846153846154
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.0
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.3333333333333333
+   },
+   "user_steps_served_by_weak_share": 0.028883333333333334,
+   "mean_load_weak": 0.23032406691219579,
+   "mean_load_other": 0.8463761980406617
+  },
+  "105": {
+   "weak_cells": [
+    1,
+    2,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 12.4,
+    "other_edges_per_run": 137.9,
+    "weak_share": 0.0825016633399867
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.8,
+    "other_edges_per_run": 6.5,
+    "weak_share": 0.1095890410958904
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.2
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.0
+   },
+   "user_steps_served_by_weak_share": 0.0369,
+   "mean_load_weak": 0.21899497198092024,
+   "mean_load_other": 0.8127238941373758
+  },
+  "106": {
+   "weak_cells": [
+    4,
+    6,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 10.7,
+    "other_edges_per_run": 111.7,
+    "weak_share": 0.08741830065359477
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.6,
+    "other_edges_per_run": 4.5,
+    "weak_share": 0.11764705882352941
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.3,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.2,
+    "other_edges_per_run": 0.4,
+    "weak_share": 0.3333333333333333
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.0
+   },
+   "user_steps_served_by_weak_share": 0.027491666666666668,
+   "mean_load_weak": 0.1786776934098826,
+   "mean_load_other": 0.8430624851829644
+  },
+  "107": {
+   "weak_cells": [
+    5,
+    6,
+    10
+   ],
+   "handovers": {
+    "weak_edges_per_run": 11.9,
+    "other_edges_per_run": 123.6,
+    "weak_share": 0.08782287822878229
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.3,
+    "other_edges_per_run": 5.2,
+    "weak_share": 0.05454545454545454
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.3,
+    "weak_share": 0.25
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.5,
+    "weak_share": 0.0
+   },
+   "user_steps_served_by_weak_share": 0.019575,
+   "mean_load_weak": 0.1464123966406754,
+   "mean_load_other": 0.8335735555263627
+  },
+  "108": {
+   "weak_cells": [
+    10,
+    11,
+    12
+   ],
+   "handovers": {
+    "weak_edges_per_run": 16.9,
+    "other_edges_per_run": 111.7,
+    "weak_share": 0.13141524105754276
+   },
+   "too_late": {
+    "weak_edges_per_run": 0.7,
+    "other_edges_per_run": 3.9,
+    "weak_share": 0.15217391304347827
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.0,
+    "weak_share": 1.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.6,
+    "weak_share": 0.0
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.2,
+    "weak_share": 0.0
+   },
+   "user_steps_served_by_weak_share": 0.049416666666666664,
+   "mean_load_weak": 0.28943085807701835,
+   "mean_load_other": 0.8169251851712611
+  },
+  "109": {
+   "weak_cells": [
+    0,
+    1,
+    7
+   ],
+   "handovers": {
+    "weak_edges_per_run": 24.4,
+    "other_edges_per_run": 117.5,
+    "weak_share": 0.1719520789288231
+   },
+   "too_late": {
+    "weak_edges_per_run": 1.6,
+    "other_edges_per_run": 5.0,
+    "weak_share": 0.24242424242424243
+   },
+   "too_early": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.1,
+    "weak_share": 0.0
+   },
+   "wrong_cell": {
+    "weak_edges_per_run": 0.0,
+    "other_edges_per_run": 0.8,
+    "weak_share": 0.0
+   },
+   "ping_pong": {
+    "weak_edges_per_run": 0.1,
+    "other_edges_per_run": 0.0,
+    "weak_share": 1.0
+   },
+   "user_steps_served_by_weak_share": 0.06605833333333333,
+   "mean_load_weak": 0.40408765468326263,
+   "mean_load_other": 0.8093473831072193
+  }
+ }
+}

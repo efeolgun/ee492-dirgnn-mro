@@ -1,0 +1,51 @@
+{
+ "model": "dirgnn_umi_meas_speeds",
+ "screen": {
+  "set2_hof_pct": 23.47,
+  "best_common_h_eff": 2.0,
+  "best_common": [
+   9.43,
+   169.2
+  ],
+  "floor_networks": 0,
+  "separable_minus_common": [
+   1.94,
+   1.28,
+   2.6
+  ],
+  "directed_gate_minus_common": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gate_sign": "load",
+  "fixed_h": {
+   "1": [
+    1.44,
+    -0.67,
+    3.55
+   ],
+   "2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "asymmetric_attempt_pairs": [
+   9,
+   714
+  ]
+ },
+ "loops": [],
+ "directed_minus_variants": {}
+}

@@ -1,0 +1,12 @@
+{
+ "identity_check": "passed (fresh cache)",
+ "cache": "experiments/results/dirgnn_pc/cache/r86_full_rsrq_nets110-129_directed_iid_greedy_delta1_pair_lam1",
+ "rows": 800,
+ "offsets_beyond_loop_range": {
+  "full": 0,
+  "sym_lo": 0,
+  "sym_hi": 0,
+  "anti": 26
+ },
+ "pairs_with_half_dB_level_in_anti": 772
+}

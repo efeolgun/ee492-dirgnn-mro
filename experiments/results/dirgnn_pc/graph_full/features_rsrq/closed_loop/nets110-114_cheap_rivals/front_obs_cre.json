@@ -1,0 +1,249 @@
+{
+ "run": "nets110-114_cheap_rivals",
+ "method": "obs_cre",
+ "nets": [
+  110,
+  111,
+  112,
+  113,
+  114
+ ],
+ "run_problems_per_run": 26.52,
+ "run_handovers_per_run": 21.660000000000004,
+ "minus_own_front_at_same_handovers": [
+  -1.644930657930658,
+  -2.5487760882834953,
+  -0.7410852275778205
+ ],
+ "minus_own_front_per_net": [
+  -1.6181818181818137,
+  -1.6000000000000014,
+  -1.2270270270270274,
+  -2.844444444444445,
+  -0.9350000000000023
+ ],
+ "outside_front": 0,
+ "front": [
+  {
+   "hys_eff_db": 0.0,
+   "problems_per_run": 27.120000000000005,
+   "obs_cre_minus_flat_problems": [
+    -0.6000000000000014,
+    -2.7013421539577998,
+    1.501342153957797
+   ],
+   "handovers_per_run": 97.08,
+   "obs_cre_minus_flat_handovers": [
+    -75.42,
+    -94.43720069175272,
+    -56.40279930824728
+   ],
+   "flat_dominates": false,
+   "run_dominates": true
+  },
+  {
+   "hys_eff_db": 0.5,
+   "problems_per_run": 19.82,
+   "obs_cre_minus_flat_problems": [
+    6.7,
+    5.600059259778057,
+    7.799940740221944
+   ],
+   "handovers_per_run": 63.70000000000001,
+   "obs_cre_minus_flat_handovers": [
+    -42.040000000000006,
+    -55.27240902487526,
+    -28.807590975124754
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 1.0,
+   "problems_per_run": 22.2,
+   "obs_cre_minus_flat_problems": [
+    4.319999999999999,
+    2.548137673971252,
+    6.091862326028747
+   ],
+   "handovers_per_run": 45.660000000000004,
+   "obs_cre_minus_flat_handovers": [
+    -24.0,
+    -31.332004076376386,
+    -16.667995923623614
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 1.5,
+   "problems_per_run": 25.639999999999997,
+   "obs_cre_minus_flat_problems": [
+    0.8799999999999997,
+    -0.31851208020611743,
+    2.0785120802061168
+   ],
+   "handovers_per_run": 34.58,
+   "obs_cre_minus_flat_handovers": [
+    -12.920000000000002,
+    -18.004249873324483,
+    -7.835750126675521
+   ],
+   "flat_dominates": false,
+   "run_dominates": true
+  },
+  {
+   "hys_eff_db": 2.0,
+   "problems_per_run": 26.860000000000003,
+   "obs_cre_minus_flat_problems": [
+    -0.3400000000000013,
+    -1.5197183501158231,
+    0.8397183501158204
+   ],
+   "handovers_per_run": 27.860000000000003,
+   "obs_cre_minus_flat_handovers": [
+    -6.2,
+    -9.180808770786882,
+    -3.2191912292131177
+   ],
+   "flat_dominates": false,
+   "run_dominates": true
+  },
+  {
+   "hys_eff_db": 2.5,
+   "problems_per_run": 27.639999999999997,
+   "obs_cre_minus_flat_problems": [
+    -1.1200000000000003,
+    -2.3750467618379805,
+    0.1350467618379796
+   ],
+   "handovers_per_run": 23.96,
+   "obs_cre_minus_flat_handovers": [
+    -2.3000000000000007,
+    -4.679924234088135,
+    0.07992423408813432
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 3.0,
+   "problems_per_run": 28.360000000000003,
+   "obs_cre_minus_flat_problems": [
+    -1.8400000000000005,
+    -3.424023644267975,
+    -0.2559763557320258
+   ],
+   "handovers_per_run": 21.160000000000004,
+   "obs_cre_minus_flat_handovers": [
+    0.5000000000000007,
+    -1.0946905906789537,
+    2.094690590678955
+   ],
+   "flat_dominates": false,
+   "run_dominates": true
+  },
+  {
+   "hys_eff_db": 3.5,
+   "problems_per_run": 29.24,
+   "obs_cre_minus_flat_problems": [
+    -2.72,
+    -3.8001458449672416,
+    -1.6398541550327586
+   ],
+   "handovers_per_run": 18.860000000000003,
+   "obs_cre_minus_flat_handovers": [
+    2.8000000000000003,
+    1.8383653916377605,
+    3.76163460836224
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 4.0,
+   "problems_per_run": 30.4,
+   "obs_cre_minus_flat_problems": [
+    -3.88,
+    -5.015787771724981,
+    -2.7442122282750185
+   ],
+   "handovers_per_run": 16.279999999999998,
+   "obs_cre_minus_flat_handovers": [
+    5.38,
+    4.0708577073518715,
+    6.689142292648128
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 4.5,
+   "problems_per_run": 31.639999999999997,
+   "obs_cre_minus_flat_problems": [
+    -5.120000000000001,
+    -6.252390253578685,
+    -3.9876097464213167
+   ],
+   "handovers_per_run": 13.74,
+   "obs_cre_minus_flat_handovers": [
+    7.919999999999999,
+    5.633546458289607,
+    10.206453541710392
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 5.0,
+   "problems_per_run": 33.040000000000006,
+   "obs_cre_minus_flat_problems": [
+    -6.519999999999999,
+    -7.931125748613493,
+    -5.108874251386505
+   ],
+   "handovers_per_run": 11.6,
+   "obs_cre_minus_flat_handovers": [
+    10.059999999999999,
+    7.123994469759976,
+    12.996005530240021
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 5.5,
+   "problems_per_run": 34.76,
+   "obs_cre_minus_flat_problems": [
+    -8.24,
+    -10.324034739057868,
+    -6.155965260942132
+   ],
+   "handovers_per_run": 9.12,
+   "obs_cre_minus_flat_handovers": [
+    12.540000000000001,
+    8.368049723019222,
+    16.71195027698078
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  },
+  {
+   "hys_eff_db": 6.0,
+   "problems_per_run": 36.239999999999995,
+   "obs_cre_minus_flat_problems": [
+    -9.72,
+    -12.852577934928354,
+    -6.587422065071648
+   ],
+   "handovers_per_run": 7.18,
+   "obs_cre_minus_flat_handovers": [
+    14.48,
+    9.329491261787823,
+    19.63050873821218
+   ],
+   "flat_dominates": false,
+   "run_dominates": false
+  }
+ ]
+}

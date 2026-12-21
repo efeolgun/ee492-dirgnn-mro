@@ -1,0 +1,493 @@
+{
+ "preregistration": "the development records (12:34Z, amended 12:36Z)",
+ "rows": [
+  {
+   "model": "dirgnn_umi_meas_het16",
+   "status": "done",
+   "sources": [
+    "experiments/results/dirgnn_umi_meas_het16/screen.json",
+    "experiments/results/dirgnn_umi_meas_het16/asymmetry.json"
+   ],
+   "D1_best_flat_integer_grid": {
+    "hys_eff": "2",
+    "tied_with": [],
+    "problems_per_run": 9.19,
+    "handovers_per_run": 171.16
+   },
+   "D2_type_share": {
+    "too_late": 0.5799782372143635,
+    "too_early": 0.05223068552774755,
+    "wrong_cell": 0.11207834602829163,
+    "ping_pong": 0.2557127312295974,
+    "hof_on_target": 0.0,
+    "hof_state2_per_run": 7.08,
+    "hof_state3_per_run": 0.01
+   },
+   "D3_calibration": {
+    "state2_over_set2_hotspot": 5.973283213034086,
+    "state2_plus_3_over_set3_macro": 9.045971418121479,
+    "scope": "not like-for-like (other TR 36.839 scenarios); L55, L59"
+   },
+   "D4_floor": {
+    "floor_networks": 0,
+    "informative_networks": 1
+   },
+   "D5_edge_concentration": {
+    "share_of_active_edges_with_problems": 0.4222624686264977,
+    "problems_per_problem_edge_per_run": 0.1570935922631847
+   },
+   "D6_undirected_per_edge_minus_common": [
+    2.4,
+    1.86,
+    2.94
+   ],
+   "D7_directed_gate": [
+    0.16,
+    -0.202,
+    0.522,
+    8.9
+   ],
+   "D8_fixed_h": [
+    {
+     "h_eff": 1,
+     "common_problems_per_run": 25.4,
+     "directed_minus_common": [
+      0.04,
+      -0.836,
+      0.916
+     ],
+     "p": 0.92,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 25.44,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 245.75
+    },
+    {
+     "h_eff": 2,
+     "common_problems_per_run": 8.9,
+     "directed_minus_common": [
+      0.16,
+      -0.202,
+      0.522
+     ],
+     "p": 0.3434,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 9.06,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 171.16
+    },
+    {
+     "h_eff": 3,
+     "common_problems_per_run": 14.16,
+     "directed_minus_common": [
+      0.66,
+      -0.833,
+      2.153
+     ],
+     "p": 0.3434,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 14.82,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 126.35
+    },
+    {
+     "h_eff": 4,
+     "common_problems_per_run": 23.38,
+     "directed_minus_common": [
+      0.16,
+      -0.202,
+      0.522
+     ],
+     "p": 0.3434,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 23.54,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 91.09
+    }
+   ],
+   "D9_attempt_asymmetry": {
+    "significant_pairs": 7,
+    "pairs": 656,
+    "share": 0.010670731707317074,
+    "note": "descriptive, no test"
+   },
+   "D10_crossing_sinr_gap": {
+    "share_above_3db": 0.003875968992248062,
+    "mean_abs_db": 0.538169858031314,
+    "into_busier_minus_reverse_db": [
+     -0.028164951860809945,
+     -0.11792154856757105,
+     0.06159164484595116
+    ]
+   },
+   "D11_oracle_files": [],
+   "category": "NO DIRECTION"
+  },
+  {
+   "model": "dirgnn_umi_meas_het6",
+   "status": "done",
+   "sources": [
+    "experiments/results/dirgnn_umi_meas_het6/screen.json",
+    "experiments/results/dirgnn_umi_meas_het6/asymmetry.json"
+   ],
+   "D1_best_flat_integer_grid": {
+    "hys_eff": "2",
+    "tied_with": [],
+    "problems_per_run": 9.13,
+    "handovers_per_run": 169.3
+   },
+   "D2_type_share": {
+    "too_late": 0.5870755750273823,
+    "too_early": 0.05585980284775465,
+    "wrong_cell": 0.11938663745892661,
+    "ping_pong": 0.23767798466593645,
+    "hof_on_target": 0.0,
+    "hof_state2_per_run": 7.24,
+    "hof_state3_per_run": 0.01
+   },
+   "D3_calibration": {
+    "state2_over_set2_hotspot": 6.049072324276331,
+    "state2_plus_3_over_set3_macro": 9.160746845579228,
+    "scope": "not like-for-like (other TR 36.839 scenarios); L55, L59"
+   },
+   "D4_floor": {
+    "floor_networks": 0,
+    "informative_networks": 0
+   },
+   "D5_edge_concentration": {
+    "share_of_active_edges_with_problems": 0.3970580211967173,
+    "problems_per_problem_edge_per_run": 0.15721356977419915
+   },
+   "D6_undirected_per_edge_minus_common": [
+    1.34,
+    0.248,
+    2.432
+   ],
+   "D7_directed_gate": [
+    0.0,
+    0.0,
+    0.0,
+    9.040000000000001
+   ],
+   "D8_fixed_h": [
+    {
+     "h_eff": 1,
+     "common_problems_per_run": 24.6,
+     "directed_minus_common": [
+      1.34,
+      -0.751,
+      3.431
+     ],
+     "p": 0.1811,
+     "p_holm": 0.7242,
+     "directed_problems_per_run": 25.94,
+     "modal_d": 1,
+     "handovers_per_run_at_modal_d": 241.74
+    },
+    {
+     "h_eff": 2,
+     "common_problems_per_run": 9.04,
+     "directed_minus_common": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 9.04,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 169.3
+    },
+    {
+     "h_eff": 3,
+     "common_problems_per_run": 14.12,
+     "directed_minus_common": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 14.12,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 125.17
+    },
+    {
+     "h_eff": 4,
+     "common_problems_per_run": 24.0,
+     "directed_minus_common": [
+      0.32,
+      -0.404,
+      1.044
+     ],
+     "p": 0.3434,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 24.32,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 90.19
+    }
+   ],
+   "D9_attempt_asymmetry": {
+    "significant_pairs": 8,
+    "pairs": 711,
+    "share": 0.011251758087201125,
+    "note": "descriptive, no test"
+   },
+   "D10_crossing_sinr_gap": {
+    "share_above_3db": 0.0,
+    "mean_abs_db": 0.5443703348540377,
+    "into_busier_minus_reverse_db": [
+     -0.025954284369826705,
+     -0.1149375868778786,
+     0.06302901813822519
+    ]
+   },
+   "D11_oracle_files": [],
+   "category": "NO DIRECTION"
+  },
+  {
+   "model": "dirgnn_umi_meas_load70_het16",
+   "status": "done",
+   "sources": [
+    "experiments/results/dirgnn_umi_meas_load70_het16/screen.json",
+    "experiments/results/dirgnn_umi_meas_load70_het16/asymmetry.json"
+   ],
+   "D1_best_flat_integer_grid": {
+    "hys_eff": "2",
+    "tied_with": [],
+    "problems_per_run": 5.22,
+    "handovers_per_run": 176.47
+   },
+   "D2_type_share": {
+    "too_late": 0.39272030651340994,
+    "too_early": 0.04406130268199234,
+    "wrong_cell": 0.0996168582375479,
+    "ping_pong": 0.46360153256704983,
+    "hof_on_target": 0.0,
+    "hof_state2_per_run": 2.96,
+    "hof_state3_per_run": 0.0
+   },
+   "D3_calibration": {
+    "state2_over_set2_hotspot": 3.491315353059265,
+    "state2_plus_3_over_set3_macro": 5.287266277029713,
+    "scope": "not like-for-like (other TR 36.839 scenarios); L55, L59"
+   },
+   "D4_floor": {
+    "floor_networks": 0,
+    "informative_networks": 2
+   },
+   "D5_edge_concentration": {
+    "share_of_active_edges_with_problems": 0.2896663339071672,
+    "problems_per_problem_edge_per_run": 0.12993517888631498
+   },
+   "D6_undirected_per_edge_minus_common": [
+    0.94,
+    0.541,
+    1.339
+   ],
+   "D7_directed_gate": [
+    0.26,
+    -0.167,
+    0.687,
+    4.999999999999999
+   ],
+   "D8_fixed_h": [
+    {
+     "h_eff": 1,
+     "common_problems_per_run": 23.86,
+     "directed_minus_common": [
+      -0.3,
+      -1.254,
+      0.654
+     ],
+     "p": 0.4951,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 23.56,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 248.09
+    },
+    {
+     "h_eff": 2,
+     "common_problems_per_run": 4.96,
+     "directed_minus_common": [
+      0.12,
+      -0.449,
+      0.689
+     ],
+     "p": 0.6447,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 5.08,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 176.47
+    },
+    {
+     "h_eff": 3,
+     "common_problems_per_run": 6.58,
+     "directed_minus_common": [
+      0.06,
+      -0.076,
+      0.196
+     ],
+     "p": 0.3434,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 6.64,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 135.22
+    },
+    {
+     "h_eff": 4,
+     "common_problems_per_run": 12.44,
+     "directed_minus_common": [
+      0.06,
+      -0.654,
+      0.774
+     ],
+     "p": 0.8534,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 12.5,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 103.19
+    }
+   ],
+   "D9_attempt_asymmetry": {
+    "significant_pairs": 9,
+    "pairs": 655,
+    "share": 0.013740458015267175,
+    "note": "descriptive, no test"
+   },
+   "D10_crossing_sinr_gap": {
+    "share_above_3db": 0.10465116279069768,
+    "mean_abs_db": 1.2845662135417277,
+    "into_busier_minus_reverse_db": [
+     -0.810158213212183,
+     -1.045215790657794,
+     -0.5751006357665719
+    ]
+   },
+   "D11_oracle_files": [],
+   "category": "NO DIRECTION"
+  },
+  {
+   "model": "dirgnn_het16",
+   "status": "done",
+   "sources": [
+    "experiments/results/dirgnn_het16/screen.json",
+    "experiments/results/dirgnn_het16/asymmetry.json"
+   ],
+   "D1_best_flat_integer_grid": {
+    "hys_eff": "1",
+    "tied_with": [],
+    "problems_per_run": 0.05,
+    "handovers_per_run": 61.16
+   },
+   "D2_type_share": {
+    "too_late": 1.0,
+    "too_early": 0.0,
+    "wrong_cell": 0.0,
+    "ping_pong": 0.0,
+    "hof_on_target": 0.0,
+    "hof_state2_per_run": 0.05,
+    "hof_state3_per_run": 0.0
+   },
+   "D3_calibration": {
+    "state2_over_set2_hotspot": 1.368718694633428,
+    "state2_plus_3_over_set3_macro": 2.0727947678900516,
+    "scope": "not like-for-like (other TR 36.839 scenarios); L55, L59"
+   },
+   "D4_floor": {
+    "floor_networks": 8,
+    "informative_networks": 0
+   },
+   "D5_edge_concentration": {
+    "share_of_active_edges_with_problems": 0.003820365458296493,
+    "problems_per_problem_edge_per_run": 0.13333333333333333
+   },
+   "D6_undirected_per_edge_minus_common": [
+    -0.02,
+    -0.101,
+    0.061
+   ],
+   "D7_directed_gate": [
+    0.0,
+    0.0,
+    0.0,
+    0.04
+   ],
+   "D8_fixed_h": [
+    {
+     "h_eff": 1,
+     "common_problems_per_run": 0.04,
+     "directed_minus_common": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 0.04,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 61.16
+    },
+    {
+     "h_eff": 2,
+     "common_problems_per_run": 0.24,
+     "directed_minus_common": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 0.24,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 45.7
+    },
+    {
+     "h_eff": 3,
+     "common_problems_per_run": 1.2,
+     "directed_minus_common": [
+      0.12,
+      -0.244,
+      0.484
+     ],
+     "p": 0.4754,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 1.32,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 36.53
+    },
+    {
+     "h_eff": 4,
+     "common_problems_per_run": 3.68,
+     "directed_minus_common": [
+      -0.02,
+      -0.416,
+      0.376
+     ],
+     "p": 0.9115,
+     "p_holm": 1.0,
+     "directed_problems_per_run": 3.66,
+     "modal_d": 0,
+     "handovers_per_run_at_modal_d": 29.16
+    }
+   ],
+   "D9_attempt_asymmetry": {
+    "significant_pairs": 22,
+    "pairs": 369,
+    "share": 0.05962059620596206,
+    "note": "descriptive, no test"
+   },
+   "D10_crossing_sinr_gap": {
+    "share_above_3db": 0.0,
+    "mean_abs_db": 0.37798204160688625,
+    "into_busier_minus_reverse_db": [
+     -0.019960156684886172,
+     -0.15452215619822277,
+     0.11460184282845041
+    ]
+   },
+   "D11_oracle_files": [],
+   "category": "FLOOR"
+  }
+ ]
+}
