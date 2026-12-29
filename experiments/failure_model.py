@@ -137,7 +137,7 @@ MODELS["phase3_v2"] = (MODELS["phase3"][0], PHASE3_RLF, HandoverExecution(), TR_
 # no radio link failure could be too-early), and the state-2 check of TR 36.839 Definition 3, T310 "running or
 # triggered" (the HandoverExecution default).
 DIRGNN_RLF = PHASE3_RLF
-# Dir-GNN model (Prof. Aravanis's draft of 02.12.2026, docs/dirgnn_draft/; his feedback of 02.12.2026: keep the
+# Dir-GNN model (Prof. Aravanis's draft of 02.12.2026; his feedback of 02.12.2026: keep the
 # model as simple as possible, no fast fading): "phase3" without fast fading and without cars (04.12.2026:
 # pedestrians only for now). The draft's too-early / wrong-cell window T_early = 1 s (5 steps, TR_RLF) was used until
 # 07.12.2026; it equals T310, so Phase 3's 3 s replaces it (DIRGNN_RLF, run register R79).

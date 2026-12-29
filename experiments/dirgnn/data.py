@@ -1,4 +1,4 @@
-"""Networks, graphs, offset matrices W and samples of the Dir-GNN draft experiment (docs/dirgnn_draft/).
+"""Networks, graphs, offset matrices W and samples of the Dir-GNN draft experiment.
 
 Model "dirgnn" of experiments/failure_model.py: pedestrians at 3 km/h, no fast fading, A3 on RSRP,
 TR 36.839 failures, T_early 3 s (1 s until 07.12.2026, run register R79), state-2 check "has been triggered or is running"

@@ -46,8 +46,8 @@ An earlier, shorter paper of 11-15 December 2026 and its reader's guide are also
 
 How the work got there: Phases 1 and 2 of the proposal rebuilt the handover logic and the failure labels. Phase 3
 (17.11.2026) found no room for a per-edge CIO over a tuned common Hys/TTT setting ([`experiments/README.md`](experiments/README.md),
-section "Phase 3"). From 2.12.2026 the work follows Prof. Aravanis's Dir-GNN problem formulation
-([`docs/dirgnn_draft/`](docs/dirgnn_draft/)), implemented in `mro/dirgnn/` and run with `experiments/dirgnn/`. On 7.12.2026
+section "Phase 3"). From 2.12.2026 the work follows Prof. Aravanis's Dir-GNN problem formulation,
+implemented in `mro/dirgnn/` and run with `experiments/dirgnn/`. On 7.12.2026
 two definition defects were fixed (definitions version defs-v2), and the earlier
 results were re-run on the fixed definitions in a full backtest (runs R82 and R83). The results behind every number
 are in `experiments/results/`.
@@ -71,7 +71,6 @@ are in `experiments/results/`.
 | `docs/identity/` | Identity checks: each option added later, at its default, gives the stored results again. |
 | `docs/parameter_registry.json` | Every model and protocol constant with its value and source (checked by `tests/test_parameter_registry.py`). |
 | `docs/proposal/` | Final proposal, PDF and Word (24.09.2026). |
-| `docs/dirgnn_draft/` | Prof. Aravanis's Dir-GNN problem formulation (2.12.2026). |
 | `docs/mobile_env.md` | Notes on mobile-env: the path-loss unit, the movement area and the step duration. |
 | `prototype/` | The CentraleSupélec S8 group prototype this project starts from, with its report (`prototype/REPORT/`), slides and speaker guide. It is kept as received; the only change is the import fix described below. Cited as [9] in the proposal. |
 | `mro/` | The new simulator, replacing the prototype's handover logic: Q-OffsetRange values (`qoffset.py`), the A3 rule of Eq. 1 in dB (`a3.py`), the handover decision with hysteresis and time-to-trigger (`handover.py`), the L3 filter, correlated shadowing and EPA/EVA fast fading (`l3filter.py`, `shadowing.py`, `fading.py`), the TS 36.300 and TR 36.839 failure labels (`labels.py`), the CIO update rules (`cio_update.py`), the simulator that keeps one serving cell per user while mobile-env moves the users and gives the path loss (`simulator.py`, `radio.py`), walker mobility and the street grid (`mobility.py`, `manhattan.py`), and the Dir-GNN of the draft (`dirgnn/`). |
